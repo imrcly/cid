@@ -1,0 +1,76 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:19:13Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "G"
+   ],
+   "name": "G",
+   "type": "input",
+   "subtype": null,
+   "description": "Gate terminal. Bottom-left lead in the top-view package drawing.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Datasheet prints no pin numbers: the top-view drawing labels the leads only D (single lead at top), G (bottom-left) and S (bottom-right), so 'numbers' carries these printed labels. Single package outline (SOT23 Standard); ordering suffixes -7 and -13 differ only in tape-and-reel packaging.",
+   "evidence": {
+    "page": 1,
+    "section": "Mechanical Data - Terminals Connections (Top View, Internal Schematic)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "S"
+   ],
+   "name": "S",
+   "type": "passive",
+   "subtype": null,
+   "description": "Source terminal. Bottom-right lead in the top-view package drawing.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Internal schematic shows a body diode between source and drain.",
+   "evidence": {
+    "page": 1,
+    "section": "Mechanical Data - Terminals Connections (Top View, Internal Schematic)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "D"
+   ],
+   "name": "D",
+   "type": "passive",
+   "subtype": null,
+   "description": "Drain terminal. Single lead at the top in the top-view package drawing.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Internal schematic shows a body diode between source and drain.",
+   "evidence": {
+    "page": 1,
+    "section": "Mechanical Data - Terminals Connections (Top View, Internal Schematic)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  }
+ ]
+}

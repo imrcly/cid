@@ -1,0 +1,35 @@
+layer 0.16 mm, 0.4 nozzle -> min wall 0.90, min gap 0.80, max overhang 55 deg from vertical
+
+=== case/parametric/out/cid_bracket.step   [print up = model +z]
+    1 solid(s), valid=True, 50.0 x 127.5 x 5.0 mm, 6.39 ml
+    bed contact: 1 face(s), 2743 mm2 at z=20.900
+    islands by height: 1, 1, 1, 5, 11, 11, 9, 9, 5, 5, 5, 5, 5, 5, 4
+    support scan: dz=0.25 mm, limit 55 deg from vertical at 0.16 layers
+
+=== case/parametric/out/cid_laser_clip.step   [print up = model +z]
+    1 solid(s), valid=True, 40.6 x 5.0 x 2.0 mm, 0.38 ml
+    bed contact: 1 face(s), 191 mm2 at z=11.500
+    support scan: dz=0.25 mm, limit 55 deg from vertical at 0.16 layers
+
+=== case/parametric/out/cid_m11_nut.step   [print up = model +z]
+    1 solid(s), valid=True, 16.9 x 15.0 x 5.0 mm, 0.53 ml
+    bed contact: 1 face(s), 99 mm2 at z=-0.000
+    islands by height: 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+    support scan: dz=0.25 mm, limit 55 deg from vertical at 0.16 layers
+    FLAG overhang   65 deg from vertical at z=+0.30 (limit 55 at 0.16 mm layers) — needs support, or print thinner  near model (4.9, 0.6, 0.3)
+    FLAG reach      0.55 mm unsupported at z=+0.30 (bridge/overhang)  near model (4.9, 0.6, 0.3)
+
+=== case/parametric/out/cid_gasket_mould.step   [print up = model +z]
+    1 solid(s), valid=True, 68.5 x 151.3 x 5.0 mm, 49.63 ml
+    bed contact: 1 face(s), 10278 mm2 at z=0.000
+    islands by height: 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 12, 12, 12
+    support scan: dz=0.25 mm, limit 55 deg from vertical at 0.16 layers
+
+=== keypad/mold/print/mold_core_b123d.step   [print up = model +z]
+    1 solid(s), valid=True, 67.0 x 90.0 x 9.6 mm, 34.91 ml
+    bed contact: 1 face(s), 5861 mm2 at z=0.000
+    islands by height: 1, 1, 1, 1, 1, 6, 6, 7, 7, 7, 12, 7, 2, 2, 2
+    support scan: dz=0.25 mm, limit 55 deg from vertical at 0.16 layers
+    FLAG gap         0.791 mm at z=+3.52  (want >= 0.80 mm)
+
+5 file(s), 3 flagged item(s) — read them, they are not all defects.

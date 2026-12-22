@@ -1,0 +1,27 @@
+layer 0.16 mm, 0.4 nozzle -> min wall 0.90, min gap 0.80, max overhang 55 deg from vertical
+
+=== case/parametric/out/cid_top.step   [print up = model -z]
+    1 solid(s), valid=True, 56.5 x 139.3 x 11.0 mm, 28.15 ml
+    bed contact: 1 face(s), 3813 mm2 at z=-30.000
+    islands by height: 1, 1, 2, 1, 1, 1, 1, 1, 5, 5, 1, 1, 1, 1, 1
+    note thin-wall  3 face(s) UNCHECKED — the offset failed on them, so thin material there would not be reported (z=-29.63, -28.90, -28.17)
+    support scan: dz=0.28 mm, limit 55 deg from vertical at 0.16 layers
+    FLAG overhang   66 deg from vertical at z=-29.68 (limit 55 at 0.16 mm layers) — needs support, or print thinner  near model (-3.2, 134.9, 29.7)
+    FLAG reach      0.62 mm unsupported at z=-29.68 (bridge/overhang)  near model (-3.2, 134.9, 29.7)
+
+=== case/parametric/out/cid_bracket.step   [print up = model +z]
+    1 solid(s), valid=True, 50.0 x 127.5 x 5.0 mm, 6.39 ml
+    bed contact: 1 face(s), 2743 mm2 at z=20.900
+    islands by height: 1, 1, 1, 5, 11, 11, 9, 9, 5, 5, 5, 5, 5, 5, 4
+    support scan: dz=0.25 mm, limit 55 deg from vertical at 0.16 layers
+
+=== keypad/mold/print/mold_cavity_b123d.step   [print up = model +z]
+    1 solid(s), valid=True, 67.0 x 90.0 x 14.5 mm, 81.44 ml
+    bed contact: 1 face(s), 5922 mm2 at z=-0.000
+    islands by height: 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 7, 1, 1, 2
+    note thin-wall  1 face(s) UNCHECKED — the offset failed on them, so thin material there would not be reported (z=+14.02)
+    support scan: dz=0.36 mm, limit 55 deg from vertical at 0.16 layers
+    FLAG thin (whole) 0.737 mm2 lost at z=+11.12  (want >= 0.90 mm)  near model (24.5, -25.7, 11.1)
+    FLAG thin        3.462 mm2 lost at z=+10.15  (want >= 0.90 mm)  near model (16.0, -6.1, 10.2)
+
+3 file(s), 4 flagged item(s) — read them, they are not all defects.

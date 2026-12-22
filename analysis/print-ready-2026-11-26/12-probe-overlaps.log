@@ -1,0 +1,21 @@
+usbc_connector solids: 1  bbox X 14.10..27.90 Y 111.60..135.80 Z 2.30..16.10
+   usb solid 0 vol 1477.43  X 14.10..27.90 Y 111.60..135.80 Z 2.30..16.10
+usbc x base: 2 piece(s), 9.616 mm^3
+   4.808 mm^3  X 18.61..23.39 Y 130.80..133.80 Z 4.10..4.53
+   4.808 mm^3  X 18.61..23.39 Y 130.80..133.80 Z 13.87..14.30
+nut x usbc: 1 piece(s), 12.888 mm^3
+   12.888 mm^3  X 15.75..26.25 Y 126.61..130.59 Z 4.10..14.30
+bracket x contact_pcb: 8 piece(s), 20.110 mm^3
+   5.027 mm^3  X 31.40..33.40 Y 74.40..76.40 Z 21.90..23.50
+   5.027 mm^3  X 31.40..33.40 Y 116.20..118.20 Z 21.90..23.50
+   5.027 mm^3  X 8.60..10.60 Y 116.20..118.20 Z 21.90..23.50
+   5.027 mm^3  X 8.60..10.60 Y 74.40..76.40 Z 21.90..23.50
+   0.001 mm^3  X 34.98..35.00 Y 119.74..119.80 Z 21.90..23.50
+   0.001 mm^3  X 7.00..7.02 Y 119.74..119.80 Z 21.90..23.50
+   0.001 mm^3  X 34.98..35.00 Y 72.80..72.86 Z 21.90..23.50
+   0.001 mm^3  X 7.00..7.02 Y 72.80..72.86 Z 21.90..23.50
+M3 clamshell screws found: 10  inserts: 10
+M3 screw bbox X -5.75..0.25 Y 3.00..9.00 Z -0.46..23.90   insert bbox X -5.11..-0.39 Y 3.64..8.36 Z 19.00..24.74
+  modelled, halves touching                      insert Z 19.00..24.74, screw tip Z 23.90 -> engagement 4.90 mm (9.8 turns at 0.5 pitch)
+  clamped, gasket 25% squeezed                   insert Z 19.75..25.49, screw tip Z 23.90 -> engagement 4.15 mm (8.3 turns at 0.5 pitch)
+  first thread, gasket resting on the 0.35 rib   insert Z 20.35..26.09, screw tip Z 23.90 -> engagement 3.55 mm (7.1 turns at 0.5 pitch)

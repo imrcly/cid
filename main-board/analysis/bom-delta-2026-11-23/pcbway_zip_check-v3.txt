@@ -1,0 +1,2 @@
+BOM: 73 designators in PCBWay_bom.csv, 73 fitted BOM symbols in the schematic; positions: 81 rows, 81 matched in KiCad's file
+no mismatches

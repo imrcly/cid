@@ -1,0 +1,10 @@
+Id	Description	Qty	Unit	Designators	P/N	Manufacturer	MPN
+1	Connector, SH receptacle housing, 5 pos, 1.0 mm, 5 pins	1		J3 Main Board End	455-1395-ND	JST	SHR-05V-S
+2	Connector, Solder pads on the module, 5 pins	1		M88B Pads		Chengdu JRT	M88B
+3	Crimp contact, SH, 28-32 AWG	5		J3 Main Board End	455-2963-1-ND	JST	SSH-003T-P0.2-H
+4	Label on cable, CID-J3 LASER	1		J3 Wires			
+5	Wire, 28 AWG PTFE hook-up wire, 28 AWG, BLACK	75	mm	J3 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+6	Wire, 28 AWG PTFE hook-up wire, 28 AWG, BLUE	75	mm	J3 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+7	Wire, 28 AWG PTFE hook-up wire, 28 AWG, GREEN	75	mm	J3 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+8	Wire, 28 AWG PTFE hook-up wire, 28 AWG, ORANGE	75	mm	J3 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+9	Wire, 28 AWG PTFE hook-up wire, 28 AWG, WHITE	75	mm	J3 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded

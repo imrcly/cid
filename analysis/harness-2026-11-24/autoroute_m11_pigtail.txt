@@ -1,0 +1,16 @@
+autoroute 6.6 s: centreline 56.4 mm (hand 70.7), 5 bends, vias [(26.4, 106.8, 10.8), (38.08, 92.03, 11.99), (39.58, 79.18, 13.57)]
+  bend at (21.0, 116.2, 9.2) R2.40 31 deg
+  bend at (26.4, 106.8, 10.8) R2.40 10 deg
+  bend at (38.1, 92.0, 12.0) R2.40 32 deg
+  bend at (39.6, 79.2, 13.6) R2.40 35 deg
+  bend at (44.1, 73.7, 16.3) R2.40 126 deg
+clearance (min gap 0.2)
+  cable=M11 pigtail, one loose wire  part=base  gap=1.291  shared_mm3=0  result=PASS
+  cable=M11 pigtail, one loose wire  part=top  gap=5.941  shared_mm3=0  result=PASS
+  cable=M11 pigtail, one loose wire  part=board  gap=0.493  shared_mm3=0  result=PASS
+  cable=M11 pigtail, one loose wire  part=battery  gap=0.277  shared_mm3=0  result=PASS
+strain relief
+  cable=M11 pigtail, one loose wire  check=taut  run=56.408  straight=48.848  result=PASS
+  cable=M11 pigtail, one loose wire  check=spacing  run=56.408  max=19.100  result=WARN
+cut length: {'centreline': 56.4, 'end_a': 0.0, 'end_b': 3.9, 'slack': 2.8, 'service_loop': 0.0, 'cut': 64.0}
+overall: PASS

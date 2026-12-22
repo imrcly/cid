@@ -1,0 +1,32 @@
+{
+ "stage": "erc_drc",
+ "board": "main-board/main-board.kicad_pcb",
+ "inputs": {
+  "pcb": "main-board\\main-board.kicad_pcb",
+  "sch": "main-board\\main-board.kicad_sch",
+  "kicad_version": "10.0.9",
+  "forced_on_drc": [],
+  "forced_on_erc": []
+ },
+ "generated": "2026-12-15T12:58:12",
+ "findings": [
+  {
+   "key": "erc_drc.summary||",
+   "check": "erc_drc.summary",
+   "category": "process",
+   "severity": "info",
+   "confidence": "confirmed",
+   "refs": "",
+   "nets": "",
+   "layer": "",
+   "x_mm": "",
+   "y_mm": "",
+   "measured": 0,
+   "limit": 0,
+   "unit": "items to read / total",
+   "evidence": "",
+   "message": "0 items, 0 to read: none. Set aside: 0 benign, 0 excluded in KiCad.",
+   "status": "open"
+  }
+ ]
+}

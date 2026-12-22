@@ -1,0 +1,261 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:17:52Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "6-axis MEMS inertial measurement unit (3-axis accelerometer + 3-axis gyroscope)",
+  "description": "Automotive 6-axis IMU (accelerometer up to \u00b116 g, gyroscope up to \u00b14000 dps) with machine learning core; I2C/MIPI I3C/SPI; LGA-14L, 2.5 x 3.0 mm, 0.83 mm typ / 0.86 mm max height",
+  "package": {
+   "code": "LGA-14L",
+   "pin_count": 14,
+   "pitch_mm": 0.5,
+   "body_mm": {
+    "length": 3.0,
+    "width": 2.5,
+    "height": 0.86
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 140,
+    "section": "17.1 LGA-14L package information",
+    "confidence": "medium",
+    "method": "derived"
+   }
+  },
+  "thermal": null,
+  "absolute_max": {
+   "Vdd_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 4.8,
+     "unit": "V",
+     "condition": "Supply voltage (Vdd)",
+     "notes": null,
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Vin_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": null,
+     "unit": "V",
+     "condition": "Input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+     "notes": "Datasheet limit is -0.3 V to Vdd_IO + 0.3 V. The upper limit tracks the I/O supply, so it is left unresolved (max null); compute it from the actual Vdd_IO. See also Vany_pin_max.",
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Vany_pin_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 4.8,
+     "unit": "V",
+     "condition": "Any pin",
+     "notes": "Note under Table 8: supply voltage on any pin should never exceed 4.8 V.",
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "medium",
+      "method": "prose"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Storage temperature range",
+     "notes": null,
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Sg_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 3000,
+     "unit": null,
+     "condition": "Acceleration for 0.3 ms (mechanical shock)",
+     "notes": "Datasheet unit is g (multiples of standard gravity); the SpecValue unit list has no acceleration unit, so unit is null and the value is the number of g.",
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Vesd_HBM": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 2000,
+     "unit": "V",
+     "condition": "Electrostatic discharge protection (HBM)",
+     "notes": "Listed as 2 kV in Table 8.",
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "Vdd": [
+    {
+     "min": 1.71,
+     "typ": null,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "Supply voltage",
+     "notes": "Section 4.1 (page 10): product is factory calibrated at 3.0 V; Tables 2 and 3 are specified at Vdd = 3.0 V unless noted.",
+     "evidence": {
+      "page": 12,
+      "section": "4.2 Electrical characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Vdd_IO": [
+    {
+     "min": 1.62,
+     "typ": null,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "Power supply for I/O",
+     "notes": null,
+     "evidence": {
+      "page": 12,
+      "section": "4.2 Electrical characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TA": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Operating temperature range",
+     "notes": "Datasheet symbol is Top; the datasheet does not say ambient or junction.",
+     "evidence": {
+      "page": 12,
+      "section": "4.2 Electrical characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "esd": {
+   "HBM": [
+    {
+     "min": null,
+     "typ": 2000,
+     "max": null,
+     "unit": "V",
+     "condition": "Electrostatic discharge protection (HBM)",
+     "notes": "Listed as 2 kV in Table 8 (Absolute maximum ratings). Test standard and polarity are not stated; the datasheet publishes no CDM or MM rating.",
+     "evidence": {
+      "page": 17,
+      "section": "4.5 Absolute maximum ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": null,
+  "compliance": [
+   {
+    "mark": "AEC-Q100",
+    "rating": null,
+    "evidence": {
+     "page": 1,
+     "section": "Features",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "RoHS",
+    "rating": null,
+    "evidence": {
+     "page": 139,
+     "section": "16 Soldering information",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "ECOPACK",
+    "rating": null,
+    "evidence": {
+     "page": 139,
+     "section": "16 Soldering information",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "JEDEC J-STD-020",
+    "rating": null,
+    "evidence": {
+     "page": 139,
+     "section": "16 Soldering information",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "Android Auto",
+    "rating": null,
+    "evidence": {
+     "page": 1,
+     "section": "Features",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "CarPlay",
+    "rating": null,
+    "evidence": {
+     "page": 1,
+     "section": "Features",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   }
+  ],
+  "pin_relationships": [],
+  "pinout": []
+ }
+}

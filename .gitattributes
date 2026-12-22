@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+# Binary by type, not by content sniffing
+*.pdf binary
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.zip binary
+*.3mf binary
+
+# Vendor CAD files stay byte-identical to what the vendor shipped
+*.step -text
+*.STEP -text
+*.stp -text
+*.dwg binary

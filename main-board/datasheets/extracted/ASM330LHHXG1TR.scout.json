@@ -1,0 +1,51 @@
+{
+ "mpn": "ASM330LHHXG1TR",
+ "metadata": {
+  "manufacturer": "STMicroelectronics",
+  "datasheet_revision": "DS14331 Rev 2",
+  "datasheet_date": "2023-11-29",
+  "page_count": 159,
+  "source_url": "www.st.com",
+  "is_family_pdf": false,
+  "family_member_mpns": []
+ },
+ "categories": [],
+ "extraction_pages": {
+  "base": [
+   1,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   26,
+   27,
+   139,
+   140
+  ],
+  "pinout": [
+   7,
+   8,
+   9,
+   12,
+   17,
+   19,
+   20,
+   24,
+   26,
+   27,
+   28,
+   36,
+   37,
+   38,
+   39
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": null
+ }
+}

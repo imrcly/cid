@@ -1,0 +1,5 @@
+C11 cid_bracket 5.05 mm, cid_top 7.28 mm, cid_base 7.78 mm
+C12 cid_bracket 6.95 mm, cid_top 14.29 mm, cid_base 14.80 mm
+C15 cid_base 5.99 mm, cid_bracket 11.35 mm, cid_top 17.44 mm
+C21 cid_bracket 5.94 mm, cid_top 13.46 mm, cid_base 14.80 mm
+C29 cid_bracket 5.05 mm, cid_top 8.65 mm, LCD module 9.32 mm

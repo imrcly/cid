@@ -1,0 +1,84 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:08:44Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:22:29Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "diode"
+      }
+    ],
+    "started_at": "2026-09-30T19:22:29Z"
+  },
+  "mpn": "USBLC6-2SC6",
+  "pdf_path": "..\\..\\reference\\USBLC6-2SC6.pdf",
+  "pdf_sha256": "sha256:816af6d8467452729114f72eb39b666ebef1c3a2f36b7dfcf744542058859249",
+  "plan_version": "1.0",
+  "scout_ref": "USBLC6-2SC6.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        12,
+        13
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "USBLC6-2SC6.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        5,
+        8,
+        9
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "USBLC6-2SC6.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        3,
+        12,
+        13
+      ],
+      "prompt_template": "skills/datasheets/prompts/diode.md",
+      "result_ref": "USBLC6-2SC6.diode.result.json",
+      "schema": "skills/datasheets/schemas/diode.schema.json",
+      "status": "complete",
+      "subagent_role": "diode",
+      "task_id": "diode",
+      "tier": "B"
+    }
+  ]
+}

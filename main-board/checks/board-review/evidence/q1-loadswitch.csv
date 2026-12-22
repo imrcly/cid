@@ -1,0 +1,7 @@
+check,condition,value,limit,unit,result,source
+"Q1 Cout, high bound","+3V3_DISP, nominal + tolerance",1.1,-,uF,INFO,stage file (cap datasheets)
+Q1 inrush at the typical rise time,tR 0.0005 ms over 100 % of 3.3 V,7.260,-,A,INFO,S670 Eq. 1; DS rise time
+Q1 worst inrush,"typical rise only (no limit, no minimum in the DS)",7.260,-,A,INFO,S670 Eq. 1; DS
+Q1 upstream with this switch alone,7.26 A + load present 0.04 A,7.30,<= 0.2 (ADP151 capability),A,FAIL,S670 sec. 2; upstream check
+Q1 ramp as an equivalent pulse,"23.96 W for t2 = T/2, T 0.00 ms",0.000,-,ms,INFO,"S673 Eq. 7, Fig. 7"
+Q1 steady-state junction,"0.08 A, RDS(on) max 58 mOhm, theta_JA 154, TA 40.0 C",40.1,< 150 (DMP2045U p.2),C,PASS,S673 Eq. 4; DS

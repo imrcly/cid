@@ -1,0 +1,81 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:09:35Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:22:28Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      }
+    ],
+    "started_at": "2026-09-30T19:22:28Z"
+  },
+  "mpn": "ASM330LHHXG1TR",
+  "pdf_path": "..\\..\\reference\\ASM330LHHXG1TR.pdf",
+  "pdf_sha256": "sha256:cddb58359b7cda89d59f9b1324e65e448b52576f2db7a55bed70cc25b4697721",
+  "plan_version": "1.0",
+  "scout_ref": "ASM330LHHXG1TR.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        26,
+        27,
+        139,
+        140
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "ASM330LHHXG1TR.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        7,
+        8,
+        9,
+        12,
+        17,
+        19,
+        20,
+        24,
+        26,
+        27,
+        28,
+        36,
+        37,
+        38,
+        39
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "ASM330LHHXG1TR.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    }
+  ]
+}

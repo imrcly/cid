@@ -1,0 +1,2 @@
+# R30's silkscreen reference hidden, as on every R and C on this board
+hideref R30

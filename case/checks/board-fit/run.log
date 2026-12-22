@@ -1,0 +1,4 @@
+design FAIL rows: 0
+live FAIL rows: 0
+drift: {'components identical': 71} 6 differences
+self-check OK: case passes against main-board3.step

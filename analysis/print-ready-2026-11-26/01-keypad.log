@@ -1,0 +1,11 @@
+web: 2966.5 mm^3, thinnest wall 0.791 mm (floor 0.78)
+sealed overlay — validate
+  glyphs  : SHOT 32 arc/32 line  UP 6 arc/6 line  DOWN 6 arc/6 line  MENU 20 arc/12 line  ESC 9 arc/9 line
+  valid   : True
+  solids  : 1  shells: 1 (1 => no trapped void)
+  volume  : 9128.4 mm^3
+  bbox X  : [-0.50, 34.50]
+  bbox Y  : [-5.50, 52.50]
+  bbox Z  : [-3.00, 5.50]  (contact rest -1.6 .. SHOT bump top 5.5)
+wrote cid_keypad_b123d.step -> C:\Users\tmiller\Documents\Projects\cid\keypad\models
+wrote cid_keypad_section.svg (1:1 Y-Z section @ local X=11.0, DOWN/UP column)

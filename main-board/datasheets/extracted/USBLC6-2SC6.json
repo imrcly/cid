@@ -1,0 +1,525 @@
+{
+  "base": {
+    "absolute_max": {
+      "TJ_max": [
+        {
+          "condition": "Operating junction temperature range (Tj)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "Listed by the datasheet inside Table 1 (Absolute ratings); there is no separate recommended-operating table",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TL": [
+        {
+          "condition": "Lead solder temperature, 10 seconds duration",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": 260,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": 150,
+          "min": -55,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VPP": [
+        {
+          "condition": "Peak pulse voltage, IEC 61000-4-2 air discharge",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": 15000,
+          "min": null,
+          "notes": "Table 1 prints 15 kV",
+          "typ": null,
+          "unit": "V"
+        },
+        {
+          "condition": "Peak pulse voltage, IEC 61000-4-2 contact discharge",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": 15000,
+          "min": null,
+          "notes": "Table 1 prints 15 kV; page 1 separately lists 8 kV contact discharge as the IEC 61000-4-2 level 4 compliance level",
+          "typ": null,
+          "unit": "V"
+        },
+        {
+          "condition": "Peak pulse voltage, MIL STD883G-Method 3015-7",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": 25000,
+          "min": null,
+          "notes": "Table 1 prints 25 kV",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features"
+        },
+        "mark": "RoHS",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Benefits; Complies with the following standards"
+        },
+        "mark": "IEC 61000-4-2",
+        "rating": "Level 4"
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 11,
+          "section": "4 Package information (epoxy meets UL94, V0)"
+        },
+        "mark": "UL94",
+        "rating": "V0"
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 11,
+          "section": "4 Package information (devices offered in different grades of ECOPACK packages; grade for this MPN not stated)"
+        },
+        "mark": "ECOPACK",
+        "rating": null
+      }
+    ],
+    "description": "USBLC6-2SC6 (SOT23-6L): monolithic application-specific ESD protection for high-speed interfaces such as USB 2.0, Ethernet links and video lines",
+    "esd": {
+      "IEC61000-4-2_air": [
+        {
+          "condition": "IEC 61000-4-2 air discharge, peak pulse voltage VPP",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Absolute rating from Table 1",
+          "typ": 15000,
+          "unit": "V"
+        },
+        {
+          "condition": "IEC 61000-4-2 level 4 compliance level, air discharge",
+          "evidence": {
+            "confidence": "medium",
+            "method": "prose",
+            "page": 1,
+            "section": "Benefits; Complies with the following standards"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Page 1 statement: complies with IEC 61000-4-2 level 4 (15 kV air discharge)",
+          "typ": 15000,
+          "unit": "V"
+        }
+      ],
+      "IEC61000-4-2_contact": [
+        {
+          "condition": "IEC 61000-4-2 contact discharge, peak pulse voltage VPP",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Absolute rating from Table 1",
+          "typ": 15000,
+          "unit": "V"
+        },
+        {
+          "condition": "IEC 61000-4-2 level 4 compliance level, contact discharge",
+          "evidence": {
+            "confidence": "medium",
+            "method": "prose",
+            "page": 1,
+            "section": "Benefits; Complies with the following standards"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Page 1 statement: complies with IEC 61000-4-2 level 4 (8 kV contact discharge); lower than the 15 kV VPP absolute rating in Table 1",
+          "typ": 8000,
+          "unit": "V"
+        }
+      ],
+      "MIL-STD-883G_Method3015-7": [
+        {
+          "condition": "MIL STD883G-Method 3015-7, peak pulse voltage VPP",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Table 1. Absolute ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Absolute rating from Table 1. The datasheet does not name the ESD model (e.g. HBM) for this method, so it is kept under the printed method name",
+          "typ": 25000,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "very low capacitance ESD protection array (2 data lines + VBUS; rail-to-rail steering diodes with a central TRANSIL clamp)",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": {
+        "height": 1.45,
+        "length": 3.05,
+        "width": 1.75
+      },
+      "code": "SOT23-6L",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 12,
+        "section": "4 Package information - Table 4. SOT23-6L dimensions; Figure 22 footprint (6 leads/pads, no exposed pad). body_mm = maxima of D, E, A (table gives min/max only, no typ)"
+      },
+      "pin_count": 6,
+      "pitch_mm": 0.95,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Protected data line 1 (I/O1): node between the two line-1 steering diodes (Figure 1). Same line as pin 6.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Figure 1. Functional diagram (top view)"
+        },
+        "is_5v_tolerant": null,
+        "name": "I/O1",
+        "notes": "Package for this extraction: SOT23-6L (USBLC6-2SC6, 'SC6'); the PDF also covers USBLC6-2P6 in SOT-666, not extracted here. Pass-through pairs, internally the same line: pins 1 and 6 = I/O1, pins 3 and 4 = I/O2 (Figure 1, p1, labels both pins of each pair identically and joins them at one node; Figure 16, p9, PSpice model joins D+in/D+out and D-in/D-out at one node each, through series LI/O 750 pH + RI/O 110 m\u03a9 per side per Figure 17). Application diagrams (p8, p9): VBUS pin goes to the USB VBUS line with a capacitor to ground (value not shown) in Figure 14, to +VCC with 100 nF to ground in Figure 15, and CBUS = 100 nF in Figure 18; GND pin goes to ground in Figures 14, 15 and 18. Figure 18 example routing: D+ in at pin 1 and out at pin 6, D- in at pin 3 and out at pin 4.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Ground: lower rail of the steering-diode array and one terminal of the central TRANSIL (Figure 1).",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Figure 1. Functional diagram (top view)"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Application diagrams connect GND to circuit ground: Figure 14 (p8) USB 2.0 port - GND pin on the GND line running between the USB connector GND and the transceiver GND; Figure 15 (p8) Ethernet - GND pin to the ground symbol; Figure 18 (p9) layout - GND trace from pin 2 returns the CBUS = 100 nF capacitor. Text (p5, section 2.3): keep the track from the GND plane to the GND pin as short as possible.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Protected data line 2 (I/O2): node between the two line-2 steering diodes (Figure 1). Same line as pin 4.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Figure 1. Functional diagram (top view)"
+        },
+        "is_5v_tolerant": null,
+        "name": "I/O2",
+        "notes": "Pass-through pair: pins 3 and 4 are internally the same line I/O2 (Figure 1, p1; Figure 16, p9). Figure 18 (p9) example routing: D- enters at pin 3. The other pair is pins 1 and 6 (I/O1).",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Protected data line 2 (I/O2): same node as pin 3 (Figure 1).",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Figure 1. Functional diagram (top view)"
+        },
+        "is_5v_tolerant": null,
+        "name": "I/O2",
+        "notes": "Pass-through pair: pins 3 and 4 are internally the same line I/O2 (Figure 1, p1; Figure 16, p9). Figure 18 (p9) example routing: D- leaves at pin 4. The other pair is pins 1 and 6 (I/O1).",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "VBUS: upper rail of the steering-diode array and the other terminal of the central TRANSIL (Figure 1); the protected supply/bus line ('Protects VBUS', p1).",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Figure 1. Functional diagram (top view)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VBUS",
+        "notes": "Application diagrams connect VBUS to the supply/bus rail: Figure 14 (p8) USB 2.0 port - VBUS pin on the USB VBUS line (USB connector VBUS to transceiver VBUS) with a capacitor to ground drawn on that line (value not given in Figure 14); Figure 15 (p8) Ethernet - VBUS pin to +VCC with 100 nF to ground; Figure 18 (p9) layout - CBUS = 100 nF from the VBUS trace to GND. Text (p5, section 2.3): keep the track from VCC to the VBUS pin as short as possible. No power_domain is set because the datasheet has no recommended-operating table (base.recommended_operating is empty).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Protected data line 1 (I/O1): same node as pin 1 (Figure 1).",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Figure 1. Functional diagram (top view)"
+        },
+        "is_5v_tolerant": null,
+        "name": "I/O1",
+        "notes": "Pass-through pair: pins 1 and 6 are internally the same line I/O1 (Figure 1, p1; Figure 16, p9). Figure 18 (p9) example routing: D+ leaves at pin 6. The other pair is pins 3 and 4 (I/O2).",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {},
+    "thermal": null
+  },
+  "categories": [
+    "diode"
+  ],
+  "diode": {
+    "breakdown_voltage": [
+      {
+        "condition": "IR = 1 mA, between VBUS and GND, Tamb = 25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)"
+        },
+        "max": null,
+        "min": 6,
+        "notes": "VBR. Section 2.1 (p4) worked example assumes VBR = 6.1 V and Rd_TRANSIL = 0.5 \u03a9 (assumed values, not specifications); the PSpice Dzener model on p9 (Figure 17) uses BV = 7.3 at IBV = 1 mA (model parameter, not a specification).",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "cd": [
+      {
+        "condition": "VR = 1.65 V, capacitance between I/O and GND (Ci/o-GND), Tamb = 25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)"
+        },
+        "max": 3.5e-12,
+        "min": null,
+        "notes": "Table 2 (p2) gives no test frequency; the Figure 2 (p3) typical curves are labelled F = 1 MHz, VOSC = 30 mVRMS, Tj = 25 \u00b0C. Matching tolerance \u0394Ci/o-GND = 0.015 pF typ (Table 2, p2; also page 1 Benefits).",
+        "typ": 2.5e-12,
+        "unit": "F"
+      },
+      {
+        "condition": "VR = 1.65 V, capacitance between I/O lines (Ci/o-i/o), Tamb = 25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)"
+        },
+        "max": 1.7e-12,
+        "min": null,
+        "notes": "Matching tolerance \u0394Ci/o-i/o = 0.04 pF typ (Table 2, p2). Test frequency not stated in Table 2; Figure 2 (p3) legend says F = 1 MHz.",
+        "typ": 1.2e-12,
+        "unit": "F"
+      }
+    ],
+    "diode_type": "tvs",
+    "if_max": null,
+    "ifsm": null,
+    "ir": [
+      {
+        "condition": "VRM = 5.25 V, Tamb = 25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)"
+        },
+        "max": 1.5e-07,
+        "min": null,
+        "notes": "IRM. The revision history (p13) says the VRM = 5.25 V test point follows the USB standard; Table 2 prints no separate stand-off or working-voltage rating. Figure 4 (p3, typical, VBUS = 5 V): IRM(Tj)/IRM(25 \u00b0C) rises to about 19 at Tj = 125 \u00b0C (read off a log-scale curve, approximate).",
+        "typ": 1e-08,
+        "unit": "A"
+      }
+    ],
+    "marking_code": "UL26",
+    "package": {
+      "body_mm": {
+        "height": 1.45,
+        "length": 3.05,
+        "width": 1.75
+      },
+      "code": "SOT23-6L",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 12,
+        "section": "4 Package information - Table 4. SOT23-6L dimensions; Figure 22 footprint (6 leads/pads, no exposed pad). body_mm = maxima of D, E, A (table gives min/max only, no typ)"
+      },
+      "pin_count": 6,
+      "pitch_mm": 0.95,
+      "thermal_pad": false
+    },
+    "polarity_marking_convention": null,
+    "power_dissipation": null,
+    "thermal_resistance": null,
+    "tj_max": [
+      {
+        "condition": "Operating junction temperature range (Tj)",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Table 1. Absolute ratings"
+        },
+        "max": 125,
+        "min": -40,
+        "notes": null,
+        "typ": null,
+        "unit": "\u00b0C"
+      }
+    ],
+    "trr": null,
+    "vf": [
+      {
+        "condition": "IF = 10 mA, Tamb = 25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)"
+        },
+        "max": 1.1,
+        "min": null,
+        "notes": "Clamping voltage VCL (Table 2, p2; the diode schema has no dedicated field): max 12 V at IPP = 1 A and max 17 V at IPP = 5 A, 8/20 \u00b5s, any I/O pin to GND. Section 2.1 (p4): VCL+ = VTRANSIL + VF for positive surges and VCL- = -VF for negative surges; its worked example assumes Rd = 0.5 \u03a9 and VT = 1.1 V for the clamping diode (assumed values, not specifications).",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vr_max": null,
+    "vz": null
+  },
+  "extraction": {
+    "extracted_at": "2026-09-30T19:22:29Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "USBLC6-2SC6.plan.json",
+    "quality_score": 79
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "diode": "1.0"
+    }
+  },
+  "source": {
+    "datasheet_date": "2011-10-24",
+    "datasheet_revision": "Doc ID 11265 Rev 5",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\USBLC6-2SC6.pdf",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "USBLC6-2SC6",
+    "page_count": 14,
+    "sha256": "sha256:816af6d8467452729114f72eb39b666ebef1c3a2f36b7dfcf744542058859249",
+    "source_url": null
+  }
+}

@@ -1,0 +1,43 @@
+{
+ "mpn": "USBLC6-2SC6",
+ "metadata": {
+  "manufacturer": "STMicroelectronics",
+  "datasheet_revision": "Doc ID 11265 Rev 5",
+  "datasheet_date": "2011-10-24",
+  "page_count": 14,
+  "source_url": null,
+  "is_family_pdf": true,
+  "family_member_mpns": [
+   "USBLC6-2SC6",
+   "USBLC6-2P6"
+  ]
+ },
+ "categories": [
+  "diode"
+ ],
+ "extraction_pages": {
+  "base": [
+   1,
+   2,
+   12,
+   13
+  ],
+  "pinout": [
+   1,
+   5,
+   8,
+   9
+  ],
+  "diode": [
+   1,
+   2,
+   3,
+   12,
+   13
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": null
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "task_id": "scout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:07:55Z",
+ "model_tier": "B",
+ "model_id": "claude-sonnet (subagent)",
+ "data": {
+  "mpn": "CPT-9019A-SMT-TR",
+  "metadata": {
+   "manufacturer": "Same Sky",
+   "datasheet_revision": "1.03",
+   "datasheet_date": "2026-02-19",
+   "page_count": 4,
+   "source_url": "sameskydevices.com",
+   "is_family_pdf": false,
+   "family_member_mpns": []
+  },
+  "categories": [],
+  "extraction_pages": {
+   "base": [
+    1
+   ],
+   "pinout": [
+    2
+   ]
+  },
+  "quality_verdict": {
+   "verdict": "extractable",
+   "reason": null
+  }
+ }
+}

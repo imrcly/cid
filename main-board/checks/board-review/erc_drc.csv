@@ -1,0 +1,2 @@
+key,check,category,severity,confidence,refs,nets,layer,x_mm,y_mm,measured,limit,unit,evidence,message,status
+erc_drc.summary||,erc_drc.summary,process,info,confirmed,,,,,,0,0,items to read / total,,"0 items, 0 to read: none. Set aside: 0 benign, 0 excluded in KiCad.",open

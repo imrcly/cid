@@ -1,0 +1,94 @@
+# CID-BT1 BATTERY: the battery pack's lead and its NTC to main board BT1 (JST SH SM04B-SRSS-TB).
+# Board end: BT1 nets from main-board.kicad_sch (kicad-cli netlist, wiring/main-board.xml): 1 NTC, 2 GND (the
+#   NTC's return), 3 +BATT, 4 GND.
+# Pack end: PowerStream GM-NM103450-PCB, non-magnetic LiPo with PCM, ships with a JST PH lead
+#   (case/BOM.md): cut the PH plug off and crimp SH contacts on the pack's own B+ and B- wires. The 10 k NTC is
+#   taped to the cell; its two leads go to pins 1 and 2 (main-board/harness-bom.md).
+# The pack fits its pocket either way round: fit it with the lead end forward, toward BT1. The pocket's front
+#   wall is open only over X 14..28 (case/checks/harness-routes/bt1_probe.py), so the lead must leave the pack
+#   within 6.5 mm of the end's centre; PowerStream does not publish the exit.
+# Length: CAD route from the pack's front end to the back of the SHR plug (case/checks/harness-routes/routes.py):
+#   20.0 mm from the end's centre, 24.0 mm from the gap's far edge. Trim the pack lead and the NTC leads to 45 mm.
+connectors:
+  Battery Pack:
+    pincount: 2
+    type: LiPo 1800 mAh with PCM, non-magnetic
+    pinlabels: [B+, B-]
+    manufacturer: PowerStream
+    mpn: GM-NM103450-PCB
+    notes: Cut the pack's PH plug off
+
+  NTC Thermistor:
+    pincount: 2
+    type: NTC thermistor, 10 k
+    pinlabels: ['1', '2']
+    notes: |-
+      Taped to the cell
+      part not pinned in the BOM
+
+  BT1 Main Board End:
+    pincount: 4
+    type: SH receptacle housing, 4 pos
+    subtype: 1.0 mm
+    pinlabels: [NTC, GND, +BATT, GND]
+    manufacturer: JST
+    mpn: SHR-04V-S
+    pn: 455-1394-ND
+    image:
+      src: resources/SHR-housing-pin1.png
+      height: 110
+      caption: Pin 1 at the triangle
+    notes: Main board BT1 (SM04B-SRSS-TB)
+    additional_components:
+      -
+        type: Crimp contact, SH
+        subtype: 28-32 AWG
+        qty: 4
+        manufacturer: JST
+        mpn: SSH-003T-P0.2-H
+        pn: 455-2963-1-ND
+
+  BT1 Assembly:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |-
+      CID-BT1 BATTERY
+      Re-terminate the pack lead from PH to SH.
+      Never short B+ to B- while cutting.
+      Fit the pack lead end forward; the lead must
+      leave within 6.5 mm of the end's centre.
+
+cables:
+  Pack Lead:
+    wirecount: 2
+    type: Battery pack's own lead
+    length: 45 mm
+    colors: [RD, BK]
+    notes: |-
+      CAD route 24 mm max + strip, crimp, slack
+      SH contact rated 1.0 A on 28 AWG
+    additional_components:
+      -
+        type: Label on cable
+        subtype: CID-BT1 BATTERY
+        qty: 1
+  NTC Leads:
+    wirecount: 2
+    type: NTC's own leads
+    length: 45 mm
+    colors: [WH, WH]
+
+connections:
+  -
+    - Battery Pack: [1, 2]
+    - Pack Lead: [1, 2]
+    - BT1 Main Board End: [3, 4]
+  -
+    - NTC Thermistor: [1, 2]
+    - NTC Leads: [1, 2]
+    - BT1 Main Board End: [1, 2]
+  -
+    - BT1 Assembly  # WireViz 0.4 draws only what a connection set names

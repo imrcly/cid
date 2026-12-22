@@ -1,0 +1,149 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "VIN",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Input Voltage",
+   "power_domain": "VIN",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Package choice: AP2112K-3.3TRG1 is the 'K' = SOT25 package (Ordering Information, PDF p.12); SOT25 is the current name of the package formerly called SOT-23-5 (p.1, p.14). Pin numbers come from the 'SOT25 (Top View)' figure under Pin Assignments (PDF p.1, left figure) and the SOT25 column of the Pin Descriptions table (PDF p.2), and agree with the SOT25 numbers in the functional block diagram (p.2, legend D). The SO-8 and SOT89-5 (R5/R5A) numbering shown beside them is not used.",
+   "evidence": {
+    "page": 2,
+    "section": "Pin Descriptions (SOT25 column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "2"
+   ],
+   "name": "GND",
+   "type": "power_in",
+   "subtype": null,
+   "description": "GND",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": null,
+   "evidence": {
+    "page": 2,
+    "section": "Pin Descriptions (SOT25 column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "3"
+   ],
+   "name": "EN",
+   "type": "input",
+   "subtype": null,
+   "description": "Chip Enable, H - normal work, L - shutdown output",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": [
+    {
+     "min": 1.5,
+     "typ": null,
+     "max": 6.0,
+     "unit": "V",
+     "condition": "VIH: VEN high voltage, enable logic high (regulator on)",
+     "notes": "Same values in every AP2112-x.x table (p.4-8).",
+     "evidence": {
+      "page": 8,
+      "section": "AP2112-3.3 Electrical Characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": 0,
+     "typ": null,
+     "max": 0.4,
+     "unit": "V",
+     "condition": "VIL: VEN low voltage, enable logic low (regulator off)",
+     "notes": "Same values in every AP2112-x.x table (p.4-8).",
+     "evidence": {
+      "page": 8,
+      "section": "AP2112-3.3 Electrical Characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "Thresholds (p.8, AP2112-3.3 table): VIH (enable high, regulator on) min 1.5 V, max 6.0 V; VIL (enable low, regulator off) min 0 V, max 0.4 V. They are absolute levels; the datasheet does not reference them to VIN. Internal pull-down: the datasheet specifies an EN pull-down resistor, RPD = 3.0 Mohm typ (p.8), and draws a 3 Mohm resistor from EN to GND in the functional block diagram (p.2); no internal pull-up is shown or specified. An undriven EN is therefore pulled to GND (logic low, regulator off) - inferred from RPD; the datasheet has no explicit floating-EN statement and no 'do not float' warning. While disabled, VOUT is discharged to GND through 60 ohm (RDCHG typ, p.8; auto-discharge, p.1).",
+   "evidence": {
+    "page": 2,
+    "section": "Pin Descriptions (SOT25 column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "4"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "No Connection",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pin 4 is labelled NC in the SOT25 (Top View) Pin Assignments figure (p.1). The Pin Descriptions table (p.2) shows a dash in the SOT25 column of its NC row (no SOT25 pin number listed for NC), so the figure is the source for this pin's number. No guidance beyond 'No Connection'.",
+   "evidence": {
+    "page": 1,
+    "section": "Pin Assignments (SOT25 Top View)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "5"
+   ],
+   "name": "VOUT",
+   "type": "power_out",
+   "subtype": null,
+   "description": "Output Voltage",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Fixed 3.3 V output for this MPN. When the device is disabled the output is connected to GND through 60 ohm (RDCHG typ, p.8; auto-discharge function, p.1).",
+   "evidence": {
+    "page": 2,
+    "section": "Pin Descriptions (SOT25 column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+net,ref,current_a,source
+VBUS,U10,0.45,"ROUTING-2026-11-20.md Design currents"
+/Power/+SYS,U13,0.3,"M88B laser through U13, M88X manual p.7"
+/Power/+SYS,U11,0.1,"ROUTING-2026-11-20.md Design currents, remainder of 0.4 A"
++BATT,U10,0.4,"ROUTING-2026-11-20.md Design currents"
++3V3_LASER,J3,0.3,"M88X manual p.7"
++3V3,Q1,0.15,"upper bound split of the 0.2 A rail: display"
++3V3,U4,0.05,"upper bound split of the 0.2 A rail: MCU"
+/MCU/+3V3_DISP,J5,0.2,"upper bound"
+Net-(U4-VBUS),U4,0.05,"upper bound"

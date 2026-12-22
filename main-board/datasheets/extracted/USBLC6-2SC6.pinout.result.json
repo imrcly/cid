@@ -1,0 +1,142 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:29Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "I/O1",
+   "type": "passive",
+   "subtype": null,
+   "description": "Protected data line 1 (I/O1): node between the two line-1 steering diodes (Figure 1). Same line as pin 6.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Package for this extraction: SOT23-6L (USBLC6-2SC6, 'SC6'); the PDF also covers USBLC6-2P6 in SOT-666, not extracted here. Pass-through pairs, internally the same line: pins 1 and 6 = I/O1, pins 3 and 4 = I/O2 (Figure 1, p1, labels both pins of each pair identically and joins them at one node; Figure 16, p9, PSpice model joins D+in/D+out and D-in/D-out at one node each, through series LI/O 750 pH + RI/O 110 m\u03a9 per side per Figure 17). Application diagrams (p8, p9): VBUS pin goes to the USB VBUS line with a capacitor to ground (value not shown) in Figure 14, to +VCC with 100 nF to ground in Figure 15, and CBUS = 100 nF in Figure 18; GND pin goes to ground in Figures 14, 15 and 18. Figure 18 example routing: D+ in at pin 1 and out at pin 6, D- in at pin 3 and out at pin 4.",
+   "evidence": {
+    "page": 1,
+    "section": "Figure 1. Functional diagram (top view)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "2"
+   ],
+   "name": "GND",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Ground: lower rail of the steering-diode array and one terminal of the central TRANSIL (Figure 1).",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Application diagrams connect GND to circuit ground: Figure 14 (p8) USB 2.0 port - GND pin on the GND line running between the USB connector GND and the transceiver GND; Figure 15 (p8) Ethernet - GND pin to the ground symbol; Figure 18 (p9) layout - GND trace from pin 2 returns the CBUS = 100 nF capacitor. Text (p5, section 2.3): keep the track from the GND plane to the GND pin as short as possible.",
+   "evidence": {
+    "page": 1,
+    "section": "Figure 1. Functional diagram (top view)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "3"
+   ],
+   "name": "I/O2",
+   "type": "passive",
+   "subtype": null,
+   "description": "Protected data line 2 (I/O2): node between the two line-2 steering diodes (Figure 1). Same line as pin 4.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pass-through pair: pins 3 and 4 are internally the same line I/O2 (Figure 1, p1; Figure 16, p9). Figure 18 (p9) example routing: D- enters at pin 3. The other pair is pins 1 and 6 (I/O1).",
+   "evidence": {
+    "page": 1,
+    "section": "Figure 1. Functional diagram (top view)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "4"
+   ],
+   "name": "I/O2",
+   "type": "passive",
+   "subtype": null,
+   "description": "Protected data line 2 (I/O2): same node as pin 3 (Figure 1).",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pass-through pair: pins 3 and 4 are internally the same line I/O2 (Figure 1, p1; Figure 16, p9). Figure 18 (p9) example routing: D- leaves at pin 4. The other pair is pins 1 and 6 (I/O1).",
+   "evidence": {
+    "page": 1,
+    "section": "Figure 1. Functional diagram (top view)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "5"
+   ],
+   "name": "VBUS",
+   "type": "power_in",
+   "subtype": null,
+   "description": "VBUS: upper rail of the steering-diode array and the other terminal of the central TRANSIL (Figure 1); the protected supply/bus line ('Protects VBUS', p1).",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Application diagrams connect VBUS to the supply/bus rail: Figure 14 (p8) USB 2.0 port - VBUS pin on the USB VBUS line (USB connector VBUS to transceiver VBUS) with a capacitor to ground drawn on that line (value not given in Figure 14); Figure 15 (p8) Ethernet - VBUS pin to +VCC with 100 nF to ground; Figure 18 (p9) layout - CBUS = 100 nF from the VBUS trace to GND. Text (p5, section 2.3): keep the track from VCC to the VBUS pin as short as possible. No power_domain is set because the datasheet has no recommended-operating table (base.recommended_operating is empty).",
+   "evidence": {
+    "page": 1,
+    "section": "Figure 1. Functional diagram (top view)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "6"
+   ],
+   "name": "I/O1",
+   "type": "passive",
+   "subtype": null,
+   "description": "Protected data line 1 (I/O1): same node as pin 1 (Figure 1).",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pass-through pair: pins 1 and 6 are internally the same line I/O1 (Figure 1, p1; Figure 16, p9). Figure 18 (p9) example routing: D+ leaves at pin 6. The other pair is pins 3 and 4 (I/O2).",
+   "evidence": {
+    "page": 1,
+    "section": "Figure 1. Functional diagram (top view)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "task_id": "scout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:11:51Z",
+ "model_tier": "B",
+ "model_id": "claude-sonnet (subagent)",
+ "data": {
+  "mpn": "BQ24075RGTR",
+  "metadata": {
+   "manufacturer": "Texas Instruments",
+   "datasheet_revision": "SLUS810N",
+   "datasheet_date": "2021-10",
+   "page_count": 53,
+   "source_url": null,
+   "is_family_pdf": true,
+   "family_member_mpns": [
+    "BQ24072",
+    "BQ24073",
+    "BQ24074",
+    "BQ24075",
+    "BQ24076",
+    "BQ24078",
+    "BQ24079",
+    "BQ24072T",
+    "BQ24075T",
+    "BQ24079T"
+   ]
+  },
+  "categories": [
+   "regulator"
+  ],
+  "extraction_pages": {
+   "base": [
+    1,
+    10,
+    11,
+    12,
+    13,
+    14,
+    44,
+    50
+   ],
+   "pinout": [
+    1,
+    8,
+    9,
+    38
+   ],
+   "regulator": [
+    1,
+    6,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    19,
+    21,
+    22,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    34,
+    35,
+    38
+   ]
+  },
+  "quality_verdict": {
+   "verdict": "extractable",
+   "reason": null
+  }
+ }
+}

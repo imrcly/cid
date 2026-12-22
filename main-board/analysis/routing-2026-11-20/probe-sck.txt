@@ -1,0 +1,68 @@
+== decoupling: caps on each IC supply net, nearest first
+  U1 C24 0.1uF on +3V3: 1.24 mm to the pin; GND vias within 1 mm of its GND pad: 3 (nearest 0.33 mm)
+  U1 C13 0.1uF on +3V3: 1.64 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.35 mm)
+  U1 C25 1uF on +3V3: 2.23 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U2 C32 0.1uF on +3V3: 1.30 mm to the pin; GND vias within 1 mm of its GND pad: 3 (nearest 0.33 mm)
+  U2 C14 0.1uF on +3V3: 1.64 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.34 mm)
+  U2 C33 1uF on +3V3: 2.30 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.36 mm)
+  U3 C20 0.1uF on +3V3: 1.33 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.36 mm)
+  U3 C30 0.1uF on +3V3: 1.47 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.35 mm)
+  U3 C21 10uF on +3V3: 2.42 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.35 mm)
+  U4 C7 4.7uF on +3V3: 1.86 mm to the pin; GND vias within 1 mm of its GND pad: 3 (nearest 0.35 mm)
+  U4 C8 0.1uF on +3V3: 1.99 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.36 mm)
+  U10 C11 10uF on +BATT: 0.61 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.33 mm)
+  U10 C29 10uF on /Power/+SYS: 0.98 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.23 mm)
+  U10 C10 1uF on VBUS: 1.13 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.50 mm)
+  U10 C26 1uF on /Power/+SYS: 5.49 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U10 C27 0.1uF on /Power/+SYS: 5.51 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.31 mm)
+  U11 C6 1uF on +3V3: 0.58 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U11 C5 0.1uF on /Power/+SYS: 1.10 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.53 mm)
+  U11 C4 1uF on /Power/+SYS: 2.08 mm to the pin; GND vias within 1 mm of its GND pad: 3 (nearest 0.37 mm)
+  U11 C26 1uF on /Power/+SYS: 3.11 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U11 C27 0.1uF on /Power/+SYS: 4.16 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.31 mm)
+  U11 C29 10uF on /Power/+SYS: 5.22 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.23 mm)
+  U11 C25 1uF on +3V3: 5.73 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U11 C24 0.1uF on +3V3: 5.76 mm to the pin; GND vias within 1 mm of its GND pad: 3 (nearest 0.33 mm)
+  U13 C27 0.1uF on /Power/+SYS: 0.77 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.31 mm)
+  U13 C28 1uF on +3V3_LASER: 1.19 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U13 C26 1uF on /Power/+SYS: 1.82 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.37 mm)
+  U13 C4 1uF on /Power/+SYS: 2.96 mm to the pin; GND vias within 1 mm of its GND pad: 3 (nearest 0.37 mm)
+  U13 C5 0.1uF on /Power/+SYS: 4.01 mm to the pin; GND vias within 1 mm of its GND pad: 2 (nearest 0.53 mm)
+
+== edge-only pad contacts
+  R21.2 /MCU/I2C_A_SCL pad x 112.005-112.645 y 127.495-128.035
+    track w 0.2 (109.593866, 127.79)->(112.7, 127.79) ends inside pad [False, False], overlap 0.1280 mm2, overlap width 0.640 x 0.200
+    track w 0.2 (112.7, 127.79)->(115.24, 127.79) ends inside pad [False, False], overlap 0.0053 mm2, overlap width 0.045 x 0.167
+  U10.17 GND pad x 112.335-114.015 y 147.780-149.460
+    track w 0.2 (112.924781, 148.37)->(113.174781, 148.62) ends inside pad [True, True], overlap 0.1021 mm2, overlap width 0.450 x 0.450
+    track w 0.2 (112.424781, 149.37)->(113.174781, 148.62) ends inside pad [True, True], overlap 0.2423 mm2, overlap width 0.940 x 0.940
+    track w 0.2 (112.924781, 150.07)->(112.924781, 148.87) ends inside pad [False, True], overlap 0.1337 mm2, overlap width 0.200 x 0.690
+    track w 0.2 (111.774781, 149.37)->(112.424781, 149.37) ends inside pad [False, True], overlap 0.0319 mm2, overlap width 0.190 x 0.190
+    track w 0.2 (112.924781, 147.17)->(112.924781, 148.37) ends inside pad [False, True], overlap 0.1337 mm2, overlap width 0.200 x 0.690
+    track w 0.2 (112.924781, 148.87)->(113.174781, 148.62) ends inside pad [True, True], overlap 0.1021 mm2, overlap width 0.450 x 0.450
+
+== USB nets: vias and track layers
+  /MCU/Dm: 30.9 mm on ['F.Cu'], 0 vias
+  /MCU/Dp: 30.0 mm on ['F.Cu'], 0 vias
+  /MCU/J1_D+: 5.6 mm on ['F.Cu'], 0 vias
+  /MCU/J1_D-: 7.2 mm on ['F.Cu'], 0 vias
+  Net-(U4-D+): 10.9 mm on ['F.Cu'], 0 vias
+  Net-(U4-D-): 9.5 mm on ['F.Cu'], 0 vias
+
+== clock and USB tracks: copper gap to other nets' tracks on the same layer (3 W = edge gap 2 W)
+  /MCU/DISP_SCK: nothing within 2 W
+  Net-(U4-P0.24): nothing within 2 W
+  /MCU/SWDCLK: nothing within 2 W
+  /MCU/Dp: nothing within 2 W
+  /MCU/Dm: nothing within 2 W
+  /MCU/J1_D+: nothing within 2 W
+  /MCU/J1_D-: nothing within 2 W
+  Net-(U4-D+): nothing within 2 W
+  Net-(U4-D-): nothing within 2 W
+
+== clock layer changes: nearest GND via, and the In2 copper under each clock's B.Cu run
+  /MCU/DISP_SCK via (124.85,120.45): nearest GND via 0.70 mm
+  /MCU/DISP_SCK via (109.20,110.01): nearest GND via 0.70 mm
+  /MCU/DISP_SCK B.Cu run 25.8 mm: over In2 GND 24.9 mm
+  /MCU/SWDCLK via (106.03,111.50): nearest GND via 0.80 mm
+  /MCU/SWDCLK B.Cu run 17.7 mm: over In2 GND 16.5 mm

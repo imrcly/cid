@@ -1,0 +1,54 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:19:12Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "Cathode",
+   "type": "passive",
+   "subtype": "cathode",
+   "description": "Cathode, the '-' terminal. The datasheet Schematic labels pad 1 '-' with the diode-symbol bar on the pad-1 side; the Polarity Mark (small black triangle on the body) sits at the pad-1 end, and the triangle in the Dimensions top view points at pad 1.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Single-variant datasheet (150060RS75000), 0603 chip LED with two pads. Pad 2 is the anode. The Polarity Mark end is the cathode end.",
+   "evidence": {
+    "page": 1,
+    "section": "Schematic; Dimensions [mm] (Polarity Mark)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  {
+   "numbers": [
+    "2"
+   ],
+   "name": "Anode",
+   "type": "passive",
+   "subtype": "anode",
+   "description": "Anode, the '+' terminal. The datasheet Schematic labels pad 2 '+', on the triangle-base side of the diode symbol, opposite the Polarity Mark end.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pad 1 is the cathode. Reverse voltage rating is 5 V (base.absolute_max.VREV_max).",
+   "evidence": {
+    "page": 1,
+    "section": "Schematic; Dimensions [mm] (Polarity Mark)",
+    "confidence": "high",
+    "method": "curve"
+   }
+  }
+ ]
+}

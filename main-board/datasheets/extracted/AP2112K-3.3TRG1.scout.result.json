@@ -1,0 +1,71 @@
+{
+ "task_id": "scout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:08:35Z",
+ "model_tier": "B",
+ "model_id": "claude-sonnet (subagent)",
+ "data": {
+  "mpn": "AP2112K-3.3TRG1",
+  "metadata": {
+   "manufacturer": "Diodes Incorporated",
+   "datasheet_revision": "DS39724 Rev. 2 - 2",
+   "datasheet_date": "2017-06",
+   "page_count": 18,
+   "source_url": null,
+   "is_family_pdf": true,
+   "family_member_mpns": [
+    "AP2112K-1.2TRG1",
+    "AP2112K-1.8TRG1",
+    "AP2112K-2.5TRG1",
+    "AP2112K-2.6TRG1",
+    "AP2112K-3.3TRG1",
+    "AP2112M-1.2TRG1",
+    "AP2112M-1.8TRG1",
+    "AP2112M-2.5TRG1",
+    "AP2112M-2.6TRG1",
+    "AP2112M-3.3TRG1",
+    "AP2112R5-1.2TRG1",
+    "AP2112R5-1.8TRG1",
+    "AP2112R5-2.5TRG1",
+    "AP2112R5-2.6TRG1",
+    "AP2112R5-3.3TRG1",
+    "AP2112R5A-1.2TRG1",
+    "AP2112R5A-1.8TRG1",
+    "AP2112R5A-2.5TRG1",
+    "AP2112R5A-2.6TRG1",
+    "AP2112R5A-3.3TRG1"
+   ]
+  },
+  "categories": [
+   "regulator"
+  ],
+  "extraction_pages": {
+   "base": [
+    1,
+    3,
+    8,
+    12,
+    14
+   ],
+   "pinout": [
+    1,
+    2,
+    12
+   ],
+   "regulator": [
+    1,
+    2,
+    3,
+    8,
+    10,
+    11,
+    12
+   ]
+  },
+  "quality_verdict": {
+   "verdict": "extractable",
+   "reason": null
+  }
+ }
+}

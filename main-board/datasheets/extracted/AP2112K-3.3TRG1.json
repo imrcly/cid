@@ -1,0 +1,638 @@
+{
+  "base": {
+    "absolute_max": {
+      "TJ_max": [
+        {
+          "condition": "Operating junction temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": 150,
+          "min": null,
+          "notes": "Table row 'Operating Junction Temperature Range' lists a single value, +150.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TLEAD_max": [
+        {
+          "condition": "Lead temperature, soldering, 10 seconds",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": 260,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": 150,
+          "min": -65,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VIN_max": [
+        {
+          "condition": "Power supply voltage",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": 6.5,
+          "min": null,
+          "notes": "Datasheet symbol is VCC ('Power Supply Voltage'); it is the VIN supply pin.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Features and Notes 1-2"
+        },
+        "mark": "RoHS",
+        "rating": "Fully EU Directive 2002/95/EC (RoHS) and 2011/65/EU (RoHS 2) compliant"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Features and Note 1"
+        },
+        "mark": "Pb-Free",
+        "rating": "Totally lead-free; no purposely added lead"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "prose",
+          "page": 1,
+          "section": "Features and Note 3"
+        },
+        "mark": "Halogen-Free",
+        "rating": "Halogen- and antimony-free 'Green' device: <900 ppm bromine, <900 ppm chlorine (<1500 ppm total Br + Cl), <1000 ppm antimony compounds"
+      }
+    ],
+    "description": "600 mA CMOS LDO regulator with enable, fixed 3.3 V output, SOT25 package (ordering code K, formerly named SOT-23-5)",
+    "esd": {
+      "HBM": [
+        {
+          "condition": "Human Body Model",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Also stated in Features (p.1): ESD HBM 4000 V.",
+          "typ": 4000,
+          "unit": "V"
+        }
+      ],
+      "MM": [
+        {
+          "condition": "Machine Model",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Also stated in Features (p.1): ESD MM 400 V. No CDM rating is published.",
+          "typ": 400,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "low-dropout (LDO) linear regulator with enable",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": {
+        "height": 1.1,
+        "length": 3.0,
+        "width": 1.6
+      },
+      "code": "SOT25 (SOT-23-5)",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 14,
+        "section": "Package Outline Dimensions, SOT25 (typ: H body length 3.00, B body width 1.60, K body thickness 1.10, D pitch 0.95 mm)"
+      },
+      "pin_count": 5,
+      "pitch_mm": 0.95,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Input Voltage",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Pin Descriptions (SOT25 column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VIN",
+        "notes": "Package choice: AP2112K-3.3TRG1 is the 'K' = SOT25 package (Ordering Information, PDF p.12); SOT25 is the current name of the package formerly called SOT-23-5 (p.1, p.14). Pin numbers come from the 'SOT25 (Top View)' figure under Pin Assignments (PDF p.1, left figure) and the SOT25 column of the Pin Descriptions table (PDF p.2), and agree with the SOT25 numbers in the functional block diagram (p.2, legend D). The SO-8 and SOT89-5 (R5/R5A) numbering shown beside them is not used.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VIN",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "GND",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Pin Descriptions (SOT25 column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": null,
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Chip Enable, H - normal work, L - shutdown output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Pin Descriptions (SOT25 column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "EN",
+        "notes": "Thresholds (p.8, AP2112-3.3 table): VIH (enable high, regulator on) min 1.5 V, max 6.0 V; VIL (enable low, regulator off) min 0 V, max 0.4 V. They are absolute levels; the datasheet does not reference them to VIN. Internal pull-down: the datasheet specifies an EN pull-down resistor, RPD = 3.0 Mohm typ (p.8), and draws a 3 Mohm resistor from EN to GND in the functional block diagram (p.2); no internal pull-up is shown or specified. An undriven EN is therefore pulled to GND (logic low, regulator off) - inferred from RPD; the datasheet has no explicit floating-EN statement and no 'do not float' warning. While disabled, VOUT is discharged to GND through 60 ohm (RDCHG typ, p.8; auto-discharge, p.1).",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": [
+          {
+            "condition": "VIH: VEN high voltage, enable logic high (regulator on)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 8,
+              "section": "AP2112-3.3 Electrical Characteristics"
+            },
+            "max": 6.0,
+            "min": 1.5,
+            "notes": "Same values in every AP2112-x.x table (p.4-8).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL: VEN low voltage, enable logic low (regulator off)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 8,
+              "section": "AP2112-3.3 Electrical Characteristics"
+            },
+            "max": 0.4,
+            "min": 0,
+            "notes": "Same values in every AP2112-x.x table (p.4-8).",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": null,
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "No Connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Pin Assignments (SOT25 Top View)"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Pin 4 is labelled NC in the SOT25 (Top View) Pin Assignments figure (p.1). The Pin Descriptions table (p.2) shows a dash in the SOT25 column of its NC row (no SOT25 pin number listed for NC), so the figure is the source for this pin's number. No guidance beyond 'No Connection'.",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Output Voltage",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Pin Descriptions (SOT25 column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VOUT",
+        "notes": "Fixed 3.3 V output for this MPN. When the device is disabled the output is connected to GND through 60 ohm (RDCHG typ, p.8; auto-discharge function, p.1).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_out"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": "Ambient operation temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Recommended Operating Conditions"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VIN": [
+        {
+          "condition": "Supply voltage",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Recommended Operating Conditions"
+          },
+          "max": 6.0,
+          "min": 2.5,
+          "notes": "Family-wide table (all AP2112 output options). For the 3.3 V option the electrical characteristics are tested at VIN = 4.3 V (line regulation 4.3 V to 6 V, p.8), and the output only regulates while VIN exceeds VOUT plus dropout.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "thermal": {
+      "t_otsd": [
+        {
+          "condition": "Thermal shutdown temperature (TOTSD)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "AP2112-3.3 Electrical Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 160,
+          "unit": "\u00b0C"
+        }
+      ],
+      "t_otsd_hyst": [
+        {
+          "condition": "Thermal shutdown hysteresis (THYOTSD)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "AP2112-3.3 Electrical Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": null,
+          "typ": 25,
+          "unit": "\u00b0C"
+        }
+      ],
+      "theta_ja": [
+        {
+          "condition": "Junction to ambient, no heatsink, SOT25 package",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Row of the Absolute Maximum Ratings table (Rating column); no test-board or copper-area description is given. Other packages in the row (SO-8 114, SOT89-5 120) do not apply.",
+          "typ": 184,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jc": [
+        {
+          "condition": "Junction to case, SOT25 package",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 8,
+            "section": "AP2112-3.3 Electrical Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Electrical Characteristics row 'Thermal Resistance (Junction to Case)', identical in every AP2112-x.x table (p.4-8). Other packages (SO-8 75, SOT89-5 47) do not apply.",
+          "typ": 96,
+          "unit": "\u00b0C/W"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "regulator"
+  ],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:46:57Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "AP2112K-3.3TRG1.plan.json",
+    "quality_score": 93
+  },
+  "regulator": {
+    "cin_min": [
+      {
+        "condition": "CIN = 1 uF in the typical application circuit; X7R or X5R dielectric recommended if ceramic",
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 2,
+          "section": "Typical Applications Circuit (Note 4)"
+        },
+        "max": null,
+        "min": 1e-06,
+        "notes": "The datasheet gives 1.0 uF as the input capacitor value but does not state a minimum; stored as min because smaller values are not characterized.",
+        "typ": null,
+        "unit": "F"
+      }
+    ],
+    "compensation_pin": null,
+    "cout_min": [
+      {
+        "condition": "COUT = 1 uF; Features: 'Stable with 1.0uF Flexible Cap: Ceramic, Tantalum and Aluminum Electrolytic'",
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features"
+        },
+        "max": null,
+        "min": 1e-06,
+        "notes": "The datasheet states stability with 1.0 uF and uses COUT = 1 uF in the typical application circuit and every electrical-characteristics table, but does not state a minimum; stored as min because smaller values are not characterized.",
+        "typ": null,
+        "unit": "F"
+      }
+    ],
+    "dropout": [
+      {
+        "condition": "IOUT = 600 mA (rated load), typical TA = +25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 0.4,
+        "min": null,
+        "notes": "Table prints 250 mV typ / 400 mV max. Features (p.1): 'Low Dropout Voltage (3.3V): 250mV (Typ.) @IOUT = 600mA'.",
+        "typ": 0.25,
+        "unit": "V"
+      },
+      {
+        "condition": "IOUT = 300 mA, typical TA = +25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 0.2,
+        "min": null,
+        "notes": "Table prints 125 mV typ / 200 mV max.",
+        "typ": 0.125,
+        "unit": "V"
+      },
+      {
+        "condition": "IOUT = 10 mA, typical TA = +25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 0.008,
+        "min": null,
+        "notes": "Table prints 5 mV typ / 8 mV max.",
+        "typ": 0.005,
+        "unit": "V"
+      }
+    ],
+    "enable_pin": "3",
+    "feedback_pin": null,
+    "inductor_range": null,
+    "iout_max": [
+      {
+        "condition": "Guaranteed output current: IOUT(MAX) min 600 mA at VIN = 4.3 V, VOUT = 3.251 V to 3.350 V, typical TA = +25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 0.6,
+        "min": null,
+        "notes": "The table prints 600 mA in the Min column of IOUT(MAX), and the Description (p.1) says 'guaranteed 600mA (min.) continuous load current'. Stored as max = rated continuous output current; a unit may deliver more but that is not guaranteed. Short-circuit foldback limit is 50 mA typ at VOUT = 0 V (ISHORT).",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "line_regulation": [
+      {
+        "condition": "4.3 V <= VIN <= 6 V, IOUT = 30 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 0.1,
+        "min": -0.1,
+        "notes": "Datasheet unit is %/V, i.e. (dVOUT/VOUT)/dVIN: percent change of VOUT per volt of VIN. The schema unit list has no per-volt unit, so the numbers are stored as printed with unit '%'.",
+        "typ": 0.02,
+        "unit": "%"
+      }
+    ],
+    "load_regulation": [
+      {
+        "condition": "VIN = 4.3 V, 1 mA <= IOUT <= 600 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 1,
+        "min": -1,
+        "notes": "Datasheet unit is %/A, i.e. (dVOUT/VOUT)/dIOUT: percent change of VOUT per amp of load current. The schema unit list has no per-amp unit, so the numbers are stored as printed with unit '%'.",
+        "typ": 0.2,
+        "unit": "%"
+      }
+    ],
+    "power_good_pin": null,
+    "psrr": [
+      {
+        "condition": "f = 100 Hz, ripple 0.5 Vp-p, VIN = 4.3 V, IOUT = 100 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Table prints 65 (dB of rejection); Features (p.1) writes it as -65 dB.",
+        "typ": 65,
+        "unit": "dB"
+      },
+      {
+        "condition": "f = 1 kHz, ripple 0.5 Vp-p, VIN = 4.3 V, IOUT = 100 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 65,
+        "unit": "dB"
+      }
+    ],
+    "reference_voltage": null,
+    "sequencing": null,
+    "stability_conditions": {
+      "cap_types_allowed": [
+        "ceramic_x5r",
+        "ceramic_x7r",
+        "tantalum",
+        "electrolytic"
+      ],
+      "esr_range": null,
+      "evidence": {
+        "confidence": "medium",
+        "method": "prose",
+        "page": 1,
+        "section": "Features"
+      },
+      "notes": "Features (p.1): 'Stable with 1.0uF Flexible Cap: Ceramic, Tantalum and Aluminum Electrolytic' (aluminum electrolytic mapped to 'electrolytic'). Note 4 (p.2) recommends X7R or X5R dielectric when a 1.0 uF ceramic capacitor is used as input/output capacitor, so only those two ceramic classes are listed; C0G, X7S and other ceramic classes are not addressed by the datasheet. No ESR range and no minimum/maximum output capacitance is published, only the 1.0 uF value."
+    },
+    "switching_freq": null,
+    "topology": "ldo",
+    "vin_range": [
+      {
+        "condition": "Recommended operating supply voltage",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "Recommended Operating Conditions"
+        },
+        "max": 6.0,
+        "min": 2.5,
+        "notes": "Family-wide table (all AP2112 output options). For the 3.3 V option the electrical characteristics are tested at VIN = 4.3 V (p.8) and the output only regulates while VIN exceeds VOUT plus dropout.",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vout_range": [
+      {
+        "condition": "VIN = 4.3 V, 1 mA <= IOUT <= 30 mA, typical TA = +25 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "calculated",
+          "page": 8,
+          "section": "AP2112-3.3 Electrical Characteristics"
+        },
+        "max": 3.3495,
+        "min": 3.2505,
+        "notes": "Fixed 3.3 V option (AP2112K-3.3TRG1, Ordering Information p.12). The table prints min/max as 'VOUT*98.5%' and 'VOUT*101.5%' (+/-1.5% accuracy); resolved with VOUT = 3.3 V to 3.2505 V and 3.3495 V. typ 3.3 V is printed directly.",
+        "typ": 3.3,
+        "unit": "V"
+      }
+    ]
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "regulator": "0.3"
+    }
+  },
+  "source": {
+    "datasheet_date": "2017-06",
+    "datasheet_revision": "DS39724 Rev. 2 - 2",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\AP2112.pdf",
+    "manufacturer": "Diodes Incorporated",
+    "mpn": "AP2112K-3.3TRG1",
+    "page_count": 18,
+    "sha256": "sha256:ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f",
+    "source_url": null
+  }
+}

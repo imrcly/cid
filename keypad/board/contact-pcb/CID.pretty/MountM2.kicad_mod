@@ -1,0 +1,69 @@
+(footprint "MountM2"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "10.0")
+		(layer "F.Cu")
+		(uuid "00000000-0000-0000-0000-000000000080")
+		(property "Reference" "H1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b066e53e-2486-4359-925c-96b1bf6f93ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e3f59f0e-24c6-4dea-98de-0e549bd4d8fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83d9705d-5525-4efd-96cb-9bfbc16f6bad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "969abb3d-d679-416d-9476-410dc5369f32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "MountingHole*")
+		(sheetname "/")
+		(sheetfile "contact-pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "00000000-0000-0000-0000-000000000081")
+		)
+		(embedded_fonts no)
+	)

@@ -1,0 +1,199 @@
+{
+ "task_id": "regulator",
+ "schema_version": "0.3",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "topology": "ldo",
+  "vin_range": [
+   {
+    "min": 4.35,
+    "typ": null,
+    "max": 6.4,
+    "unit": "V",
+    "condition": "IN operating voltage range, BQ24072/73/75/79 columns (applies to BQ24075)",
+    "notes": "The pin table (p.8) gives the operating range as 4.35 V to 6.6 V for BQ24072/73/75/79; VOVP is 6.4/6.6/6.8 V min/typ/max (p.12).",
+    "evidence": {
+     "page": 10,
+     "section": "8.3 Recommended Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": 4.35,
+    "typ": null,
+    "max": 26,
+    "unit": "V",
+    "condition": "IN voltage range (recommended operating, all family members)",
+    "notes": "'The input can accept voltages up to 26 V without damage but operation is suspended.' (p.8). Absolute maximum IN is 28 V (p.10).",
+    "evidence": {
+     "page": 10,
+     "section": "8.3 Recommended Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "vout_range": [
+   {
+    "min": 5.4,
+    "typ": 5.5,
+    "max": 5.6,
+    "unit": "V",
+    "condition": "VO(REG): OUT pin voltage regulation (BQ24075, BQ24079), VIN > VOUT + VDO(IN-OUT)",
+    "notes": "Fixed system output: Device Comparison Table (p.6) lists VOUT(REG) = 5.5 V for BQ24075 (BQ24072 tracks VBAT + 225 mV). 'When the input is out of the operation range, OUT is connected to VBAT except when SYSOFF is high (BQ24075 and BQ24079 only).' (p.8; the BAT-to-OUT FET is Q2, p.19). The BAT pin charge-regulation voltage VBAT(REG) is a separate regulated output: 4.16/4.20/4.23 V min/typ/max for BQ24072/73/74/75 (p.13).",
+    "evidence": {
+     "page": 12,
+     "section": "8.5 Electrical Characteristics (Power Path)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "iout_max": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 4.5,
+    "unit": "A",
+    "condition": "IOUT: Current, OUT pin (Recommended Operating Conditions)",
+    "notes": "Absolute maximum continuous OUT current is 5 A (p.10).",
+    "evidence": {
+     "page": 10,
+     "section": "8.3 Recommended Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": null,
+    "max": 1.5,
+    "unit": "A",
+    "condition": "IIN: Input current, IN pin (Recommended Operating Conditions); programmable input current limit range 200 mA to 1500 mA",
+    "notes": "'The input current includes the system load and the battery charge current.' (ILIM pin description, p.8). Input limit is set by EN1/EN2 (USB100 / USB500) or the ILIM resistor (IIN-MAX = KILIM/RILIM, p.21).",
+    "evidence": {
+     "page": 10,
+     "section": "8.3 Recommended Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": null,
+    "max": 1.5,
+    "unit": "A",
+    "condition": "ICHG: Current, BAT pin (Charging) (Recommended Operating Conditions); fast charge current range 100 mA to 1500 mA (p.13)",
+    "notes": "Footnote 2: 'The IC operational charging life is reduced to 20,000 hours, when charging at 1.5A and 125\u00b0C. The thermal regulation feature reduces charge current if the IC's junction temperature reaches 125\u00b0C; thus without a good thermal design the maximum programmed charge current may not be reached.'",
+    "evidence": {
+     "page": 10,
+     "section": "8.3 Recommended Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "reference_voltage": null,
+  "feedback_pin": null,
+  "compensation_pin": null,
+  "enable_pin": "4",
+  "power_good_pin": "7",
+  "cin_min": [
+   {
+    "min": 1e-06,
+    "typ": null,
+    "max": 1e-05,
+    "unit": "F",
+    "condition": "Bypass capacitor from IN to VSS (IN pin description): 1 \u03bcF to 10 \u03bcF",
+    "notes": "'Connect bypass capacitor 1 \u03bcF to 10 \u03bcF to VSS.' 9.3.4.1 (p.21): the input capacitance 'must be selected small enough to prevent a violation (<10 \u03bcF)' of the USB-IF inrush test. Typical Application Circuit (p.1) and Figure 10-13 (p.38): C1 = 1 \u03bcF.",
+    "evidence": {
+     "page": 8,
+     "section": "7 Pin Configuration and Functions (Table 7-1, IN row)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "cout_min": [
+   {
+    "min": 4.7e-06,
+    "typ": null,
+    "max": 4.7e-05,
+    "unit": "F",
+    "condition": "Bypass capacitor from OUT to VSS, ceramic (OUT pin description): 4.7 \u03bcF to 47 \u03bcF",
+    "notes": "'Bypass OUT to VSS with a 4.7-\u03bcF to 47-\u03bcF ceramic capacitor.' Typical Application Circuit (p.1) and Figure 10-13 (p.38): C2 = 4.7 \u03bcF.",
+    "evidence": {
+     "page": 8,
+     "section": "7 Pin Configuration and Functions (Table 7-1, OUT row)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": 4.7e-06,
+    "typ": null,
+    "max": 4.7e-05,
+    "unit": "F",
+    "condition": "Bypass capacitor from BAT to VSS, ceramic (BAT pin description): 4.7 \u03bcF to 47 \u03bcF",
+    "notes": "'Bypass BAT to VSS with a 4.7-\u03bcF to 47-\u03bcF ceramic capacitor.' Typical Application Circuit (p.1) and Figure 10-13 (p.38): C3 = 4.7 \u03bcF.",
+    "evidence": {
+     "page": 8,
+     "section": "7 Pin Configuration and Functions (Table 7-1, BAT row)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "inductor_range": null,
+  "switching_freq": null,
+  "dropout": [
+   {
+    "min": null,
+    "typ": 0.3,
+    "max": 0.475,
+    "unit": "V",
+    "condition": "VDO(IN-OUT) = VIN - VOUT; VIN = 4.3 V, IIN = 1 A, VBAT = 4.2 V",
+    "notes": null,
+    "evidence": {
+     "page": 12,
+     "section": "8.5 Electrical Characteristics (Power Path)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": 0.05,
+    "max": 0.1,
+    "unit": "V",
+    "condition": "VDO(BAT-OUT) = VBAT - VOUT; IOUT = 1 A, VIN = 0 V, VBAT > 3 V",
+    "notes": null,
+    "evidence": {
+     "page": 12,
+     "section": "8.5 Electrical Characteristics (Power Path)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "psrr": null,
+  "line_regulation": null,
+  "load_regulation": null,
+  "stability_conditions": {
+   "cap_types_allowed": [],
+   "esr_range": null,
+   "notes": "The datasheet specifies ceramic capacitors but prints no dielectric class (X5R/X7R/C0G) and no ESR window, so cap_types_allowed is left empty. Printed values: IN 1 \u03bcF to 10 \u03bcF, OUT 4.7 \u03bcF to 47 \u03bcF ceramic, BAT 4.7 \u03bcF to 47 \u03bcF ceramic (Table 7-1, p.8). 10.2.2.5 (p.35): 'all that is needed is a high-frequency decoupling capacitor (ceramic) on the power pin, input, output and battery pins. Using the values shown on the application diagram, is recommended.' (C1 = 1 \u03bcF IN, C2 = 4.7 \u03bcF OUT, C3 = 4.7 \u03bcF BAT, p.1 and p.38). Values can be adjusted 'toward the minimum recommended values (DC load application) or higher values for fast high amplitude pulsed load applications.' 'Ceramic capacitors are tested to 2x their rated values so a 16-V capacitor may be adequate for a 30-V transient (verify tested rating with capacitor manufacturer).'",
+   "evidence": {
+    "page": 35,
+    "section": "10.2.2.5 Selecting IN, OUT, and BAT Pin Capacitors",
+    "confidence": "medium",
+    "method": "prose"
+   }
+  },
+  "sequencing": null
+ }
+}

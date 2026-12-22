@@ -1,0 +1,1319 @@
+{
+  "base": {
+    "absolute_max": {
+      "Sg_max": [
+        {
+          "condition": "Acceleration for 0.3 ms (mechanical shock)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": 3000,
+          "min": null,
+          "notes": "Datasheet unit is g (multiples of standard gravity); the SpecValue unit list has no acceleration unit, so unit is null and the value is the number of g.",
+          "typ": null,
+          "unit": null
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Vany_pin_max": [
+        {
+          "condition": "Any pin",
+          "evidence": {
+            "confidence": "medium",
+            "method": "prose",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": 4.8,
+          "min": null,
+          "notes": "Note under Table 8: supply voltage on any pin should never exceed 4.8 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "Vdd_max": [
+        {
+          "condition": "Supply voltage (Vdd)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": 4.8,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "Vesd_HBM": [
+        {
+          "condition": "Electrostatic discharge protection (HBM)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": 2000,
+          "min": null,
+          "notes": "Listed as 2 kV in Table 8.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "Vin_max": [
+        {
+          "condition": "Input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": null,
+          "min": -0.3,
+          "notes": "Datasheet limit is -0.3 V to Vdd_IO + 0.3 V. The upper limit tracks the I/O supply, so it is left unresolved (max null); compute it from the actual Vdd_IO. See also Vany_pin_max.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features"
+        },
+        "mark": "AEC-Q100",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 139,
+          "section": "16 Soldering information"
+        },
+        "mark": "RoHS",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 139,
+          "section": "16 Soldering information"
+        },
+        "mark": "ECOPACK",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 139,
+          "section": "16 Soldering information"
+        },
+        "mark": "JEDEC J-STD-020",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features"
+        },
+        "mark": "Android Auto",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features"
+        },
+        "mark": "CarPlay",
+        "rating": null
+      }
+    ],
+    "description": "Automotive 6-axis IMU (accelerometer up to \u00b116 g, gyroscope up to \u00b14000 dps) with machine learning core; I2C/MIPI I3C/SPI; LGA-14L, 2.5 x 3.0 mm, 0.83 mm typ / 0.86 mm max height",
+    "esd": {
+      "HBM": [
+        {
+          "condition": "Electrostatic discharge protection (HBM)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 17,
+            "section": "4.5 Absolute maximum ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Listed as 2 kV in Table 8 (Absolute maximum ratings). Test standard and polarity are not stated; the datasheet publishes no CDM or MM rating.",
+          "typ": 2000,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "6-axis MEMS inertial measurement unit (3-axis accelerometer + 3-axis gyroscope)",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": {
+        "height": 0.86,
+        "length": 3.0,
+        "width": 2.5
+      },
+      "code": "LGA-14L",
+      "evidence": {
+        "confidence": "medium",
+        "method": "derived",
+        "page": 140,
+        "section": "17.1 LGA-14L package information"
+      },
+      "pin_count": 14,
+      "pitch_mm": 0.5,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "SDO",
+            "peripheral": "SPI",
+            "role": "SDO"
+          },
+          {
+            "af_code": null,
+            "name": "SA0",
+            "peripheral": "I2C",
+            "role": "SA0"
+          },
+          {
+            "af_code": null,
+            "name": "SA0",
+            "peripheral": "I3C",
+            "role": "SA0"
+          }
+        ],
+        "description": "SPI 4-wire interface serial data output (SDO); I\u00b2C least significant bit of the device address (SA0); MIPI I3C\u2120 least significant bit of the static address (SA0). Same function in Mode 1 and Mode 2.",
+        "drive_strength": [
+          {
+            "condition": "IOH (sourced); VOH min = Vdd_IO - 0.2 V at IOH = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4: '4 mA is the minimum driving capability, that is, the minimum DC current that can be sourced/sunk by the digital pad in order to guarantee the correct digital output voltage levels VOH and VOL.' VOH evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          },
+          {
+            "condition": "IOL (sunk); VOL max = 0.2 V at IOL = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4 (minimum DC current the digital pad sinks while guaranteeing VOL). VOL evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "SDO/SA0",
+        "notes": "Package: LGA-14L (2.5 x 3.0 x 0.83 mm), the only package listed for order code ASM330LHHXG1TR (p1 product summary). I\u00b2C address select (5.1.1.1, p20): 'The slave address (SAD) associated to the ASM330LHHXG1 is 110101xb. The SDO/SA0 pin can be used to modify the less significant bit of the device address. If the SDO/SA0 pin is connected to the supply voltage, LSb is 1 (address 1101011b); else if the SDO/SA0 pin is connected to ground, the LSb value is 0 (address 1101010b). This solution permits to connect and address two different inertial modules to the same I\u00b2C bus.' Table 11 (p20): SAD+R/W = D5h read / D4h write with SA0 = 0; D7h read / D6h write with SA0 = 1. I3C (Table 16, p26): SETDASA 'Assign dynamic address using static address 0x6B/0x6A depending on SDO pin'. Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: input without pull-up. Pull-up is enabled if bit SDO_PU_EN = 1 in register PIN_CTRL (02h).' PIN_CTRL (02h) (p43): SDO_PU_EN 'Enables pull-up on SDO pin. Default value: 0 (0: SDO pin pull-up disconnected (default); 1: SDO pin with pull-up)'. p39: 'Internal pull-up value is from 30 k\u03a9 to 50 k\u03a9, depending on Vdd_IO.' SPI (5.1.2, p21): 'SDI and SDO are, respectively, the serial port data input and output. Those lines are driven at the falling edge of SPC and should be captured at the rising edge of SPC.' Figures 20/21 (p36-37) draw SDO/SA0 as a bidirectional line to the host in both modes.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "spi/i2c/i3c",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "medium",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Pin not named in the '(including ...)' list; rating applies to 'any control pin'. Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": "Mode 2",
+            "name": "MSDA",
+            "peripheral": "I2C_MASTER",
+            "role": "SDA"
+          }
+        ],
+        "description": "Mode 1: Connect to Vdd_IO or GND. Mode 2: I\u00b2C master serial data (MSDA).",
+        "drive_strength": [
+          {
+            "condition": "IOH (sourced); VOH min = Vdd_IO - 0.2 V at IOH = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4: '4 mA is the minimum driving capability, that is, the minimum DC current that can be sourced/sunk by the digital pad in order to guarantee the correct digital output voltage levels VOH and VOL.' VOH evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          },
+          {
+            "condition": "IOL (sunk); VOL max = 0.2 V at IOL = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4 (minimum DC current the digital pad sinks while guaranteeing VOL). VOL evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "MSDA",
+        "notes": "Mode 1 (Table 1, p9; Table 19, p38): 'Connect to Vdd_IO or GND'. Figure 20 (p36, mode 1) draws MSDA and MSCL tied together to 'GND or Vdd_IO'. Mode 2: 'I\u00b2C master serial data (MSDA)'; 5.4 (p28): 'If the ASM330LHHXG1 is configured in mode 2, a master I\u00b2C line is available. The master serial interface is mapped to the following dedicated pins.' (Table 17: MSDA = I\u00b2C master serial data). Figure 21 (p37, mode 2) draws MSDA as a bidirectional line to the external sensors. Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: input without pull-up. Pull-up is enabled if bit SHUB_PU_EN = 1 in register MASTER_CONFIG (14h). (see Note to enable pull-up)'. p39: 'Internal pull-up value is from 30 k\u03a9 to 50 k\u03a9, depending on Vdd_IO.' Note (p39): 'The procedure to enable the pull-up on pins 2 and 3 is as follows: 1. From the primary I\u00b2C/I3C/SPI interface: write 40h in register at address 01h (enable access to the sensor hub registers) 2. From the primary I\u00b2C/I3C/SPI interface: write 08h in register at address 14h (enable the pull-up on pins 2 and 3) 3. From the primary I\u00b2C/I3C/SPI interface: write 00h in register at address 01h (disable access to the sensor hub registers)'. MASTER_CONFIG (14h) (p133): SHUB_PU_EN 'Enables master I\u00b2C pull-up. Default value: 0 (0: internal pull-up on auxiliary I\u00b2C line disabled; 1: internal pull-up on auxiliary I\u00b2C line enabled)'; PASS_THROUGH_MODE 'I\u00b2C interface pass-through. Default value: 0 (0: pass-through disabled; 1: pass-through enabled, main I\u00b2C line is short-circuited with the auxiliary line)'; MASTER_ON 'Enables sensor hub I\u00b2C master. Default: 0'.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "i2c",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "medium",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Pin not named in the '(including ...)' list; rating applies to 'any control pin'. Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": "Mode 2",
+            "name": "MSCL",
+            "peripheral": "I2C_MASTER",
+            "role": "SCL"
+          }
+        ],
+        "description": "Mode 1: Connect to Vdd_IO or GND. Mode 2: I\u00b2C master serial clock (MSCL).",
+        "drive_strength": [
+          {
+            "condition": "IOH (sourced); VOH min = Vdd_IO - 0.2 V at IOH = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4: '4 mA is the minimum driving capability, that is, the minimum DC current that can be sourced/sunk by the digital pad in order to guarantee the correct digital output voltage levels VOH and VOL.' VOH evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          },
+          {
+            "condition": "IOL (sunk); VOL max = 0.2 V at IOL = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4 (minimum DC current the digital pad sinks while guaranteeing VOL). VOL evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "MSCL",
+        "notes": "Mode 1 (Table 1, p9; Table 19, p38): 'Connect to Vdd_IO or GND'. Figure 20 (p36, mode 1) draws MSDA and MSCL tied together to 'GND or Vdd_IO'. Mode 2: 'I\u00b2C master serial clock (MSCL)'; 5.4 (p28): 'If the ASM330LHHXG1 is configured in mode 2, a master I\u00b2C line is available. The master serial interface is mapped to the following dedicated pins.' (Table 17: MSCL = I\u00b2C master serial clock). Figure 21 (p37, mode 2) draws MSCL as an output from the device to the external sensors. Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: input without pull-up. Pull-up is enabled if bit SHUB_PU_EN = 1 in register MASTER_CONFIG (14h). (see Note to enable pull-up)'. p39: 'Internal pull-up value is from 30 k\u03a9 to 50 k\u03a9, depending on Vdd_IO.' Note (p39): 'The procedure to enable the pull-up on pins 2 and 3 is as follows: 1. From the primary I\u00b2C/I3C/SPI interface: write 40h in register at address 01h (enable access to the sensor hub registers) 2. From the primary I\u00b2C/I3C/SPI interface: write 08h in register at address 14h (enable the pull-up on pins 2 and 3) 3. From the primary I\u00b2C/I3C/SPI interface: write 00h in register at address 01h (disable access to the sensor hub registers)'. MASTER_CONFIG (14h) (p133): SHUB_PU_EN 'Enables master I\u00b2C pull-up. Default value: 0 (0: internal pull-up on auxiliary I\u00b2C line disabled; 1: internal pull-up on auxiliary I\u00b2C line enabled)'; PASS_THROUGH_MODE 'I\u00b2C interface pass-through. Default value: 0 (0: pass-through disabled; 1: pass-through enabled, main I\u00b2C line is short-circuited with the auxiliary line)'; MASTER_ON 'Enables sensor hub I\u00b2C master. Default: 0'.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "i2c",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "medium",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Pin not named in the '(including ...)' list; rating applies to 'any control pin'. Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "Programmable interrupt in I\u00b2C and SPI (Mode 1 and Mode 2). Its connection at power-up selects the primary bus: floating (internal pull-down) = I\u00b2C/I3C both active; connected to Vdd_IO = only I3C active.",
+        "drive_strength": [
+          {
+            "condition": "IOH (sourced); VOH min = Vdd_IO - 0.2 V at IOH = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4: '4 mA is the minimum driving capability, that is, the minimum DC current that can be sourced/sunk by the digital pad in order to guarantee the correct digital output voltage levels VOH and VOL.' VOH evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          },
+          {
+            "condition": "IOL (sunk); VOL max = 0.2 V at IOL = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4 (minimum DC current the digital pad sinks while guaranteeing VOL). VOL evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "INT1",
+        "notes": "Power-up bus selection (5.3, p27): 'The device can be connected to both I\u00b2C and I3C or only to the I3C bus depending on the connection of the INT1 pin when the device is powered up: INT1 pin floating (internal pull-down): I\u00b2C/I3C both active, see Figure 14; INT1 pin connected to Vdd_IO: only I3C active, see Figure 15'. Figure 15 note 1: 'When the slave is I3C only, the I\u00b2C slave is always disabled.' Table 19 (p38, Mode 1 and Mode 2): 'Programmable interrupt 1. If device is used as MIPI I3C\u2120 pure slave, this pin must be set to 1.' Pin status: 'Default: input with pull-down(1). Pull-down is disabled if bit PD_DIS_INT1 = 1 in register I3C_BUS_AVB (62h).' Table 19 footnote 1: 'INT1 must be set to 0 or left unconnected during power-on if the I\u00b2C/SPI interfaces are used.' I3C_BUS_AVB (62h) (p74): PD_DIS_INT1 'This bit allows disabling the INT1 pull-down. (0: pull-down on INT1 enabled (pull-down is effectively connected only when no interrupts are routed to the INT1 pin or when the I3C dynamic address is assigned); 1: pull-down on INT1 disabled (pull-down not connected))'. The pull-down resistance value is not stated. Output configuration, CTRL3_C (12h) (p52): H_LACTIVE 'Interrupt activation level. Default value: 0 (0: interrupt output pins active high; 1: interrupt output pins active low)'; PP_OD 'Push-pull/open-drain selection on INT1 and INT2 pins. This bit must be set to 0 when H_LACTIVE is set to 1. Default value: 0 (0: push-pull mode; 1: open-drain mode)'. INT1_CTRL (0Dh) (p48): 'Each bit in this register enables a signal to be carried over INT1 when the MIPI I3C\u2120 dynamic address is not assigned (I\u00b2C or SPI is used).' INT1_BOOT: 'Enables boot status on the INT1 pin.' CTRL4_C (13h) (p53): INT2_on_INT1 '(0: interrupt signals divided between the INT1 and INT2 pins; 1: all interrupt signals in logic or on the INT1 pin)'. Figures 20/21 (p36-37) draw INT1 as an output from the device in both modes.",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "interrupt",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Supply voltage on any pin",
+            "evidence": {
+              "confidence": "medium",
+              "method": "prose",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Note"
+            },
+            "max": 4.8,
+            "min": null,
+            "notes": "Table 8 has no separate Vdd_IO row; Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "Power supply for I/O pins",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": null,
+        "name": "Vdd_IO",
+        "notes": "Table 1 (p9): 'Power supply for I/O pins'; note 1: 'Vdd_IO: Recommended 100 nF filter capacitor. Vdd: Recommended 100 nF plus 10 \u03bcF capacitors.' Table 3 (p12): Vdd_IO 'Power supply for I/O' 1.62 V min, 3.6 V max. Figures 20/21 (p36-37): C2 = 100 nF from Vdd_IO (pin 5) to GND; 'Power supply decoupling capacitors (C1, C2 = 100 nF ceramic) should be placed as near as possible to the supply pin of the device (common design practice).' p17 note: 'Supply voltage on any pin should never exceed 4.8 V.' Vdd_IO is the reference rail for the digital pins: VIH min 0.7 * Vdd_IO, VIL max 0.3 * Vdd_IO, VOH min Vdd_IO - 0.2 V (Table 3, p12); control-pin input voltage -0.3 to Vdd_IO +0.3 V (Table 8, p17); the I\u00b2C SCL/SDA pull-ups, the CS tie-high for I\u00b2C and the INT1 tie-high for I3C-only operation all connect to Vdd_IO (p19, p27, p36). The datasheet states no Vdd/Vdd_IO power-sequencing requirement.",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "Vdd_IO, power supply for I/O",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": 3.6,
+            "min": 1.62,
+            "notes": null,
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "Filter/decoupling capacitor C2 from Vdd_IO to GND, ceramic, as near as possible to the supply pin",
+            "evidence": {
+              "confidence": "high",
+              "method": "prose",
+              "page": 36,
+              "section": "7.1 Electrical connections in mode 1, Figure 20"
+            },
+            "max": null,
+            "min": null,
+            "notes": "'Vdd_IO: Recommended 100 nF filter capacitor.' (Table 1 note 1, p9; Figures 20/21)",
+            "typ": 1e-07,
+            "unit": "F"
+          }
+        ],
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Connect to Vdd_IO or GND or leave unconnected (Mode 1 and Mode 2)",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table 1 (p9) and Table 19 (p38), Mode 1 and Mode 2: 'Connect to Vdd_IO or GND or leave unconnected'. Figures 20/21 note 2 (p36-37): 'Connect to Vdd_IO or GND or leave unconnected and soldered to PCB.' Unlike NC pins 10 and 11, tying this pin to Vdd_IO or GND is permitted.",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "0 V supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Table 1 (p9): '0 V supply'. Figures 20/21 (p36-37): decoupling capacitors C1 (on Vdd) and C2 (on Vdd_IO), 100 nF each, return to GND.",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "ground",
+        "type": "power_in"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vdd, supply voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": 4.8,
+            "min": -0.3,
+            "notes": null,
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "Power supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": null,
+        "name": "Vdd",
+        "notes": "Table 1 (p9): 'Power supply'; note 1: 'Vdd: Recommended 100 nF plus 10 \u03bcF capacitors.' Table 3 (p12): Vdd supply voltage 1.71 V min, 3.6 V max. 4.1 (p10): 'The product is factory calibrated at 3.0 V. The operational power supply range is from 1.71 V to 3.6 V.' Table 8 (p17): Vdd supply voltage -0.3 to 4.8 V absolute maximum; 'Supply voltage on any pin should never exceed 4.8 V.' Figures 20/21 (p36-37): C1 = 100 nF from Vdd (pin 8) to GND; 'The device core is supplied through the Vdd line. Power supply decoupling capacitors (C1, C2 = 100 nF ceramic) should be placed as near as possible to the supply pin of the device (common design practice).'",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": "Vdd",
+        "recommended": [
+          {
+            "condition": "Vdd, supply voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": 3.6,
+            "min": 1.71,
+            "notes": "4.1 (p10): 'The product is factory calibrated at 3.0 V. The operational power supply range is from 1.71 V to 3.6 V.'",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "Decoupling capacitor C1 from Vdd to GND, ceramic, as near as possible to the supply pin",
+            "evidence": {
+              "confidence": "high",
+              "method": "prose",
+              "page": 36,
+              "section": "7.1 Electrical connections in mode 1, Figure 20"
+            },
+            "max": null,
+            "min": null,
+            "notes": "Figures 20/21: C1 = 100 nF; 'Power supply decoupling capacitors (C1, C2 = 100 nF ceramic) should be placed as near as possible to the supply pin of the device (common design practice).'",
+            "typ": 1e-07,
+            "unit": "F"
+          },
+          {
+            "condition": "Additional Vdd capacitor (with the 100 nF)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 9,
+              "section": "3.1 Pin connections, Table 1 note 1"
+            },
+            "max": null,
+            "min": null,
+            "notes": "'Vdd: Recommended 100 nF plus 10 \u03bcF capacitors.' (Table 1 note 1; repeated under Figures 20/21). The figures draw only C1 = 100 nF.",
+            "typ": 1e-05,
+            "unit": "F"
+          }
+        ],
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "medium",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Pin not named in the '(including ...)' list; rating applies to 'any control pin'. Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "DEN",
+            "peripheral": "DEN",
+            "role": null
+          },
+          {
+            "af_code": "Mode 2",
+            "name": "MDRDY",
+            "peripheral": "I2C_MASTER",
+            "role": "MDRDY"
+          }
+        ],
+        "description": "Mode 1: Programmable interrupt 2 (INT2) / Data enabled (DEN). Mode 2: Programmable interrupt 2 (INT2) / Data enabled (DEN) / I\u00b2C master external synchronization signal (MDRDY).",
+        "drive_strength": [
+          {
+            "condition": "IOH (sourced); VOH min = Vdd_IO - 0.2 V at IOH = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4: '4 mA is the minimum driving capability, that is, the minimum DC current that can be sourced/sunk by the digital pad in order to guarantee the correct digital output voltage levels VOH and VOL.' VOH evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          },
+          {
+            "condition": "IOL (sunk); VOL max = 0.2 V at IOL = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4 (minimum DC current the digital pad sinks while guaranteeing VOL). VOL evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "INT2",
+        "notes": "Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: output forced to ground'. Figure 20 (p36, mode 1) draws INT2 as an output from the device; Figure 21 (p37, mode 2) labels the pin 'MDRDY/INT2' and draws it bidirectional. 5.4 (p28) Table 17: MDRDY = 'I\u00b2C master external synchronization signal'. MASTER_CONFIG (14h) (p133): START_CONFIG 'Sensor hub trigger signal selection. Default value: 0 (0: sensor hub trigger signal is the accelerometer/gyro data-ready; 1: sensor hub trigger signal external from INT2 pin)'. DEN (Data enabled): CTRL6_C (15h) (p55) TRIG_EN / LVL1_EN / LVL2_EN select the DEN trigger mode (Table 58: 100 edge-sensitive trigger, 010 level-sensitive trigger, 011 level-sensitive latched, 110 level-sensitive FIFO); CTRL9_XL (18h) (p58): DEN_LH 'DEN active level configuration. Default value: 0 (0: active low; 1: active high)'. Output configuration, CTRL3_C (12h) (p52): H_LACTIVE 'Interrupt activation level. Default value: 0 (0: interrupt output pins active high; 1: interrupt output pins active low)'; PP_OD 'Push-pull/open-drain selection on INT1 and INT2 pins. This bit must be set to 0 when H_LACTIVE is set to 1. Default value: 0 (0: push-pull mode; 1: open-drain mode)'. INT2_CTRL (0Eh) (p49): 'Each bit in this register enables a signal to be carried over INT2 when the MIPI I3C dynamic address is not assigned (I\u00b2C or SPI is used).'",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "interrupt",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Leave unconnected (Mode 1 and Mode 2)",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table 1 (p9) and Table 19 (p38), Mode 1 and Mode 2: 'Leave unconnected'. Table 1 note 2 and Figures 20/21 note 1 (p36-37): 'Leave pin electrically unconnected and soldered to PCB.' (Contrast NC pin 6, which may be tied to Vdd_IO or GND.)",
+        "numbers": [
+          "10",
+          "11"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "CS",
+            "peripheral": "SPI",
+            "role": "CS"
+          }
+        ],
+        "description": "I\u00b2C/MIPI I3C\u2120/SPI mode selection (1: SPI idle mode / I\u00b2C/MIPI I3C\u2120 communication enabled; 0: SPI communication mode / I\u00b2C/MIPI I3C\u2120 disabled). Same in Mode 1 and Mode 2.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "CS",
+        "notes": "5.1 (p19): 'The serial interfaces are mapped onto the same pins. To select/exploit the I\u00b2C interface, the CS line must be tied high (that is, connected to Vdd_IO).' Table 9 (p19): 'Enable SPI'. 5.1.2 (p21): 'CS enables the serial port and it is controlled by the SPI master. It goes low at the start of the transmission and goes back high at the end.' Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: input with pull-up. Pull-up is disabled if bit I2C_disable = 1 in register CTRL4_C (13h) and I3C_disable = 1 in register CTRL9_XL (18h).' p39: 'Internal pull-up value is from 30 k\u03a9 to 50 k\u03a9, depending on Vdd_IO.' 5.1.1 (p19): 'In order to disable the I\u00b2C block, (I2C_disable) = 1 must be written in CTRL4_C (13h).' CTRL4_C (13h) (p53): I2C_disable 'Disables I\u00b2C interface. Default value: 0 (0: SPI, I\u00b2C, and MIPI I3C\u2120 interfaces enabled (default); 1: I\u00b2C interface disabled)'. CTRL9_XL (18h) (p58): I3C_disable 'Disables MIPI I3C\u2120 communication protocol (0: SPI, I\u00b2C, MIPI I3C\u2120 interfaces enabled (default); 1: MIPI I3C\u2120 interface disabled)'; note: 'It is recommended to set this bit to 1 during the initial device configuration phase, when the I3C interface is not used.' Figures 20/21 (p36-37) draw CS as an input from the host.",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": "spi/interface_select",
+        "type": "input"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "SCL",
+            "peripheral": "I2C",
+            "role": "SCL"
+          },
+          {
+            "af_code": null,
+            "name": "SCL",
+            "peripheral": "I3C",
+            "role": "SCL"
+          },
+          {
+            "af_code": null,
+            "name": "SPC",
+            "peripheral": "SPI",
+            "role": "SPC"
+          }
+        ],
+        "description": "I\u00b2C/MIPI I3C\u2120 serial clock (SCL); SPI serial port clock (SPC). Same in Mode 1 and Mode 2.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "SCL",
+        "notes": "5.1.1 (p19): 'There are two signals associated with the I\u00b2C bus: the serial clock line (SCL) and the serial data line (SDA). The latter is a bidirectional line used for sending and receiving the data to/from the interface. Both the lines must be connected to Vdd_IO through external pull-up resistors. When the bus is free, both the lines are high.' Figures 20/21 (p36-37), I2C configuration: SCL and SDA each pulled up to Vdd_IO, 'Pull-up to be added Rpu=10kOhm'. 5.3 (p27): 'In the ASM330LHHXG1, the SDA and SCL lines are common to both I\u00b2C and I3C. The I\u00b2C bus requires antispike filters on the SDA and SCL pins that are not compatible with I3C timing.' 5.1.2 (p21): 'SPC is the serial port clock and it is controlled by the SPI master. It is stopped high when CS is high (no transmission).' Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: input without pull-up'. Figures 20/21 draw SCL as an input from the host.",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "External pull-up Rpu from SCL to Vdd_IO (I\u00b2C configuration)",
+            "evidence": {
+              "confidence": "high",
+              "method": "prose",
+              "page": 36,
+              "section": "7.1 Electrical connections in mode 1, Figure 20"
+            },
+            "max": null,
+            "min": null,
+            "notes": "Figures 20/21 I2C configuration: 'Pull-up to be added Rpu=10kOhm'.",
+            "typ": 10000,
+            "unit": "\u03a9"
+          }
+        ],
+        "subtype": "i2c/i3c/spi",
+        "type": "input"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Vin, input voltage on any control pin (including CS, SCL/SPC, SDA/SDI/SDO, SDO/SA0)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 17,
+              "section": "4.5 Absolute maximum ratings, Table 8"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "Max printed as 'Vdd_IO +0.3' V (symbolic, not resolved). Note: 'Supply voltage on any pin should never exceed 4.8 V.'",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "SDA",
+            "peripheral": "I2C",
+            "role": "SDA"
+          },
+          {
+            "af_code": null,
+            "name": "SDA",
+            "peripheral": "I3C",
+            "role": "SDA"
+          },
+          {
+            "af_code": null,
+            "name": "SDI",
+            "peripheral": "SPI",
+            "role": "SDI"
+          },
+          {
+            "af_code": "CTRL3_C (12h) SIM = 1 (3-wire)",
+            "name": "SDO",
+            "peripheral": "SPI",
+            "role": "SDO"
+          }
+        ],
+        "description": "I\u00b2C/MIPI I3C\u2120 serial data (SDA); SPI serial data input (SDI); 3-wire interface serial data output (SDO). Same in Mode 1 and Mode 2.",
+        "drive_strength": [
+          {
+            "condition": "IOH (sourced); VOH min = Vdd_IO - 0.2 V at IOH = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4: '4 mA is the minimum driving capability, that is, the minimum DC current that can be sourced/sunk by the digital pad in order to guarantee the correct digital output voltage levels VOH and VOL.' VOH evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          },
+          {
+            "condition": "IOL (sunk); VOL max = 0.2 V at IOL = 4 mA",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": 0.004,
+            "notes": "Table 3 note 4 (minimum DC current the digital pad sinks while guaranteeing VOL). VOL evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "3.1 Pin connections, Table 1. Pin description"
+        },
+        "is_5v_tolerant": false,
+        "name": "SDA",
+        "notes": "5.1.1 (p19): SDA 'is a bidirectional line used for sending and receiving the data to/from the interface. Both the lines must be connected to Vdd_IO through external pull-up resistors. When the bus is free, both the lines are high.' Figures 20/21 (p36-37), I2C configuration: SCL and SDA each pulled up to Vdd_IO, 'Pull-up to be added Rpu=10kOhm'. 5.3 (p27): 'In the ASM330LHHXG1, the SDA and SCL lines are common to both I\u00b2C and I3C. The I\u00b2C bus requires antispike filters on the SDA and SCL pins that are not compatible with I3C timing.' SPI 3-wire (5.1.2.3, p24): 'A 3-wire mode is entered by setting the CTRL3_C (12h) (SIM) bit equal to 1 (SPI serial interface mode selection).' CTRL3_C (p52): SIM 'SPI serial interface mode selection. Default value: 0 (0: 4-wire interface; 1: 3-wire interface)'. 5.1.2 (p21): 'SDI and SDO are, respectively, the serial port data input and output. Those lines are driven at the falling edge of SPC and should be captured at the rising edge of SPC.' Internal pin status (Table 19, p38, Mode 1 and Mode 2): 'Default: input without pull-up'. Figures 20/21 draw SDA as a bidirectional line to the host.",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": "Vdd_IO",
+        "recommended": [
+          {
+            "condition": "VIH, digital high-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "min = 0.7 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VIL, digital low-level input voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 12,
+              "section": "4.2 Electrical characteristics, Table 3"
+            },
+            "max": null,
+            "min": null,
+            "notes": "max = 0.3 * Vdd_IO (symbolic, not resolved); evaluated by characterization - not tested in production",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "External pull-up Rpu from SDA to Vdd_IO (I\u00b2C configuration)",
+            "evidence": {
+              "confidence": "high",
+              "method": "prose",
+              "page": 36,
+              "section": "7.1 Electrical connections in mode 1, Figure 20"
+            },
+            "max": null,
+            "min": null,
+            "notes": "Figures 20/21 I2C configuration: 'Pull-up to be added Rpu=10kOhm'.",
+            "typ": 10000,
+            "unit": "\u03a9"
+          }
+        ],
+        "subtype": "i2c/i3c/spi",
+        "type": "bidirectional"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": "Operating temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 12,
+            "section": "4.2 Electrical characteristics"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "Datasheet symbol is Top; the datasheet does not say ambient or junction.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Vdd": [
+        {
+          "condition": "Supply voltage",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 12,
+            "section": "4.2 Electrical characteristics"
+          },
+          "max": 3.6,
+          "min": 1.71,
+          "notes": "Section 4.1 (page 10): product is factory calibrated at 3.0 V; Tables 2 and 3 are specified at Vdd = 3.0 V unless noted.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "Vdd_IO": [
+        {
+          "condition": "Power supply for I/O",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 12,
+            "section": "4.2 Electrical characteristics"
+          },
+          "max": 3.6,
+          "min": 1.62,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "thermal": null
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:22:28Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "ASM330LHHXG1TR.plan.json",
+    "quality_score": 61
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2023-11-29",
+    "datasheet_revision": "DS14331 Rev 2",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\ASM330LHHXG1TR.pdf",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "ASM330LHHXG1TR",
+    "page_count": 159,
+    "sha256": "sha256:cddb58359b7cda89d59f9b1324e65e448b52576f2db7a55bed70cc25b4697721",
+    "source_url": "www.st.com"
+  }
+}

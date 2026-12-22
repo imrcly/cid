@@ -1,0 +1,7 @@
+item,param,min,typ,max,unit,source
+VBUS,v,,5.0,,V,"bench PSU on the USB VBUS input (USB nominal; USB spec not on disk); reference/bq24075.pdf (SLUS810) p.10 §8.3, IN voltage range from 4.35 V"
+ADP151AUJZ-3.3-R7,vout,3.267,3.300,3.333,V,"reference/ADP151.pdf (Rev. J) p.3, output voltage accuracy +/-1 % at IOUT 10 mA"
+AP2112K-3.3TRG1,vout,3.2505,3.300,3.3495,V,"reference/AP2112.pdf (June 2017) p.8, AP2112-3.3 VOUT x98.5 % to x101.5 % at VIN 4.3 V, 1-30 mA, 25 C"
+BQ24075RGTR,kiset,797,890,975,A*ohm,"reference/bq24075.pdf p.13, KISET fast charge current factor; ICHG = KISET / RISET"
+RC0402F*,tol,,,1,%,"reference/Yageo-RC-series.pdf p.2 ordering information, tolerance code F = +/-1.0 %"
+I2C,fscl,,400e3,,Hz,"firmware/cid/src/board.h I2C_CLOCK_HZ 400000"

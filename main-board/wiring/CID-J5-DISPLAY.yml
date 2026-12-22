@@ -1,0 +1,102 @@
+# CID-J5 DISPLAY: main board J5 (JST SH SM08B-SRSS-TB) to the Waveshare 2inch LCD Module's PH2.0 header J2.
+# Board end: J5 nets from main-board.kicad_sch (kicad-cli netlist, wiring/main-board.xml): 1 DISP_SCK,
+#   2 DISP_MOSI, 3 DISP_DC, 4 DISP_BLK, 5 +3V3_DISP, 6 GND, 7 GND (holds CS low), 8 DISP_RST.
+# Module end: reference/2inch_LCD_Module_schematic.pdf, J2: 1 BL, 2 RST, 3 DC, 4 CS, 5 SCK, 6 DIN, 7 GND, 8 VCC.
+# Map (main-board/harness-bom.md): J5 1->5, 2->6, 3->3, 4->1, 5->8, 6->7, 7->4, 8->2. The wires cross; both
+#   pinouts force it.
+# Leads: 8x JST SH3-SS5-28150 pre-crimped SH leads (SH contact one end, bare the other, 150 mm, 28 AWG, red),
+#   cut to 130 mm from the SHR-08V-S, an SPH-002T-P0.5S crimped on the cut end.
+# Length: CAD route 105.5 mm (case/checks/harness-routes/routes.py): down through the bracket's header opening,
+#   out to the right-hand side gap under the bracket, back along that side (19.7 mm from magnetometer U1,
+#   20.7 mm from U2), back into the plug. 130 mm adds strip, crimp and the slack to lift the lid off with both
+#   ends plugged.
+# Twist the J5.1 SCK wire with the J5.6 GND wire: SCK runs at 16 MHz on an unshielded cable.
+connectors:
+  J5 Main Board End:
+    pincount: 8
+    type: SH receptacle housing, 8 pos
+    subtype: 1.0 mm
+    pinlabels: [DISP_SCK, DISP_MOSI, DISP_DC, DISP_BLK, +3V3_DISP, GND, GND, DISP_RST]
+    manufacturer: JST
+    mpn: SHR-08V-S
+    pn: 455-1398-ND
+    image:
+      src: resources/SHR-housing-pin1.png
+      height: 110
+      caption: Pin 1 at the triangle
+    notes: |-
+      Main board J5 (SM08B-SRSS-TB)
+      contacts come crimped on the leads
+
+  Display J2 End:
+    pincount: 8
+    type: PH receptacle housing, 8 pos
+    subtype: 2.0 mm
+    pinlabels: [BL, RST, DC, CS, SCK, DIN, GND, VCC]
+    manufacturer: JST
+    mpn: PHR-8
+    pn: 455-1189-ND
+    image:
+      src: resources/PHR-housing-pin1.png
+      height: 110
+      caption: Pin 1 marked No. 1 circuit
+    notes: |-
+      Waveshare 2inch LCD Module J2
+      3.3 V only: no LDO, no level shifter
+    additional_components:
+      -
+        type: Crimp contact, PH
+        subtype: 24-30 AWG
+        qty: 8
+        manufacturer: JST
+        mpn: SPH-002T-P0.5S
+        pn: 455-1127-1-ND
+
+  J5 Assembly:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |-
+      CID-J5 DISPLAY
+      Seat the SH ends first, cut each lead to 130 mm,
+      crimp the PH ends one at a time, following each
+      wire from its J5 pin (the leads are all red).
+      Twist J5.1 SCK with J5.6 GND.
+
+cables:
+  J5 Leads:
+    category: bundle
+    wirecount: 8
+    type: |-
+      SH pre-crimped lead,
+      28 AWG, 150 mm
+    gauge: 28 AWG
+    length: 130 mm
+    colors: [RD, RD, RD, RD, RD, RD, RD, RD]
+    manufacturer: [JST, JST, JST, JST, JST, JST, JST, JST]
+    mpn: [SH3-SS5-28150, SH3-SS5-28150, SH3-SS5-28150, SH3-SS5-28150, SH3-SS5-28150, SH3-SS5-28150, SH3-SS5-28150, SH3-SS5-28150]
+    pn: [RS 311-6647, RS 311-6647, RS 311-6647, RS 311-6647, RS 311-6647, RS 311-6647, RS 311-6647, RS 311-6647]
+    ignore_in_bom: true  # bought as whole leads: the BOM counts them below, not as mm of wire
+    notes: |-
+      Cut 130 mm (CAD route 106 mm, down the right side); RS pack of 10
+    additional_components:
+      -
+        type: SH pre-crimped lead, 28 AWG, 150 mm, red
+        qty: 8
+        manufacturer: JST
+        mpn: SH3-SS5-28150
+        pn: RS 311-6647
+      -
+        type: Label on cable
+        subtype: CID-J5 DISPLAY
+        qty: 1
+
+connections:
+  -
+    - J5 Main Board End: [1, 2, 3, 4, 5, 6, 7, 8]
+    - J5 Leads: [1, 2, 3, 4, 5, 6, 7, 8]
+    - Display J2 End: [5, 6, 3, 1, 8, 7, 4, 2]
+  -
+    - J5 Assembly  # WireViz 0.4 draws only what a connection set names

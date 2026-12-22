@@ -1,0 +1,18 @@
+ERC report (2026-11-23T11:17:22, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[footprint_filter]: Assigned footprint (cpt9019asmttr) doesn't match footprint filters (*Buzzer*)
+    ; warning
+    @(64.77 mm, 107.95 mm): Symbol BZ1 [Buzzer]
+
+***** Sheet /Power/
+
+***** Sheet /Sensor Cluster/
+
+***** Sheet /MCU/
+
+ ** ERC messages: 1  Errors 0  Warnings 1
+
+ ** Ignored checks:
+    - None

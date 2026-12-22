@@ -1,0 +1,164 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "VIN",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Regulator Input Supply. Bypass VIN to GND with a 1 uF or greater capacitor.",
+   "power_domain": "VIN",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pin numbering is the 5-lead TSOT (UJ-5) package only, taken from Figure 4 (5-Lead TSOT Pin Configuration) and the TSOT column of Table 5 (Pin Function Descriptions), both on p6. The WLCSP (A1, A2, B1, B2) and LFCSP (1 to 6 plus EPAD) numbering printed in the same table is not used. Input capacitor: 1 uF or greater (Table 5); Table 2 (p4) sets a 0.7 uF minimum effective capacitance.",
+   "evidence": {
+    "page": 6,
+    "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "2"
+   ],
+   "name": "GND",
+   "type": "power_in",
+   "subtype": "ground",
+   "description": "Ground.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": null,
+   "evidence": {
+    "page": 6,
+    "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "3"
+   ],
+   "name": "EN",
+   "type": "input",
+   "subtype": null,
+   "description": "Enable Input. Drive EN high to turn on the regulator and drive EN low to turn off the regulator. For automatic startup, connect EN to VIN.",
+   "power_domain": "VIN",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": [
+    {
+     "min": 1.2,
+     "typ": null,
+     "max": null,
+     "unit": "V",
+     "condition": "EN input logic high (VIH), 2.2 V <= VIN <= 5.5 V",
+     "notes": "Drive EN at or above this level to turn the regulator on.",
+     "evidence": {
+      "page": 4,
+      "section": "Specifications, Table 1 (EN Input)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.4,
+     "unit": "V",
+     "condition": "EN input logic low (VIL), 2.2 V <= VIN <= 5.5 V",
+     "notes": "Drive EN at or below this level to turn the regulator off.",
+     "evidence": {
+      "page": 4,
+      "section": "Specifications, Table 1 (EN Input)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "EN may be tied directly to VIN: Table 5 says 'For automatic startup, connect EN to VIN' (p6). Logic thresholds VIH min 1.2 V and VIL max 0.4 V apply for 2.2 V <= VIN <= 5.5 V (Table 1, p4). The active and inactive thresholds are derived from VIN and vary with it; typical rising and falling thresholds versus VIN are plotted in Figure 31 and the pin has built-in hysteresis (Figures 30 and 31, p13). Internal pull-down resistor on EN: 2.6 Mohm typ at VIN = VEN = 5.5 V (Table 1, p4). EN to GND absolute maximum is -0.3 V to +6.5 V (Table 3, p5).",
+   "evidence": {
+    "page": 6,
+    "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "4"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "No Connect. Not connected internally.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Figure 4 prints 'NC = NO CONNECT'; the TSOT typical application circuit (Figure 1, p1) adds 'DO NOT CONNECT TO THIS PIN'.",
+   "evidence": {
+    "page": 6,
+    "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "5"
+   ],
+   "name": "VOUT",
+   "type": "power_out",
+   "subtype": null,
+   "description": "Regulated Output Voltage. Bypass VOUT to GND with a 1 uF or greater capacitor.",
+   "power_domain": "VIN",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.2,
+     "unit": "A",
+     "condition": "Maximum output current",
+     "notes": "The current-limit threshold is 300 mA typ (Table 1, p3), a protection threshold and not a rating.",
+     "evidence": {
+      "page": 1,
+      "section": "Features",
+      "confidence": "medium",
+      "method": "prose"
+     }
+    }
+   ],
+   "notes": "power_domain is VIN because Table 3 (p5) rates VOUT to GND as -0.3 V to VIN; VOUT is the regulated output (3.3 V for this option), not an input supply. Output capacitor: 1 uF or greater (Table 5), 0.7 uF minimum effective capacitance and 0.001 to 0.2 ohm ESR (Table 2, p4).",
+   "evidence": {
+    "page": 6,
+    "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)",
+    "confidence": "high",
+    "method": "table"
+   }
+  }
+ ]
+}

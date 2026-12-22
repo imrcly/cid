@@ -1,0 +1,607 @@
+{
+  "base": {
+    "absolute_max": {
+      "B_field_max": [
+        {
+          "condition": "Maximum Exposed Field",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 9,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 10000,
+          "min": null,
+          "notes": "Printed as 10000 G (gauss, = 1 T) and stored in gauss as printed. The schema unit enum has no magnetic-flux-density unit, so unit is null.",
+          "typ": null,
+          "unit": null
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage Temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 9,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 125,
+          "min": -55,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VDDIO_max": [
+        {
+          "condition": "Supply Voltage (single rating printed; pin not named)",
+          "evidence": {
+            "confidence": "medium",
+            "method": "derived",
+            "page": 9,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 3.6,
+          "min": -0.5,
+          "notes": "Same single 'Supply Voltage -0.5 to +3.6V' row reused for VDDIO. The datasheet does not say whether it applies to VDD, VDDIO or both; VDDIO has the same 2.8-3.6 V operating range as VDD (p2).",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDD_max": [
+        {
+          "condition": "Supply Voltage",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 9,
+            "section": "ABSOLUTE MAXIMUM RATINGS"
+          },
+          "max": 3.6,
+          "min": -0.5,
+          "notes": "Datasheet prints one 'Supply Voltage -0.5 to +3.6V' rating and does not name a pin; pin 2 is listed as 'VDD / Power Supply'.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "DESCRIPTION"
+        },
+        "mark": "AEC-Q100",
+        "rating": null
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Ordering Guide: Package type"
+        },
+        "mark": "RoHS",
+        "rating": null
+      }
+    ],
+    "description": "\u00b18 Gauss, High Performance 3-axis Magnetic Sensor",
+    "family": "3-axis AMR magnetometer (magnetic sensor) with I2C/SPI interface",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "medium",
+        "method": "prose",
+        "page": 19,
+        "section": "SOLDERING RECOMMENDATIONS"
+      },
+      "msl": 3,
+      "peak_reflow_c": 260
+    },
+    "package": {
+      "body_mm": {
+        "height": 1.0,
+        "length": 3.0,
+        "width": 3.0
+      },
+      "code": "LGA16",
+      "evidence": {
+        "confidence": "high",
+        "method": "curve",
+        "page": 20,
+        "section": "PACKAGE DRAWING (LGA package); package code LGA16 is printed in the Ordering Guide on p9"
+      },
+      "pin_count": 16,
+      "pitch_mm": 0.5,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "SCL",
+            "peripheral": "I2C",
+            "role": "SCL"
+          },
+          {
+            "af_code": null,
+            "name": "SPI_SCK",
+            "peripheral": "SPI",
+            "role": "SCK"
+          }
+        ],
+        "description": "Serial Clock Line for I2C/SPI bus",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "SCL/SPI_SCK",
+        "notes": "Package: LGA16 (Ordering Guide code A, p9); this pinout is for that package. Table I/O column: I. Shared I2C SCL / SPI SCK clock line; operates in FAST (400 KHz)/SPI mode (p11). The interface is selected on SPI_CS (pin 4): tie it to VDDIO for I2C (p9, p11). Reference diagrams show a 2.7K pull-up from this pin to the VIO/VDDIO rail (p10); Rp guide as printed: 2.7K ohm for an I2C bus less than 10 cm, 10K ohm for a bus less than 5 cm (p12). I2C 7-bit address is 0110000 (0x30 in hex; 8-bit write byte 01100000, read byte 01100001), set by ordering code 3 (p9, p17). Referenced to VDDIO, the digital-interface supply (p11).",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "i2c/spi",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Power Supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDD",
+        "notes": "Table I/O column: P. Power supply of the ASIC (p11); operating range 2.8-3.6 V (p2). VDD and CAP (pin 10) are shorted together inside the device (p11). Reference diagrams show a 1uF capacitor from the supply at VDD to GND (p10, p11); no text states a decoupling requirement. VDD and VDDIO may share one 2.8-3.6 V supply or be fed from separate 2.8-3.6 V supplies (p10).",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Not Connected",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Chip Select line for SPI (active low). Tie to VDDIO for I2C Interface",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "SPI_CS",
+        "notes": "Table I/O column: I. Chip select line for SPI, active low (p9, p11). Tie to VDDIO for the I2C interface (p9, p11); the I2C reference diagrams show this pin wired to the VDDIO/VIO rail (p10). In SPI use it is controlled by the SPI master: low at the start of a transmission, high again at the end (p5). Referenced to VDDIO, the digital-interface supply (p11).",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "spi",
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "SPI Serial Data Out",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "SPI_SDO",
+        "notes": "Table I/O column: O. SPI serial data out line (p11). Left unwired in the I2C reference diagrams (p10). Referenced to VDDIO, the digital-interface supply (p11).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "spi",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Not Connected",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Not Connected",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Not Connected",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Connect to Ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Table I/O column: P. Connect to Ground (p9); ground pin for the magnetic sensor (p11). Reference diagrams tie pins 9 and 11 to the same ground net; the return of the CAP 10uF capacitor joins the ground wire at pin 9 (p10, p11).",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Connect a 10uF capacitor for SET/RESET",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "CAP",
+        "notes": "Table I/O column: P. Connect a 10uF capacitor for SET/RESET (p9). Supply input for the SET/RESET coil; MEMSIC recommends a minimum 10 uF low ESR capacitor placed in close proximity to the CAP pin (p11). Reference diagrams show the 10uF capacitor between CAP and ground (p10, p11). VDD and CAP pins are shorted together inside the device (p11), so the pin sits at the VDD potential.",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Connect to Ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Table I/O column: P. Connect to Ground (p9); ground pin for the magnetic sensor (p11). Reference diagrams tie pins 9 and 11 to the same ground net (p10, p11).",
+        "numbers": [
+          "11"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Not Connected",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Power supply for I2C and INT",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDIO",
+        "notes": "Table I/O column: P. Power supply for I2C and INT (p9); supply of the digital interface of the ASIC (p11). Operating range 2.8-3.6 V (p2). Single-supply diagrams tie VDDIO to the same 2.8-3.6 V rail as VDD; dual-supply diagrams feed it from a separate VIO 2.8-3.6 V supply (p10, p11). The I2C pull-ups and, for I2C, SPI_CS (pin 4) go to this rail (p10).",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Not Connected",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Interrupt Output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "INT",
+        "notes": "Table I/O column: O. Interrupt output, active high; held as hi-Z until an interrupt function is enabled (p11). Powered from VDDIO (p9). The interrupt is enabled with INT_meas_done_en in Internal Control 0 (09H) and covers completed magnetic-field or temperature measurements; writing 1 to Meas_M_Done or Meas_T_Done in the Status register (08H) clears the corresponding interrupt (p13, p14, p15). The I2C example allows checking the INT pin instead of polling Meas_M_Done (p17). Left unwired in the reference diagrams (p10, p11).",
+        "numbers": [
+          "15"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "interrupt",
+        "type": "output"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "SDA",
+            "peripheral": "I2C",
+            "role": "SDA"
+          },
+          {
+            "af_code": null,
+            "name": "SPI_SDI",
+            "peripheral": "SPI",
+            "role": "SDI"
+          }
+        ],
+        "description": "Serial Data Line for I2C/SPI bus",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 9,
+          "section": "Pin Description: LGA Package"
+        },
+        "is_5v_tolerant": null,
+        "name": "SDA/SPI_SDI",
+        "notes": "Table I/O column: I/O. Shared I2C SDA / SPI SDI data line; operates in I2C FAST (400 KHz)/SPI mode (p11). The interface is selected on SPI_CS (pin 4): tie it to VDDIO for I2C (p9, p11). Reference diagrams show a 2.7K pull-up from this pin to the VIO/VDDIO rail (p10); Rp guide as printed: 2.7K ohm for an I2C bus less than 10 cm, 10K ohm for a bus less than 5 cm (p12). I2C 7-bit address is 0110000 (0x30 in hex; 8-bit write byte 01100000, read byte 01100001), set by ordering code 3 (p9, p17). Referenced to VDDIO, the digital-interface supply (p11).",
+        "numbers": [
+          "16"
+        ],
+        "power_domain": "VDDIO",
+        "recommended": null,
+        "subtype": "i2c/spi",
+        "type": "bidirectional"
+      }
+    ],
+    "recommended_operating": {
+      "B_field": [
+        {
+          "condition": "Field Range (Each Axis), total applied field",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 8,
+          "min": -8,
+          "notes": "Printed as +/-8 G in the Typ column (gauss) and stored in gauss as printed. The schema unit enum has no magnetic-flux-density unit, so unit is null.",
+          "typ": null,
+          "unit": null
+        }
+      ],
+      "TA": [
+        {
+          "condition": "Operating Temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 105,
+          "min": -40,
+          "notes": "Datasheet row is 'Operating Temperature' (p1 prose: -40 C to +105 C); it does not say whether this is ambient or junction temperature.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VDD": [
+        {
+          "condition": "Supply Voltage, VDD",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 3.6,
+          "min": 2.8,
+          "notes": null,
+          "typ": 3.0,
+          "unit": "V"
+        }
+      ],
+      "VDDIO": [
+        {
+          "condition": "Supply Voltage, VDDIO (I2C interface and INT)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 3.6,
+          "min": 2.8,
+          "notes": null,
+          "typ": 3.0,
+          "unit": "V"
+        }
+      ],
+      "supply_rise_time": [
+        {
+          "condition": "Supply Voltage Rise Time",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 0.005,
+          "min": null,
+          "notes": "Printed as 5.0 ms max. The row sits under the Supply Voltage rows and does not name VDD or VDDIO.",
+          "typ": null,
+          "unit": "s"
+        }
+      ]
+    }
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:19:13Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "MMC5983MA.plan.json",
+    "quality_score": 57
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2019-04-03",
+    "datasheet_revision": "Rev A",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\MMC5983MA.pdf",
+    "manufacturer": "MEMSIC",
+    "mpn": "MMC5983MA",
+    "page_count": 20,
+    "sha256": "sha256:71fd8227e4c87e4fa778cf899bb50bbb92c58e9fb7d292472e6b07fb9d1b7db4",
+    "source_url": "www.memsic.com"
+  }
+}

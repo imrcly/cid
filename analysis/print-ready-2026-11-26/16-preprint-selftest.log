@@ -1,0 +1,8 @@
+overhang       -> overhang,reach               PASS
+thin wall      -> thin (whole)                 PASS
+narrow gap     -> gap                          PASS
+proud bed pin  -> bed,overhang,reach           PASS
+clean cone     -> (nothing)                    PASS
+counterbore    -> reach 0.00 mm                PASS
+
+self-test PASSED

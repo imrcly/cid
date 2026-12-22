@@ -1,0 +1,283 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "AUTOMOTIVE SENSORS",
+   "DetailedDescription": "Accelerometer, Gyroscope, Temperature, 6 Axis Sensor I2C, I3C, SPI Output"
+  },
+  "Manufacturer": {
+   "Id": 497,
+   "Name": "STMicroelectronics"
+  },
+  "ManufacturerProductNumber": "ASM330LHHXTR",
+  "UnitPrice": 10.4,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/stmicroelectronics/ASM330LHHXTR/16399064",
+  "DatasheetUrl": "https://www.st.com/resource/en/datasheet/asm330lhhx.pdf",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4328/MFG_ASM330LHHXTR.jpg",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "497-ASM330LHHXTR-ND",
+    "PackageType": {
+     "Id": 1,
+     "Name": "Tape & Reel (TR)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 5000,
+      "UnitPrice": 6.4148,
+      "TotalPrice": 32074.0
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 497,
+     "Name": "STMicroelectronics"
+    },
+    "QuantityAvailableforPackageType": 0,
+    "MaxQuantityForDistribution": 5000,
+    "MinimumOrderQuantity": 5000,
+    "StandardPackage": 5000,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "497-ASM330LHHXTRCT-ND",
+    "PackageType": {
+     "Id": 2,
+     "Name": "Cut Tape (CT)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 10.4,
+      "TotalPrice": 10.4
+     },
+     {
+      "BreakQuantity": 5,
+      "UnitPrice": 9.396,
+      "TotalPrice": 46.98
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 9.023,
+      "TotalPrice": 90.23
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 8.5776,
+      "TotalPrice": 214.44
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 8.2732,
+      "TotalPrice": 413.66
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 7.994,
+      "TotalPrice": 799.4
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 7.43176,
+      "TotalPrice": 3715.88
+     },
+     {
+      "BreakQuantity": 1000,
+      "UnitPrice": 7.2222,
+      "TotalPrice": 7222.2
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 497,
+     "Name": "STMicroelectronics"
+    },
+    "QuantityAvailableforPackageType": 2203,
+    "MaxQuantityForDistribution": 5000,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "497-ASM330LHHXTRDKR-ND",
+    "PackageType": {
+     "Id": 243,
+     "Name": "Digi-Reel\u00ae"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 10.4,
+      "TotalPrice": 10.4
+     },
+     {
+      "BreakQuantity": 5,
+      "UnitPrice": 9.396,
+      "TotalPrice": 46.98
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 9.023,
+      "TotalPrice": 90.23
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 8.5776,
+      "TotalPrice": 214.44
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 8.2732,
+      "TotalPrice": 413.66
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 7.994,
+      "TotalPrice": 799.4
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 7.43176,
+      "TotalPrice": 3715.88
+     },
+     {
+      "BreakQuantity": 1000,
+      "UnitPrice": 7.2222,
+      "TotalPrice": 7222.2
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 497,
+     "Name": "STMicroelectronics"
+    },
+    "QuantityAvailableforPackageType": 2203,
+    "MaxQuantityForDistribution": 5000,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 7.0
+   }
+  ],
+  "QuantityAvailable": 2203,
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": false,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": false,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 345,
+    "ParameterText": "Sensor Type",
+    "ParameterType": "String",
+    "ValueId": "307450",
+    "ValueText": "Accelerometer, Gyroscope, Temperature, 6 Axis"
+   },
+   {
+    "ParameterId": 41,
+    "ParameterText": "Output Type",
+    "ParameterType": "String",
+    "ValueId": "734874",
+    "ValueText": "I2C, I3C, SPI"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "212434",
+    "ValueText": "-40\u00b0C ~ 105\u00b0C"
+   },
+   {
+    "ParameterId": 16,
+    "ParameterText": "Package / Case",
+    "ParameterType": "String",
+    "ValueId": "97466",
+    "ValueText": "14-VFLGA"
+   },
+   {
+    "ParameterId": 1291,
+    "ParameterText": "Supplier Device Package",
+    "ParameterType": "String",
+    "ValueId": "96946",
+    "ValueText": "14-LGA (2.5x3)"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409393",
+    "ValueText": "Surface Mount"
+   }
+  ],
+  "BaseProductNumber": {
+   "Id": 274944,
+   "Name": "ASM330"
+  },
+  "Category": {
+   "CategoryId": 25,
+   "ParentId": 0,
+   "Name": "Sensors, Transducers",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/003/103/177/MFG_TE-M32Mx-A11x_side_tmb%2864x64%29.jpg",
+   "SeoDescription": "Sensor and transducer products facilitate the measurement or detection of physical processes and phenomena, often though not always by transforming them into an electrical signal of some format. Among others, products are available for the measurement of color, fluid level or flow, gas concentration, image detection, magnetic field, linear acceleration or rotation, vibration, light intensity, object presence, distance, temperature, mechanical strain, and others.",
+   "ChildCategories": [
+    {
+     "CategoryId": 2070,
+     "ParentId": 25,
+     "Name": "Motion Sensors",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/002/262/450/G-NSDOG2-002_tmb%2864x64%29.jpg",
+     "SeoDescription": "Motion Sensors are used to detect movement in an X, Y, or Z axis (or a combination thereof) and respond in various ways. Types of motion sensors include accelerometers, gyroscopes, inclinometers, inertial measurement units (IMUs), vibration, tilt switches, and optical.",
+     "ChildCategories": [
+      {
+       "CategoryId": 567,
+       "ParentId": 2070,
+       "Name": "IMUs (Inertial Measurement Units)",
+       "ProductCount": 0,
+       "NewProductCount": 0,
+       "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/003/550/FSM300_tmb%2864x64%29.jpg",
+       "SeoDescription": "Motion Sensors - IMUs (Inertial Measurement Units) is a device that measurers velocity, orientation, and magnetism using an Accelerometer, Gyroscope, and Magnetometer to get the direction, proper acceleration, and location. The other types of sensors include Temperature, Inclinometer, and Barometric Pressure.",
+       "ChildCategories": []
+      }
+     ]
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "24",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 818,
+   "Name": "-"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH Unaffected",
+   "RohsStatus": "ROHS3 Compliant",
+   "MoistureSensitivityLevel": "3  (168 Hours)",
+   "ExportControlClassNumber": "EAR99",
+   "HtsusCode": "8542.39.0070"
+  },
+  "OtherNames": [
+   "497-ASM330LHHXTRDKR",
+   "497-ASM330LHHXTRCT",
+   "497-ASM330LHHXTR"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

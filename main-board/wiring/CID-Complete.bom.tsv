@@ -1,0 +1,36 @@
+Id	Description	Qty	Unit	Designators	P/N	Manufacturer	MPN
+1	Cable, Battery pack's own lead, 2 wires	45	mm	Pack Lead			
+2	Cable, NTC's own leads, 2 wires	45	mm	NTC Leads			
+3	Connector, LiPo 1800 mAh with PCM, non-magnetic, 2 pins	1		Battery Pack		PowerStream	GM-NM103450-PCB
+4	Connector, NTC thermistor, 10 k, 2 pins	1		NTC Thermistor			
+5	Connector, PH receptacle housing, 8 pos, 2.0 mm, 8 pins	1		Display J2 End	455-1189-ND	JST	PHR-8
+6	Connector, SH receptacle housing, 4 pos, 1.0 mm, 4 pins	1		BT1 Main Board End	455-1394-ND	JST	SHR-04V-S
+7	Connector, SH receptacle housing, 5 pos, 1.0 mm, 5 pins	1		J3 Main Board End	455-1395-ND	JST	SHR-05V-S
+8	Connector, SH receptacle housing, 6 pos, 1.0 mm, 6 pins	2		J1 Main Board End, J4 Main Board End	455-1396-ND	JST	SHR-06V-S
+9	Connector, SH receptacle housing, 8 pos, 1.0 mm, 8 pins	1		J5 Main Board End	455-1398-ND	JST	SHR-08V-S
+10	Connector, Solder lands, 2.0 mm pitch, 6 pins	1		Contact PCB J4 Lands			
+11	Connector, Solder lug, tin-plated brass, #4 (M2.5)	4			36-4004-ND	Keystone Electronics	4004
+12	Connector, Solder pads on the module, 5 pins	1		M88B Pads		Chengdu JRT	M88B
+13	Connector, Spring pin, solder cup	4			ED10461-ND	Mill-Max	0868-0-15-20-82-14-11-0
+14	Connector, USB-C receptacle breakout, 8 pins	1		USB-C Breakout	1528-2873-ND	Adafruit	4090
+15	Crimp contact, PH, 24-30 AWG	8		Display J2 End	455-1127-1-ND	JST	SPH-002T-P0.5S
+16	Crimp contact, SH, 28-32 AWG	19		BT1 Main Board End, J1 Main Board End, J3 Main Board End, J4 Main Board End	455-2963-1-ND	JST	SSH-003T-P0.2-H
+17	Label on cable, CID-BT1 BATTERY	1		Pack Lead			
+18	Label on cable, CID-CHARGER CLIP	1		Clip Power Pair			
+19	Label on cable, CID-J1 REAR CONTACTS	1		J1 Power Pair			
+20	Label on cable, CID-J3 LASER	1		J3 Wires			
+21	Label on cable, CID-J4 KEYPAD	1		J4 Wires			
+22	Label on cable, CID-J5 DISPLAY	1		J5 Leads			
+23	SH pre-crimped lead, 28 AWG, 150 mm, red	8		J5 Leads	RS 311-6647	JST	SH3-SS5-28150
+24	Wire, 28 AWG PTFE hook-up wire, 28 AWG, BLACK	175	mm	Clip Power Pair, J3 Wires, J4 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+25	Wire, 28 AWG PTFE hook-up wire, 28 AWG, BLUE	155	mm	J3 Wires, J4 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+26	Wire, 28 AWG PTFE hook-up wire, 28 AWG, GREEN	175	mm	Clip Data Pair, J3 Wires, J4 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+27	Wire, 28 AWG PTFE hook-up wire, 28 AWG, ORANGE	75	mm	J3 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+28	Wire, 28 AWG PTFE hook-up wire, 28 AWG, RED	20	mm	Clip Power Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+29	Wire, 28 AWG PTFE hook-up wire, 28 AWG, VIOLET	80	mm	J4 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+30	Wire, 28 AWG PTFE hook-up wire, 28 AWG, WHITE	175	mm	Clip Data Pair, J3 Wires, J4 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+31	Wire, 28 AWG PTFE hook-up wire, 28 AWG, YELLOW	80	mm	J4 Wires	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+32	Wire, 28 AWG PTFE hook-up wire, twisted pair, 28 AWG, BLACK	95	mm	J1 Power Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+33	Wire, 28 AWG PTFE hook-up wire, twisted pair, 28 AWG, GREEN	95	mm	J1 Data Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+34	Wire, 28 AWG PTFE hook-up wire, twisted pair, 28 AWG, RED	95	mm	J1 Power Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+35	Wire, 28 AWG PTFE hook-up wire, twisted pair, 28 AWG, WHITE	95	mm	J1 Data Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded

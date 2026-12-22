@@ -1,0 +1,316 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "TVS DIODE 5.25VWM 17VC SOT23-6",
+   "DetailedDescription": "17V Clamp 5A (8/20\u00b5s) Ipp Tvs Diode Surface Mount SOT-23-6"
+  },
+  "Manufacturer": {
+   "Id": 497,
+   "Name": "STMicroelectronics"
+  },
+  "ManufacturerProductNumber": "USBLC6-2SC6",
+  "UnitPrice": 0.54,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559",
+  "DatasheetUrl": "https://www.st.com/resource/en/datasheet/cd00050750.pdf",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/2605/SOT-23-6%20PKG.jpg",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "497-5235-2-ND",
+    "PackageType": {
+     "Id": 1,
+     "Name": "Tape & Reel (TR)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 3000,
+      "UnitPrice": 0.12598,
+      "TotalPrice": 377.94
+     },
+     {
+      "BreakQuantity": 9000,
+      "UnitPrice": 0.10859,
+      "TotalPrice": 977.31
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 497,
+     "Name": "STMicroelectronics"
+    },
+    "QuantityAvailableforPackageType": 0,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 3000,
+    "StandardPackage": 3000,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "497-5235-1-ND",
+    "PackageType": {
+     "Id": 2,
+     "Name": "Cut Tape (CT)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 0.54,
+      "TotalPrice": 0.54
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 0.329,
+      "TotalPrice": 3.29
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 0.2384,
+      "TotalPrice": 11.92
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 0.2088,
+      "TotalPrice": 20.88
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 0.15662,
+      "TotalPrice": 78.31
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 497,
+     "Name": "STMicroelectronics"
+    },
+    "QuantityAvailableforPackageType": 0,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "497-5235-6-ND",
+    "PackageType": {
+     "Id": 243,
+     "Name": "Digi-Reel\u00ae"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 0.54,
+      "TotalPrice": 0.54
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 0.329,
+      "TotalPrice": 3.29
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 0.2384,
+      "TotalPrice": 11.92
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 0.2088,
+      "TotalPrice": 20.88
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 0.15662,
+      "TotalPrice": 78.31
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 497,
+     "Name": "STMicroelectronics"
+    },
+    "QuantityAvailableforPackageType": 0,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 7.0
+   }
+  ],
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": false,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": false,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 183,
+    "ParameterText": "Type",
+    "ParameterType": "String",
+    "ValueId": "408274",
+    "ValueText": "Steering (Rail to Rail)"
+   },
+   {
+    "ParameterId": 1729,
+    "ParameterText": "Unidirectional Channels",
+    "ParameterType": "Double",
+    "ValueId": "2",
+    "ValueText": "2"
+   },
+   {
+    "ParameterId": 761,
+    "ParameterText": "Voltage - Reverse Standoff (Typ)",
+    "ParameterType": "String",
+    "ValueId": "231255",
+    "ValueText": "5.25V"
+   },
+   {
+    "ParameterId": 1731,
+    "ParameterText": "Voltage - Breakdown (Min)",
+    "ParameterType": "String",
+    "ValueId": "267452",
+    "ValueText": "6V"
+   },
+   {
+    "ParameterId": 1732,
+    "ParameterText": "Voltage - Clamping (Max) @ Ipp",
+    "ParameterType": "String",
+    "ValueId": "112605",
+    "ValueText": "17V"
+   },
+   {
+    "ParameterId": 714,
+    "ParameterText": "Current - Peak Pulse (10/1000\u00b5s)",
+    "ParameterType": "String",
+    "ValueId": "247716",
+    "ValueText": "5A (8/20\u00b5s)"
+   },
+   {
+    "ParameterId": 1733,
+    "ParameterText": "Power - Peak Pulse",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 1734,
+    "ParameterText": "Power Line Protection",
+    "ParameterType": "String",
+    "ValueId": "423329",
+    "ValueText": "Yes"
+   },
+   {
+    "ParameterId": 405,
+    "ParameterText": "Applications",
+    "ParameterType": "String",
+    "ValueId": "418344",
+    "ValueText": "USB"
+   },
+   {
+    "ParameterId": 566,
+    "ParameterText": "Capacitance @ Frequency",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "212510",
+    "ValueText": "-40\u00b0C ~ 150\u00b0C (TJ)"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409393",
+    "ValueText": "Surface Mount"
+   },
+   {
+    "ParameterId": 16,
+    "ParameterText": "Package / Case",
+    "ParameterType": "String",
+    "ValueId": "405431",
+    "ValueText": "SOT-23-6"
+   },
+   {
+    "ParameterId": 1291,
+    "ParameterText": "Supplier Device Package",
+    "ParameterType": "String",
+    "ValueId": "405431",
+    "ValueText": "SOT-23-6"
+   }
+  ],
+  "BaseProductNumber": {
+   "Id": 264746,
+   "Name": "USBLC6"
+  },
+  "Category": {
+   "CategoryId": 9,
+   "ParentId": 0,
+   "Name": "Circuit Protection",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/010/180/750/FHAC0001ZXJ_tmb.jpg",
+   "SeoDescription": "Circuit protection devices include products used to protect electrical circuits from damage caused by hazards such as static discharge (such as Transient Voltage Suppression diodes and gas discharge tubes) as well as products designed to reduce the risk of fire caused by electrical overload or circuit failure, such as fuses and circuit breakers. Related accessories designed for use with such products are also included, such as fuse holders, fuse pullers, and mounting bases for circuit breakers.",
+   "ChildCategories": [
+    {
+     "CategoryId": 2040,
+     "ParentId": 9,
+     "Name": "Transient Voltage Suppressors (TVS)",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/002/256/835/DO-214AA_SMB_tmb%2864x64%29.jpg",
+     "SeoDescription": "TVS, or Transient Voltage Suppressors are devices designed to limit or prevent temporary surges or spikes within a specific voltage level.",
+     "ChildCategories": [
+      {
+       "CategoryId": 144,
+       "ParentId": 2040,
+       "Name": "TVS Diodes",
+       "ProductCount": 0,
+       "NewProductCount": 0,
+       "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/002/332/776/112%3BDO214AA%28SMBJ%29%3B%3B2_tmb%2864x64%29.jpg",
+       "SeoDescription": "TVS Diodes are a semiconductor device designed to limit or stop surges in a specific voltage level. The items in this family are designed using diodes (a component that conducts in just one direction). TVS is an acronym for Transient Voltage Suppression (Suppressor). The types are steering (rail to rail) or Zener with the characteristics of unidirectional channels, bidirectional channels, voltage \u2013 reverse standoff, voltage \u2013 breakdown, voltage \u2013 clamping, current \u2013 peak pulse, power \u2013 peak pulse, and power line protection.",
+       "ChildCategories": []
+      }
+     ]
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "25",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 20842,
+   "Name": "USB"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH Unaffected",
+   "RohsStatus": "ROHS3 Compliant",
+   "MoistureSensitivityLevel": "1  (Unlimited)",
+   "ExportControlClassNumber": "EAR99",
+   "HtsusCode": "8541.10.0080"
+  },
+  "OtherNames": [
+   "USBLC62SC6",
+   "497-USBLC6-2SC6TR-NDL",
+   "497-5235-1",
+   "497-5235-2",
+   "497-5235-6",
+   "USBLC6-2SC6-ND"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

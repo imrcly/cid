@@ -1,0 +1,215 @@
+{
+  "base": {
+    "absolute_max": {
+      "T_reflow_peak": [
+        {
+          "condition": "see recommended reflow soldering profile",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "SOLDERABILITY"
+          },
+          "max": 250,
+          "min": null,
+          "notes": "Reflow soldering row of the SOLDERABILITY table (max 250 \u00b0C); the profile graph labels the peak '250\u00b0C Max'. Graph stages as printed: pre-heating 150~180\u00b0C for 60~120 s; heating 220\u00b0C for <=30-60 s; gradual cooling >=30 s. Note 2: reflow solder within 48 hours of opening the vacuum packaging, at <30\u00b0C and relative humidity <60% (recommended). Note 3: if out of packaging for more than 48 hours, drying condition is bake at 40\u00b0C for 24 hours.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "T_storage": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": "Storage temperature row of the specifications table. The datasheet has no absolute-maximum table. The SOLDERABILITY table also gives reel storage max 25 \u00b0C at relative humidity <40%.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "SPECIFICATIONS"
+        },
+        "mark": "RoHS",
+        "rating": null
+      }
+    ],
+    "description": "Externally driven low-profile SMT piezo buzzer transducer, 9 x 9 x 1.9 mm. Rated 3 Vp-p at 4,000 Hz (1/2 duty square wave): 75 dB typ at 10 cm, 1 mA max; 12,000 pF typ at 1 kHz. Not washable.",
+    "esd": {},
+    "family": "externally driven piezo buzzer transducer",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 1,
+        "section": "SOLDERABILITY"
+      },
+      "msl": null,
+      "peak_reflow_c": 250
+    },
+    "package": {
+      "body_mm": {
+        "height": 1.9,
+        "length": 9.0,
+        "width": 9.0
+      },
+      "code": "SMT 9 x 9 x 1.9 mm",
+      "evidence": {
+        "confidence": "medium",
+        "method": "derived",
+        "page": 2,
+        "section": "MECHANICAL DRAWING (no package code printed; code is a descriptor built from the SPECIFICATIONS dimensions and terminal rows)"
+      },
+      "pin_count": 2
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Terminal of the externally driven piezo buzzer transducer (one of two hatched surface-mount pads in the mechanical drawing). Number and name are placeholders: the datasheet prints none.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "low",
+          "method": "derived",
+          "page": 2,
+          "section": "MECHANICAL DRAWING"
+        },
+        "is_5v_tolerant": null,
+        "name": "TERMINAL_1",
+        "notes": "Number and name are placeholders in arbitrary order: which physical pad is 1 is not defined. The datasheet prints no pad numbers, pin names or polarity marks anywhere in its 4 pages (drawings or text) and does not state whether the terminals are polarised or interchangeable. Page 2 shows two hatched terminal pads drawn the same size at opposite edges (bottom view) and two hatched lands in the recommended PCB layout (10.0 overall, 7.4 between lands, 3.4 tall). Small unhatched features at the other two edges of the bottom view are not identified as terminals. The top view also shows two circles (a \u00d80.65 callout near one corner and an unlabelled circle near the opposite corner); the datasheet does not say what either marks. The page 1 drive figure (square wave, Vp-p arrow between its high and low levels, 0V line at mid-height) does not say which terminal it is applied to. Type 'passive' is the extractor's classification of a bare two-terminal transducer; the datasheet assigns no electrical role.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Second terminal of the externally driven piezo buzzer transducer (the other hatched surface-mount pad in the mechanical drawing). Number and name are placeholders: the datasheet prints none.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "low",
+          "method": "derived",
+          "page": 2,
+          "section": "MECHANICAL DRAWING"
+        },
+        "is_5v_tolerant": null,
+        "name": "TERMINAL_2",
+        "notes": "Placeholder number and name, arbitrary order; see TERMINAL_1 notes. The datasheet prints no pad number, pin name or polarity mark and does not state whether the terminals are polarised or interchangeable.",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {
+      "T_operating": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": "Operating temperature row of the specifications table.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "V_operating": [
+        {
+          "condition": "square-wave drive per the waveform figure in the rated/operating voltage rows of the specifications table",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "SPECIFICATIONS"
+          },
+          "max": 25,
+          "min": 1,
+          "notes": "Datasheet unit Vp-p (peak-to-peak), stored as V. In the figure the Vp-p arrow spans the wave's high and low levels and a 0V reference line sits at mid-height between them.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "V_rated": [
+        {
+          "condition": "square-wave drive per the waveform figure in the rated/operating voltage rows of the specifications table",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "SPECIFICATIONS"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Datasheet unit Vp-p (peak-to-peak), stored as V. Current consumption and sound pressure level are specified at this voltage with a 4,000 Hz, 1/2 duty square wave.",
+          "typ": 3,
+          "unit": "V"
+        }
+      ],
+      "f_rated": [
+        {
+          "condition": null,
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "SPECIFICATIONS"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Rated frequency row of the specifications table; no test condition printed.",
+          "typ": 4000,
+          "unit": "Hz"
+        }
+      ]
+    },
+    "thermal": {}
+  },
+  "categories": [],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:22:29Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "CPT-9019A-SMT-TR.plan.json",
+    "quality_score": 51
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {}
+  },
+  "source": {
+    "datasheet_date": "2026-02-19",
+    "datasheet_revision": "1.03",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\CPT-9019A.pdf",
+    "manufacturer": "Same Sky",
+    "mpn": "CPT-9019A-SMT-TR",
+    "page_count": 4,
+    "sha256": "sha256:e95745f995562332af220881a66c74cf23cda6d79bfc24d3ce553016fec0450c",
+    "source_url": "sameskydevices.com"
+  }
+}

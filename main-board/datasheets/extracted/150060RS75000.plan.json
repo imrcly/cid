@@ -1,0 +1,80 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:07:41Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:19:13Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "diode"
+      }
+    ],
+    "started_at": "2026-09-30T19:19:13Z"
+  },
+  "mpn": "150060RS75000",
+  "pdf_path": "..\\..\\reference\\150060RS75000.pdf",
+  "pdf_sha256": "sha256:53fc6e5139c3738e3b8880e67a004a68b9d66627272a534ae81cb7ff6ffbdbbb",
+  "plan_version": "1.0",
+  "scout_ref": "150060RS75000.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "150060RS75000.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "150060RS75000.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "prompt_template": "skills/datasheets/prompts/diode.md",
+      "result_ref": "150060RS75000.diode.result.json",
+      "schema": "skills/datasheets/schemas/diode.schema.json",
+      "status": "complete",
+      "subagent_role": "diode",
+      "task_id": "diode",
+      "tier": "B"
+    }
+  ]
+}

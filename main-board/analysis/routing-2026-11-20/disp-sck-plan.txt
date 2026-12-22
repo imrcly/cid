@@ -1,0 +1,58 @@
+# DISP_SCK off the display bus: U4.48 (P0.24) -> R30 27R above U4 -> via -> B.Cu corridor above the bus ->
+# down under J5 -> via -> J5.1, over an In2 GND strip with a GND via beside each SCK via.
+# DISP_EN moves to U4.47 (P1.00) and takes SCK's old fan-out and via into the bus.
+# Applied with Nuke_You led_controller9 checks/routing-review/apply_plan.py --via 0.45/0.25.
+
+# DISP_EN: U4.47 keeps the old SCK fan-out and via, then joins the old DISP_EN bus route
+setnet 108.820,113.880 108.820,113.560 /MCU/DISP_EN
+setnet 108.500,114.200 108.820,113.880 /MCU/DISP_EN
+vianet 108.500,114.200 /MCU/DISP_EN
+setnet 108.500,114.200 108.500,114.900 /MCU/DISP_EN
+track B.Cu 108.500,114.900 108.800,115.200 0.2 /MCU/DISP_EN
+track B.Cu 108.800,115.200 109.738,115.200 0.2 /MCU/DISP_EN
+
+# old DISP_EN fan-out from U4.48
+deltrack 108.500,112.570 108.500,111.800
+delvia 108.500,111.800
+deltrack 108.500,111.800 108.500,112.912
+deltrack 108.500,112.912 109.415,113.827
+deltrack 109.415,113.827 109.415,114.877
+deltrack 109.415,114.877 109.738,115.200
+
+# old DISP_SCK route in the bus and its J5 via
+deltrack 108.500,114.900 109.300,115.700
+deltrack 109.300,115.700 112.100,115.700
+deltrack 112.100,115.700 113.225,116.825
+deltrack 113.225,116.825 116.975,116.825
+deltrack 116.975,116.825 117.625,117.475
+deltrack 117.625,117.475 117.625,119.333
+deltrack 117.625,119.333 117.992,119.700
+deltrack 117.992,119.700 123.900,119.700
+delvia 123.900,119.700
+deltrack 123.910,119.710 123.900,119.700
+deltrack 125.360,119.710 123.910,119.710
+
+# U4.48 -> R30.1 (Net-(U4-P0.24)); R30 vertical above the module, pad 1 toward U4
+place R30 108.420,110.520 90
+track F.Cu 108.420,112.650 108.420,111.030 0.2 Net-(U4-P0.24)
+
+# DISP_SCK: R30.2 -> via -> B.Cu y 110.01 -> x 124.85 down -> via below J5.1 -> J5.1
+track F.Cu 108.420,110.010 109.200,110.010 0.2 /MCU/DISP_SCK
+via 109.200,110.010 /MCU/DISP_SCK
+track B.Cu 109.200,110.010 124.850,110.010 0.2 /MCU/DISP_SCK
+track B.Cu 124.850,110.010 124.850,120.450 0.2 /MCU/DISP_SCK
+via 124.850,120.450 /MCU/DISP_SCK
+track F.Cu 124.850,120.450 124.850,119.710 0.2 /MCU/DISP_SCK
+
+# GND via beside each SCK via; R13's GND stitch via moves out of R30's way
+via 109.200,109.310 GND
+via 124.150,120.500 GND
+movevia 108.000,110.000 107.550,110.000
+
+# D3-A becomes an L clear of R30 and the SCK vias
+deltrack 110.020,110.293 107.828,108.100
+track F.Cu 110.020,110.293 110.020,108.100 0.2 Net-(D3-A)
+track F.Cu 110.020,108.100 107.828,108.100 0.2 Net-(D3-A)
+
+# In2 GND strip under the SCK bottom-layer run (beats the +3V3 plane, priority 1)
+zone In2.Cu GND 2 DISP_SCK_return 108.8,109.0 125.45,109.0 125.45,121.0 123.85,121.0 123.85,120.0 124.25,120.0 124.25,110.7 108.8,110.7

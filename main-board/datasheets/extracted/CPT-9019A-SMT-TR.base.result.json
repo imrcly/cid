@@ -1,0 +1,153 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:28Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "externally driven piezo buzzer transducer",
+  "description": "Externally driven low-profile SMT piezo buzzer transducer, 9 x 9 x 1.9 mm. Rated 3 Vp-p at 4,000 Hz (1/2 duty square wave): 75 dB typ at 10 cm, 1 mA max; 12,000 pF typ at 1 kHz. Not washable.",
+  "package": {
+   "code": "SMT 9 x 9 x 1.9 mm",
+   "pin_count": 2,
+   "body_mm": {
+    "length": 9.0,
+    "width": 9.0,
+    "height": 1.9
+   },
+   "evidence": {
+    "page": 2,
+    "section": "MECHANICAL DRAWING (no package code printed; code is a descriptor built from the SPECIFICATIONS dimensions and terminal rows)",
+    "confidence": "medium",
+    "method": "derived"
+   }
+  },
+  "thermal": {},
+  "absolute_max": {
+   "T_storage": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": null,
+     "notes": "Storage temperature row of the specifications table. The datasheet has no absolute-maximum table. The SOLDERABILITY table also gives reel storage max 25 \u00b0C at relative humidity <40%.",
+     "evidence": {
+      "page": 1,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "T_reflow_peak": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 250,
+     "unit": "\u00b0C",
+     "condition": "see recommended reflow soldering profile",
+     "notes": "Reflow soldering row of the SOLDERABILITY table (max 250 \u00b0C); the profile graph labels the peak '250\u00b0C Max'. Graph stages as printed: pre-heating 150~180\u00b0C for 60~120 s; heating 220\u00b0C for <=30-60 s; gradual cooling >=30 s. Note 2: reflow solder within 48 hours of opening the vacuum packaging, at <30\u00b0C and relative humidity <60% (recommended). Note 3: if out of packaging for more than 48 hours, drying condition is bake at 40\u00b0C for 24 hours.",
+     "evidence": {
+      "page": 1,
+      "section": "SOLDERABILITY",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "V_operating": [
+    {
+     "min": 1,
+     "typ": null,
+     "max": 25,
+     "unit": "V",
+     "condition": "square-wave drive per the waveform figure in the rated/operating voltage rows of the specifications table",
+     "notes": "Datasheet unit Vp-p (peak-to-peak), stored as V. In the figure the Vp-p arrow spans the wave's high and low levels and a 0V reference line sits at mid-height between them.",
+     "evidence": {
+      "page": 1,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "V_rated": [
+    {
+     "min": null,
+     "typ": 3,
+     "max": null,
+     "unit": "V",
+     "condition": "square-wave drive per the waveform figure in the rated/operating voltage rows of the specifications table",
+     "notes": "Datasheet unit Vp-p (peak-to-peak), stored as V. Current consumption and sound pressure level are specified at this voltage with a 4,000 Hz, 1/2 duty square wave.",
+     "evidence": {
+      "page": 1,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "f_rated": [
+    {
+     "min": null,
+     "typ": 4000,
+     "max": null,
+     "unit": "Hz",
+     "condition": null,
+     "notes": "Rated frequency row of the specifications table; no test condition printed.",
+     "evidence": {
+      "page": 1,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "T_operating": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": null,
+     "notes": "Operating temperature row of the specifications table.",
+     "evidence": {
+      "page": 1,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "esd": {},
+  "moisture_sensitivity": {
+   "msl": null,
+   "peak_reflow_c": 250,
+   "evidence": {
+    "page": 1,
+    "section": "SOLDERABILITY",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "compliance": [
+   {
+    "mark": "RoHS",
+    "rating": null,
+    "evidence": {
+     "page": 1,
+     "section": "SPECIFICATIONS",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

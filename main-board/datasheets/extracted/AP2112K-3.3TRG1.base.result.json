@@ -1,0 +1,264 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "low-dropout (LDO) linear regulator with enable",
+  "description": "600 mA CMOS LDO regulator with enable, fixed 3.3 V output, SOT25 package (ordering code K, formerly named SOT-23-5)",
+  "package": {
+   "code": "SOT25 (SOT-23-5)",
+   "pin_count": 5,
+   "pitch_mm": 0.95,
+   "body_mm": {
+    "length": 3.0,
+    "width": 1.6,
+    "height": 1.1
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 14,
+    "section": "Package Outline Dimensions, SOT25 (typ: H body length 3.00, B body width 1.60, K body thickness 1.10, D pitch 0.95 mm)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "thermal": {
+   "theta_ja": [
+    {
+     "min": null,
+     "typ": 184,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "Junction to ambient, no heatsink, SOT25 package",
+     "notes": "Row of the Absolute Maximum Ratings table (Rating column); no test-board or copper-area description is given. Other packages in the row (SO-8 114, SOT89-5 120) do not apply.",
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "theta_jc": [
+    {
+     "min": null,
+     "typ": 96,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "Junction to case, SOT25 package",
+     "notes": "Electrical Characteristics row 'Thermal Resistance (Junction to Case)', identical in every AP2112-x.x table (p.4-8). Other packages (SO-8 75, SOT89-5 47) do not apply.",
+     "evidence": {
+      "page": 8,
+      "section": "AP2112-3.3 Electrical Characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "t_otsd": [
+    {
+     "min": null,
+     "typ": 160,
+     "max": null,
+     "unit": "\u00b0C",
+     "condition": "Thermal shutdown temperature (TOTSD)",
+     "notes": null,
+     "evidence": {
+      "page": 8,
+      "section": "AP2112-3.3 Electrical Characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "t_otsd_hyst": [
+    {
+     "min": null,
+     "typ": 25,
+     "max": null,
+     "unit": "\u00b0C",
+     "condition": "Thermal shutdown hysteresis (THYOTSD)",
+     "notes": null,
+     "evidence": {
+      "page": 8,
+      "section": "AP2112-3.3 Electrical Characteristics",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "absolute_max": {
+   "VIN_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 6.5,
+     "unit": "V",
+     "condition": "Power supply voltage",
+     "notes": "Datasheet symbol is VCC ('Power Supply Voltage'); it is the VIN supply pin.",
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 150,
+     "unit": "\u00b0C",
+     "condition": "Operating junction temperature",
+     "notes": "Table row 'Operating Junction Temperature Range' lists a single value, +150.",
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -65,
+     "typ": null,
+     "max": 150,
+     "unit": "\u00b0C",
+     "condition": "Storage temperature range",
+     "notes": null,
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TLEAD_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 260,
+     "unit": "\u00b0C",
+     "condition": "Lead temperature, soldering, 10 seconds",
+     "notes": null,
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "VIN": [
+    {
+     "min": 2.5,
+     "typ": null,
+     "max": 6.0,
+     "unit": "V",
+     "condition": "Supply voltage",
+     "notes": "Family-wide table (all AP2112 output options). For the 3.3 V option the electrical characteristics are tested at VIN = 4.3 V (line regulation 4.3 V to 6 V, p.8), and the output only regulates while VIN exceeds VOUT plus dropout.",
+     "evidence": {
+      "page": 3,
+      "section": "Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TA": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": "Ambient operation temperature range",
+     "notes": null,
+     "evidence": {
+      "page": 3,
+      "section": "Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "esd": {
+   "HBM": [
+    {
+     "min": null,
+     "typ": 4000,
+     "max": null,
+     "unit": "V",
+     "condition": "Human Body Model",
+     "notes": "Also stated in Features (p.1): ESD HBM 4000 V.",
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "MM": [
+    {
+     "min": null,
+     "typ": 400,
+     "max": null,
+     "unit": "V",
+     "condition": "Machine Model",
+     "notes": "Also stated in Features (p.1): ESD MM 400 V. No CDM rating is published.",
+     "evidence": {
+      "page": 3,
+      "section": "Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": null,
+  "compliance": [
+   {
+    "mark": "RoHS",
+    "rating": "Fully EU Directive 2002/95/EC (RoHS) and 2011/65/EU (RoHS 2) compliant",
+    "evidence": {
+     "page": 1,
+     "section": "Features and Notes 1-2",
+     "confidence": "high",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "Pb-Free",
+    "rating": "Totally lead-free; no purposely added lead",
+    "evidence": {
+     "page": 1,
+     "section": "Features and Note 1",
+     "confidence": "high",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "Halogen-Free",
+    "rating": "Halogen- and antimony-free 'Green' device: <900 ppm bromine, <900 ppm chlorine (<1500 ppm total Br + Cl), <1000 ppm antimony compounds",
+    "evidence": {
+     "page": 1,
+     "section": "Features and Note 3",
+     "confidence": "high",
+     "method": "prose"
+    }
+   }
+  ],
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

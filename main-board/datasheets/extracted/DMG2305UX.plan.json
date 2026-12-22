@@ -1,0 +1,77 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:07:17Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:19:13Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "transistor"
+      }
+    ],
+    "started_at": "2026-09-30T19:19:13Z"
+  },
+  "mpn": "DMG2305UX",
+  "pdf_path": "..\\..\\reference\\DMG2305UX.pdf",
+  "pdf_sha256": "sha256:7421a75157a2e700a217d1a20d075216abed29e81192bf7609d3df6dbb08eb2d",
+  "plan_version": "1.0",
+  "scout_ref": "DMG2305UX.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        2
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "DMG2305UX.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        5
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "DMG2305UX.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "prompt_template": "skills/datasheets/prompts/transistor.md",
+      "result_ref": "DMG2305UX.transistor.result.json",
+      "schema": "skills/datasheets/schemas/transistor.schema.json",
+      "status": "complete",
+      "subagent_role": "transistor",
+      "task_id": "transistor",
+      "tier": "B"
+    }
+  ]
+}

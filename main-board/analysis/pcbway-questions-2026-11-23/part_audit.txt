@@ -1,0 +1,70 @@
+BT1: JST-SH 4-pin side-entry | SM04B-SRSS-TB(LF)(SN) | Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal | lib Connector_Generic_MountingPin:Conn_01x04_MountingPin
+     DigiKey: SM04B-SRSS-TB | JST Sales America Inc. |  | Active | stock 194489
+BZ1: Buzzer | CPT-9019A-SMT-TR | CID:Buzzer_SMD_9x9mm_P8.7mm | lib CID:CPT-9019A-SMT-TR
+     DigiKey: CPT-9019A-SMT-TR | Same Sky (Formerly CUI Devices) |  | Active | stock 46715
+C11, C12, C15, C21, C29: 10uF | CL10A106MP8NQWC | Capacitor_SMD:C_0603_1608Metric | lib Device:C
+     DigiKey: CL10A106MP8NQWC | Samsung Electro-Mechanics | 0603 (1608 Metric) | Active | stock 368152
+C13, C14, C16, C20, C24, C27, C3, C30, C32, C34, C5, C8: 0.1uF | CC0402KRX7R7BB104 | Capacitor_SMD:C_0402_1005Metric | lib Device:C
+     DigiKey: CC0402KRX7R7BB104 | YAGEO | 0402 (1005 Metric) | Active | stock 228216
+C10, C25, C26, C28, C33, C4, C6: 1uF | CL05A105KO5NNND | Capacitor_SMD:C_0402_1005Metric | lib Device:C
+     DigiKey: CL05A105KO5NNND | Samsung Electro-Mechanics | 0402 (1005 Metric) | Active | stock 857206
+C7, C9: 4.7uF | GRM188R61C475KE11J | Capacitor_SMD:C_0603_1608Metric | lib Device:C
+     DigiKey: GRM188R61C475KE11J | Murata Electronics | 0603 (1608 Metric) | Active | stock 1183
+D3, D4: LED | 150060RS75000 | LED_SMD:LED_0603_1608Metric | lib Device:LED
+     DigiKey: 150060RS75000 | Würth Elektronik | 0603 (1608 Metric) / 0603 | Active | stock 238137
+J1: USB Pigtail | SM06B-SRSS-TB(LF)(SN) | Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal | lib Connector_Generic_MountingPin:Conn_01x06_MountingPin
+     DigiKey: SM06B-SRSS-TB | JST Sales America Inc. |  | Active | stock 37874
+J3: M88X | SM05B-SRSS-TB(LF)(SN) | Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal | lib Connector_Generic_MountingPin:Conn_01x05_MountingPin
+     DigiKey: SM05B-SRSS-TB | JST Sales America Inc. |  | Active | stock None
+J4: 5 Button | SM06B-SRSS-TB(LF)(SN) | Connector_JST:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal | lib Connector_Generic_MountingPin:Conn_01x06_MountingPin
+     DigiKey: SM06B-SRSS-TB | JST Sales America Inc. |  | Active | stock 37874
+J5: Waveshare 1.9″ ST7789V2 | SM08B-SRSS-TB(LF)(SN) | Connector_JST:JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal | lib Connector_Generic_MountingPin:Conn_01x08_MountingPin
+     DigiKey: SM08B-SRSS-TB | JST Sales America Inc. |  | Active | stock None
+Q1: DMP2045U-7 | DMP2045U-7 | CID:SOT-23 | lib CID:Q_PMOS_GSD
+     DigiKey: DMP2045U-7 | Diodes Incorporated | TO-236-3, SC-59, SOT-23-3 / SOT-23-3 | Active | stock 44706
+R1, R4: 5.1k | RC0402FR-075K1L | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-075K1L | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 551965
+R10: 68k | RC0402FR-0768KL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-0768KL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 111018
+R11: 2k | CRCW04022K00FKED | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: CRCW04022K00FKED | Vishay Dale | 0402 (1005 Metric) / 0402 | Active | stock 1061468
+R12: 100 | RC0402FR-07100RL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-07100RL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 2218145
+R14: 820 | CRCW0402820RFKED | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: CRCW0402820RFKED | Vishay Dale | 0402 (1005 Metric) / 0402 | Active | stock 68158
+R15, R16, R17, R18, R19: 330 | RC0402FR-07330RL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-07330RL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 2630081
+R2, R3: 1M | RC0402FR-071ML | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-071ML | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 572220
+R20, R21, R22, R23: 2.2k | CRCW04022K20FKED | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: CRCW04022K20FKED | Vishay Dale | 0402 (1005 Metric) / 0402 | Active | stock 1131679
+R24: 1.6k | RC0402FR-071K6L | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-071K6L | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 187128
+R26, R28: 1k | RC0402FR-071KL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-071KL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 2296312
+R5: 2.49k | RC0402FR-072K49L | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-072K49L | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 3187825
+R25, R6: 10k | RC0402FR-0710KL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-0710KL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 3677640
+R13, R27, R7: 100k | RC0402FR-07100KL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-07100KL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 3685551
+R8: 2.2 | CRCW04022R20FKED | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: CRCW04022R20FKED | Vishay Dale | 0402 (1005 Metric) / 0402 | Active | stock 135232
+R29, R30, R9: 27 | RC0402FR-0727RL | Resistor_SMD:R_0402_1005Metric | lib Device:R
+     DigiKey: RC0402FR-0727RL | YAGEO | 0402 (1005 Metric) / 0402 | Active | stock 435808
+U1, U2: MMC5983MA | MMC5983MA | CID:LGA-16_3x3mm_P0.5mm | lib CID:MMC5983MA
+     DigiKey: MMC5983MA | Memsic Inc. | 16-VFLGA / 16-LGA (3x3) | Active | stock 40073
+U10: BQ24075RGTR | BQ24075RGTR | CID:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm_ThermalVias | lib CID:BQ24075RGTR
+     DigiKey: BQ24075RGTR | Texas Instruments | 16-VFQFN Exposed Pad / 16-VQFN (3x3) | Active | stock 2049
+U11: ADP151AUJZ-3.3-R7 | ADP151AUJZ-3.3-R7 | Package_TO_SOT_SMD:TSOT-23-5 | lib CID:LDO_5pin
+     DigiKey: ADP151AUJZ-3.3-R7 | Analog Devices Inc. | SOT-23-5 Thin, TSOT-23-5 / TSOT-23-5 | Active | stock 42206
+U13: AP2112K-3.3TRG1 | AP2112K-3.3TRG1 | Package_TO_SOT_SMD:SOT-23-5 | lib Regulator_Linear:AP2112K-3.3
+     DigiKey: AP2112K-3.3TRG1 | Diodes Incorporated | SC-74A, SOT-753 / SOT-25 | Active | stock 401456
+U3: 6axisIMU | ASM330LHHXTR | CID:ST_LGA-14L_2.5x3mm_P0.5mm | lib CID:ASM330LHHX
+     DigiKey: ASM330LHHXTR | STMicroelectronics | 14-VFLGA / 14-LGA (2.5x3) | Active | stock 2203
+U4: MDBT50Q-P1MV2 | MDBT50Q-P1MV2 | RF_Module:Raytac_MDBT50Q | lib RF_Module:MDBT50Q-P1MV2
+     DigiKey: MDBT50Q-P1MV2 | Raytac | 61-SMD Module | Active | stock 37
+U5: USBLC6-2SC6 | USBLC6-2SC6 | Package_TO_SOT_SMD:SOT-23-6 | lib Power_Protection:USBLC6-2SC6
+     DigiKey: USBLC6-2SC6 | STMicroelectronics | SOT-23-6 / SOT-23-6 | Active | stock None
+
+0 disagreement(s) across 73 parts in 34 BOM lines

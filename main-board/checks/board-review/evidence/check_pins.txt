@@ -1,0 +1,31 @@
+  [ok ] PIN_BUZZER         P0.00  net Buzzer
+  [ok ] PIN_I2C_A_SDA      P0.01  net I2C_A_SDA
+  [ok ] PIN_IMU_INT2       P0.03  net IMU_INT2
+  [ok ] PIN_VBAT_SENSE     P0.04  net VBAT_SENSE
+  [ok ] PIN_BTN_UP         P0.05  net BTN_UP
+  [ok ] PIN_LASER_RX       P0.06  net LASER_RX
+  [ok ] PIN_BTN_ESC        P0.07  net BTN_ESC
+  [ok ] PIN_LASER_TX       P0.08  net LASER_TX
+  [ok ] PIN_BTN_DOWN       P0.11  net BTN_DOWN
+  [ok ] PIN_I2C_B_SCL      P0.13  net I2C_B_SCL
+  [ok ] PIN_I2C_B_SDA      P0.15  net I2C_B_SDA
+  [ok ] PIN_MMC_B_INT      P0.17  net MMC_B_INT
+  [ok ] PIN_DISP_RST       P0.19  net DISP_RST
+  [ok ] PIN_STATUS_LED     P0.20  net Net-(D3-A)
+  [ok ] PIN_DISP_DC        P0.21  net DISP_DC
+  [ok ] PIN_DISP_BLK       P0.22  net DISP_BLK
+  [ok ] PIN_DISP_MOSI      P0.23  net DISP_MOSI
+  [ok ] PIN_DISP_SCK       P0.24  net Net-(U4-P0.24)
+  [ok ] PIN_BTN_SHOT       P0.26  net BTN_SHOT
+  [ok ] PIN_I2C_A_SCL      P0.27  net I2C_A_SCL
+  [ok ] PIN_MMC_A_INT      P0.30  net MMC_A_INT
+  [ok ] PIN_CHG_STAT       P0.31  net CHG_STAT
+  [ok ] PIN_DISP_EN        P1.00  net DISP_EN
+  [ok ] PIN_BTN_MENU       P1.08  net BTN_MENU
+  [ok ] PIN_LASER_PWREN    P1.11  net LASER_PWREN
+  [ok ] PIN_IMU_INT1       P1.14  net IMU_INT1
+  [ok ] PIN_LASER_EN       P1.15  net LASER_EN
+  [ok ] bootloader LED_PRIMARY_PIN = P0.20  (PIN_STATUS_LED)
+  [ok ] bootloader BUTTON_DFU      = P0.07  (PIN_BTN_ESC)
+  [ok ] bootloader BUTTON_DFU_OTA  = P0.26  (PIN_BTN_SHOT)
+board.h vs main-board.kicad_sch: 27/27 defines match

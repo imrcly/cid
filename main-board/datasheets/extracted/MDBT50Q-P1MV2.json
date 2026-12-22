@@ -1,0 +1,3640 @@
+{
+  "base": {
+    "absolute_max": {
+      "INFC_max": [
+        {
+          "condition": "NFC antenna pin current, NFC1/NFC2 (pins 52, 54)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 0.08,
+          "min": null,
+          "notes": "Printed as 80 mA.",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "RF_input_max": [
+        {
+          "condition": "RF input level",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 0.01,
+          "min": null,
+          "notes": "Printed as 10 dBm (= 10 mW); converted to W for canonical SI units.",
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage temperature, Environmental aQFN 73 package row (nRF52840 chip)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "Chip-level table reproduced from the Nordic nRF52840 Product Specification v1.7 (page 23 header).",
+          "typ": null,
+          "unit": "\u00b0C"
+        },
+        {
+          "condition": "Module storage before and after installation",
+          "evidence": {
+            "confidence": "medium",
+            "method": "prose",
+            "page": 64,
+            "section": "10. Notes and Cautions"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "Printed as: store it within -40 C to +125 C before and after installation.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VBUS_max": [
+        {
+          "condition": "VBUS pin (32) referenced to VSS",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 5.8,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDDH_max": [
+        {
+          "condition": "VDDH pin (30) referenced to VSS",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 5.8,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VDD_max": [
+        {
+          "condition": "VDD pin (28) referenced to VSS",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 3.9,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VIO_max": [
+        {
+          "condition": "I/O pin voltage, VDD <= 3.6 V",
+          "evidence": {
+            "confidence": "medium",
+            "method": "calculated",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 3.9,
+          "min": -0.3,
+          "notes": "Printed as VDD + 0.3 V (symbolic). 3.9 V is that expression evaluated at VDD = 3.6 V, the top of the stated VDD <= 3.6 V condition; the limit is lower when VDD is lower.",
+          "typ": null,
+          "unit": "V"
+        },
+        {
+          "condition": "I/O pin voltage, VDD > 3.6 V",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": 3.9,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 49,
+          "section": "9.2 FCC Certificate (USA)"
+        },
+        "mark": "FCC Part 15C modular approval",
+        "rating": "FCC ID SH6MDBT50Q (grant dated 2018-07-26, single modular)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 57,
+          "section": "9.6 IC Certificate (Canada)"
+        },
+        "mark": "ISED / IC (Canada)",
+        "rating": "IC 8017A-MDBT50Q (RSS-102 Issue 5, RSS-247 Issue 2; certificate dated 25 Oct 2019; lists MDBT50Q, -1M, -P1M, -P)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 54,
+          "section": "9.5 CE (EU) & RCM (Australia & New Zealand) Test Report"
+        },
+        "mark": "CE / RED 2014/53/EU",
+        "rating": "ETSI EN 300 328 V2.2.2 (SGS E2/2018/50088-02 BLE, E2/2018/50089-02 IEEE 802.15.4); EMC art. 3.1b via EN 301 489-1, EN 301 489-17, EN 55032 (SGS MH/2018/60113C-01, page 56)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 54,
+          "section": "9.5 CE (EU) & RCM (Australia & New Zealand) Test Report"
+        },
+        "mark": "RCM (Australia and New Zealand)",
+        "rating": "AS/NZS 4268:2017 (SGS E2/2018/50088-02, E2/2018/50089-02)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 50,
+          "section": "9.3 TELEC Certificate (Japan)"
+        },
+        "mark": "TELEC (Japan)",
+        "rating": "Construction Type Certification CSRT180280-1, marking R 018-180280 (dated 2018-07-30)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 53,
+          "section": "9.4 NCC Certificate (Taiwan)"
+        },
+        "mark": "NCC (Taiwan)",
+        "rating": "CCAM18LP0824T2 (MDBT50Q-P series)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 58,
+          "section": "9.7 SRRC Certificate (China)"
+        },
+        "mark": "SRRC / CMIIT (China)",
+        "rating": "CMIIT ID 2018DJ5128 (sealed 2018-08-29, validity stated as five years)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 59,
+          "section": "9.8 KC Certificate (South Korea)"
+        },
+        "mark": "KC (South Korea)",
+        "rating": "R-C-ryt-MDBT50Q (certified 2018-08-17; basic model MDBT50Q-U, series models MDBT50Q and MDBT50Q-P)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 61,
+          "section": "9.9 WPC (ETA) Certificate (India)"
+        },
+        "mark": "WPC ETA (India)",
+        "rating": "ETA-1325/2017-RLO(SR) (dated 2018-10-22; certificate lists model MDBT50Q-P1M)"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 47,
+          "section": "9.1 Declaration ID"
+        },
+        "mark": "Bluetooth SIG qualification",
+        "rating": "Declaration ID D053149 (Bluetooth 5.2, QDID 159932, End Product); D047708 (Bluetooth 5.1, QDID 139361, End Product)"
+      }
+    ],
+    "description": "Raytac MDBT50Q-P1MV2: nRF52840 Bluetooth 5.2 / IEEE 802.15.4 module with PCB antenna, 1 MB flash, 256 KB RAM, 61 pads, 15.5 x 10.5 x 2.0 mm. The 32 MHz crystal and the RF (VDD) DC/DC inductor (REG1) are inside the module; the 32.768 kHz crystal and the REG0 DC/DC inductor L4 are external.",
+    "esd": {
+      "CDM": [
+        {
+          "condition": "Charged Device Model (Environmental aQFN 73 package row)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Printed as 450 V in the Max. column. Chip-level rating from the Nordic nRF52840 spec reproduced by Raytac; no module-level ESD rating is printed.",
+          "typ": 450,
+          "unit": "V"
+        }
+      ],
+      "HBM": [
+        {
+          "condition": "Human Body Model, ESD HBM Class 2 (Environmental aQFN 73 package row)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.1 Absolute Maximum Ratings"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Printed as 2 kV in the Max. column. Chip-level rating from the Nordic nRF52840 spec reproduced by Raytac; no module-level ESD rating is printed.",
+          "typ": 2000,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "Bluetooth Low Energy module (Nordic nRF52840 SoC, ARM Cortex-M4 MCU)",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "medium",
+        "method": "table",
+        "page": 23,
+        "section": "5.1 Absolute Maximum Ratings, Environmental aQFN 73 package row (chip-level MSL from the Nordic nRF52840 spec; no module MSL printed)"
+      },
+      "msl": 2,
+      "peak_reflow_c": null
+    },
+    "package": {
+      "body_mm": {
+        "height": 2.0,
+        "length": 15.5,
+        "width": 10.5
+      },
+      "code": "MDBT50Q-P1MV2 module",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 8,
+        "section": "2.1 PCB Dimensions & Pin Indication (MDBT50Q-P1MV2)"
+      },
+      "pin_count": 61,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Ground",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": "Pads 1, 2 (p14), 15, 33 (p15) and 55 (p17), each listed \"GND | Power | Ground\"; the MDBT50Q-P1MV2 top view (p8) labels the same five pads GND. Every reference circuit (p36-p46) ties all five to ground; 8.5 USB Disabled (p46) also ties VBUS (pad 32) to GND. Family PDF covering MDBT50Q-1MV2 (chip antenna) and MDBT50Q-P1MV2 (PCB antenna): Section 2.5 Pin Assignment is common to both, and the MDBT50Q-P1MV2 pin indication (p8: 61 pads, 15.5 x 10.5 x 2.0 mm) matches it pad for pad; this pinout is for MDBT50Q-P1MV2.",
+        "numbers": [
+          "1",
+          "2",
+          "15",
+          "33",
+          "55"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.10",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.11",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.12",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.13",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "6"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.14",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "7"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.15",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "8"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN1",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN1",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN1",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN1: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.03",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row AIN1: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "9"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN5",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN5",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN5",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN5: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.29",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row AIN5: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "10"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN0",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN0",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN0",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN0: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.02",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row AIN0: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "11"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN7",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN7",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN7",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN7: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.31",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row AIN7: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "12"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN4",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN4",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN4",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN4: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.28",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row AIN4: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "13"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN6",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN6",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN6",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN6: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 14,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.30",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row AIN6: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "14"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.27",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "16"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "XL1",
+            "peripheral": "CLOCK",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; XL1: Connection for 32.768 kHz crystal",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.00",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row XL1: pin function \"Analog input\", description \"Connection for 32.768 kHz crystal\". Block diagram (p30): XL1 and XL2 connect to CLOCK. Reference circuits (p36-p46): X2 32.768KHz between XL1 (pad 17) and XL2 (pad 18), C12 12pF from XL1 to GND and C13 12pF from XL2 to GND, inside a dashed box labelled \"Optional\". Chapter 8 notes (p35): \"Module is pre-programmed with Raytac testing code. Default is using LDO mode and need to add external 32.768khz to work.\" \"You can use DC-DC mode without adding external 32.768khz, they are NOT related events.\" \"When using internal 32.768khz RC oscillator, please remove X2 / C12 / C13.\" Section 2.4 (p13): the downloadable design package includes a \"recommended spec for external 32.768khz\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "17"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "XL2",
+            "peripheral": "CLOCK",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; XL2: Connection for 32.768 kHz crystal",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.01",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row XL2: pin function \"Analog input\", description \"Connection for 32.768 kHz crystal\". Block diagram (p30): XL1 and XL2 connect to CLOCK. Reference circuits (p36-p46): X2 32.768KHz between XL1 (pad 17) and XL2 (pad 18), C12 12pF from XL1 to GND and C13 12pF from XL2 to GND, inside a dashed box labelled \"Optional\". Chapter 8 notes (p35): \"Module is pre-programmed with Raytac testing code. Default is using LDO mode and need to add external 32.768khz to work.\" \"You can use DC-DC mode without adding external 32.768khz, they are NOT related events.\" \"When using internal 32.768khz RC oscillator, please remove X2 / C12 / C13.\" Section 2.4 (p13): the downloadable design package includes a \"recommended spec for external 32.768khz\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "18"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.26",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "19"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN2",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN2",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN2",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN2: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.04",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row AIN2: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "20"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "AIN3",
+            "peripheral": "SAADC",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN3",
+            "peripheral": "COMP",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "AIN3",
+            "peripheral": "LPCOMP",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; AIN3: Analog input",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.05",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row AIN3: pin function \"Analog input\", description \"Analog input\". Block diagram (p30): AIN0 \u2013 AIN7 feed SAADC, COMP and LPCOMP. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "21"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.06",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "22"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "TRACECLK",
+            "peripheral": "TRACE",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; TRACECLK: Trace buffer clock",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.07",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row TRACECLK: pin function \"Trace clock\", description \"Trace buffer clock\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "23"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.08",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "24"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.08",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "25"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "TRACEDATA3",
+            "peripheral": "TRACE",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; TRACEDATA3: Trace buffer TRACEDATA [3].",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.09",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row TRACEDATA3: pin function \"Trace data\", description \"Trace buffer TRACEDATA [3].\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "26"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "TRACEDATA2",
+            "peripheral": "TRACE",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; TRACEDATA2: Trace buffer TRACEDATA[2].",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.11",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row TRACEDATA2: pin function \"Trace data\", description \"Trace buffer TRACEDATA[2].\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "27"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Supply voltages: VDD",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": null,
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "Power supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDD",
+        "notes": "Pin function: Power. Section 3 (p17) and chapter 8 note (p35): \"32MHz crystal and RF (VDD) DC/DC inductor (Reg1) are already inside the module.\" Reference circuits: 8.1 Reg0 DC/DC Enabled (p36) and 8.4.1 USB Powered, Reg0 DC/DC Enabled (p42): C11 10uF from VDD to GND and L4 10uH from VDD to DCCH (pad 31); their supply diagrams (p37, p43) show the REG0 DC/DC output (DCCH through an inductor) on VDD, labelled REGOUT0. 8.2 Reg0 LDO Mode (p38) and 8.4.2 USB Powered, Reg0 LDO Mode (p44): only C11 10uF from VDD to GND; supply diagrams (p39, p45) show the REG0 LDO output on VDD, labelled REGOUT0. 8.3 Reg0 DC/DC and LDO Mode Disabled (p40), \"Recommend using when the highest input voltage is less than 3.6V.\": a \"Normal Voltage input\" supplies VDD directly, C11 10uF to GND, VDDH (pad 30) tied to VDD. 8.5 USB Disabled (p46): VDD with C11 10uF to GND, R29 (value printed \"*\") from VDD to VDDH and L4 10uH from VDD to DCCH. VDD is driven externally in 8.3; in 8.1, 8.2 and 8.4.x it carries the REG0 output (REGOUT0).",
+        "numbers": [
+          "28"
+        ],
+        "power_domain": "VDD",
+        "recommended": [
+          {
+            "condition": "VDD supply voltage, independent of DCDC enable",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.2. Operating Conditions"
+            },
+            "max": 3.6,
+            "min": 1.7,
+            "notes": "typ = Nom. column.",
+            "typ": 3.0,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD_POR: VDD supply voltage needed during power-on reset",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.2. Operating Conditions"
+            },
+            "max": null,
+            "min": 1.75,
+            "notes": null,
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "t_R_VDD: Supply rise time (0 V to 1.7 V)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.2. Operating Conditions"
+            },
+            "max": 0.06,
+            "min": null,
+            "notes": "Printed as 60 ms. \"*** The on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.\"",
+            "typ": null,
+            "unit": "s"
+          }
+        ],
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "TRACEDATA1",
+            "peripheral": "TRACE",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; TRACEDATA1: Trace buffer TRACEDATA [1].",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.12",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. Table row TRACEDATA1: pin function \"Trace data\", description \"Trace buffer TRACEDATA [1].\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "29"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Supply voltages: VDDH",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 5.8,
+            "min": -0.3,
+            "notes": null,
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "High voltage power supply",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "VDDH",
+        "notes": "Pin function: Power. 8.1 Reg0 DC/DC Enabled (p36) and 8.2 Reg0 LDO Mode (p38): \"Recommend using when the highest input voltage is equal or greater than 3.6V. Supply power from VDDH.\"; a \"High Voltage input\" feeds VDDH with C24 10uF to GND. 8.3 Reg0 DC/DC and LDO Mode Disabled (p40): VDDH tied to VDD, both on the \"Normal Voltage input\". 8.4 USB Powered (p42, p44), \"Recommend using when power the device via USB.\": VDDH tied to VBUS (pad 32), both fed from \"VBUS input\" through R32 2.2 (in a box marked \"Optional\"), C24 10uF to GND. 8.5 USB Disabled (p46): VDDH with C24 10uF to GND and R29 (value printed \"*\") to VDD.",
+        "numbers": [
+          "30"
+        ],
+        "power_domain": "VDDH",
+        "recommended": [
+          {
+            "condition": "VDDH supply voltage, independent of DCDC enable",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.2. Operating Conditions"
+            },
+            "max": 5.5,
+            "min": 2.5,
+            "notes": "typ = Nom. column.",
+            "typ": 3.7,
+            "unit": "V"
+          },
+          {
+            "condition": "t_R_VDDH: Supply rise time (0 V to 3.7 V)",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.2. Operating Conditions"
+            },
+            "max": 0.1,
+            "min": null,
+            "notes": "Printed as 100 ms. \"*** The on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.\"",
+            "typ": null,
+            "unit": "s"
+          }
+        ],
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "DC/DC converter output",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "DCCH",
+        "notes": "Pin function: Power. 8.1 Reg0 DC/DC Enabled (p36) and 8.4.1 USB Powered, Reg0 DC/DC Enabled (p42): L4 10uH from DCCH to VDD (pad 28); supply diagrams p37/p43 show the REG0 DC/DC output on DCCH through an inductor to VDD. 8.2 Reg0 LDO Mode (p38), 8.3 Reg0 DC/DC and LDO Mode Disabled (p40) and 8.4.2 USB Powered, Reg0 LDO Mode (p44): DCCH not connected. 8.5 USB Disabled (p46): L4 10uH from DCCH to VDD. Chapter 8 notes (p35): \"Recommended L4 spec: 10\u03bcH, 0603 Chip Inductor, IDC, min = 80mA, \u00b120%.\" and \"Module is pre-programmed with Raytac testing code. Default is using LDO mode and need to add external 32.768khz to work.\" No voltage rating is printed for DCCH, so power_domain is null.",
+        "numbers": [
+          "31"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "switching",
+        "type": "power_out"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "Supply voltages: VBUS",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 5.8,
+            "min": -0.3,
+            "notes": null,
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "5V input for USB 3.3V regulator",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "VBUS",
+        "notes": "Pin function: Power. 8.1 (p36), 8.2 (p38) and 8.3 (p40): VBUS on the \"5V\" net with C25 10uF to GND; USB connector J1 VCC is the same 5V net. 8.4.1/8.4.2 USB Powered (p42/p44): VBUS tied to VDDH (pad 30), both fed from \"VBUS input\" through R32 2.2 (\"Optional\") with C24 10uF to GND; J1 VCC = \"VBUS input\". 8.5 USB Disabled (p46): VBUS drawn tied to GND (pad 33). Block diagram (p30): VBUS, D+ and D- connect to USBD.",
+        "numbers": [
+          "32"
+        ],
+        "power_domain": "VBUS",
+        "recommended": [
+          {
+            "condition": "VBUS USB supply voltage",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.2. Operating Conditions"
+            },
+            "max": 5.5,
+            "min": 4.35,
+            "notes": "typ = Nom. column.",
+            "typ": 5.0,
+            "unit": "V"
+          }
+        ],
+        "subtype": "usb",
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "USB D-",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "D-",
+        "notes": "Pin function: Digital I/O. Name printed as \"D\" followed by a minus glyph, normalised to \"D-\" (table description \"USB D-\", p8 top view \"D-\"). 8.1-8.4.2 (p36-p44): D- through R30 27R to USB connector J1 pin 2 (D-). 8.5 USB Disabled (p46): \"Please leave D+ & D- as NC when USB is disabled.\" (drawn to NC). Block diagram (p30): D- connects to USBD. No supply reference or pin-specific rating is printed for D+/D-, so power_domain, absolute_max and is_5v_tolerant are null.",
+        "numbers": [
+          "34"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "usb",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "USB D+",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 15,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "D+",
+        "notes": "Pin function: Digital I/O. 8.1-8.4.2 (p36-p44): D+ through R31 27R to USB connector J1 pin 3 (D+). 8.5 USB Disabled (p46): \"Please leave D+ & D- as NC when USB is disabled.\" (drawn to NC). Block diagram (p30): D+ connects to USBD. No supply reference or pin-specific rating is printed for D+/D-, so power_domain, absolute_max and is_5v_tolerant are null.",
+        "numbers": [
+          "35"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "usb",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.14",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "36"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.13",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "37"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.16",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "38"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.15",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "39"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "QSPI / CSN",
+            "peripheral": "QSPI",
+            "role": "CSN"
+          },
+          {
+            "af_code": null,
+            "name": "nRESET",
+            "peripheral": "POWER",
+            "role": null
+          }
+        ],
+        "description": "General-purpose digital I/O; nRESET: Configurable as system RESET",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.18",
+        "notes": "Table note (verbatim): \"(recommended usage: QSPI / CSN)\". Section 2.6 (p17) refers to \"some GPIO that have recommended usage\", but the table marks this pad only with this QSPI recommendation, not \"(standard drive, low frequency I/O only)\", and does not shade its row like the 21 low-frequency pads. Table row nRESET: pin function blank, description \"Configurable as system RESET\". The p8 top view and the reference-circuit symbol (p36-p46) label this pad \"P0.18/RESET\"; block diagram (p30): nRESET goes to POWER. The reference circuits connect it only to a terminal labelled \"P0.18\" (no reset network drawn). This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "40"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.17",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "41"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "QSPI / SCK",
+            "peripheral": "QSPI",
+            "role": "SCK"
+          }
+        ],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.19",
+        "notes": "Table note (verbatim, unbalanced parenthesis as printed): \"(recommended usage: (QSPI / SCK)\". Section 2.6 (p17) refers to \"some GPIO that have recommended usage\", but the table marks this pad only with this QSPI recommendation, not \"(standard drive, low frequency I/O only)\", and does not shade its row like the 21 low-frequency pads. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "42"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "QSPI",
+            "peripheral": "QSPI",
+            "role": null
+          }
+        ],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.21",
+        "notes": "Table note (verbatim): \"(recommended usage: QSPI)\". Section 2.6 (p17) refers to \"some GPIO that have recommended usage\", but the table marks this pad only with this QSPI recommendation, not \"(standard drive, low frequency I/O only)\", and does not shade its row like the 21 low-frequency pads. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "43"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.20",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "44"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "QSPI",
+            "peripheral": "QSPI",
+            "role": null
+          }
+        ],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.23",
+        "notes": "Table note (verbatim): \"(recommended usage: QSPI)\". Section 2.6 (p17) refers to \"some GPIO that have recommended usage\", but the table marks this pad only with this QSPI recommendation, not \"(standard drive, low frequency I/O only)\", and does not shade its row like the 21 low-frequency pads. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "45"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "QSPI",
+            "peripheral": "QSPI",
+            "role": null
+          }
+        ],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.22",
+        "notes": "Table note (verbatim): \"(recommended usage: QSPI)\". Section 2.6 (p17) refers to \"some GPIO that have recommended usage\", but the table marks this pad only with this QSPI recommendation, not \"(standard drive, low frequency I/O only)\", and does not shade its row like the 21 low-frequency pads. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "46"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "QSPI",
+            "peripheral": "QSPI",
+            "role": null
+          },
+          {
+            "af_code": null,
+            "name": "TRACEDATA0",
+            "peripheral": "TRACE",
+            "role": null
+          }
+        ],
+        "description": "General-purpose digital I/O; TRACEDATA0: Trace buffer TRACEDATA [0].",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.00",
+        "notes": "Table note (verbatim): \"(recommended usage: QSPI)\". Section 2.6 (p17) refers to \"some GPIO that have recommended usage\", but the table marks this pad only with this QSPI recommendation, not \"(standard drive, low frequency I/O only)\", and does not shade its row like the 21 low-frequency pads. Table row TRACEDATA0: pin function \"Trace data\", description \"Trace buffer TRACEDATA [0].\". This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "47"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.24",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "48"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose digital I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.25",
+        "notes": "The Pin Assignment table prints no usage restriction for this pad. This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "49"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": null,
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.02",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "50"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Serial wire debug I/O for debug and programming",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "SWDIO",
+        "notes": "Pin function: Debug. Reference circuits (p36-p46) bring it out to a terminal labelled \"SWDIO\" with no other components. Block diagram (p30): SWDIO connects to SW-DP. The PDF prints no supply reference or pin-specific rating for the SWD pads (the Section 5.1 \"I/O pin voltage\" row does not say which pads it covers), so power_domain, absolute_max and is_5v_tolerant are null.",
+        "numbers": [
+          "51"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "swd",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "NFC antenna pin current I_NFC1/2",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 0.08,
+            "min": null,
+            "notes": "Printed as 80 mA.",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "NFC1",
+            "peripheral": "NFCT",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; NFC1: NFC antenna connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.09",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row NFC1: pin function \"NFC input\", description \"NFC antenna connection\". Block diagram (p30): NFC1 and NFC2 connect to NFCT. Reference circuits (p36-p46): NFC antenna NFC1 between P0.09 (pad 52) and P0.10 (pad 54); C19 (value printed \"*\") from P0.09 to GND and C21 (value printed \"*\") from P0.10 to GND. Chapter 8 note (p35): \"When NOT using NFC, please remove NFC1 / C19 / C21.\" Section 5.1 (p23): NFC antenna pin current I_NFC1/2 max 80 mA (in absolute_max). This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "52"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Serial wire debug clock input for debug and programming",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": null,
+        "name": "SWDCLK",
+        "notes": "Pin function: Debug. Named \"SWCLK\" in the reference circuits (p36-p46), which bring it out to a terminal labelled \"SWCLK\" with no other components, and in the block diagram (p30: SWCLK to SW-DP). The PDF prints no supply reference or pin-specific rating for the SWD pads (the Section 5.1 \"I/O pin voltage\" row does not say which pads it covers), so power_domain, absolute_max and is_5v_tolerant are null.",
+        "numbers": [
+          "53"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "swd",
+        "type": "input"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "NFC antenna pin current I_NFC1/2",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 0.08,
+            "min": null,
+            "notes": "Printed as 80 mA.",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "alt_functions": [
+          {
+            "af_code": null,
+            "name": "NFC2",
+            "peripheral": "NFCT",
+            "role": null
+          }
+        ],
+        "description": "General-purpose I/O; NFC2: NFC antenna connection",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 16,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P0.10",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" Table row NFC2: pin function \"NFC input\", description \"NFC antenna connection\". Block diagram (p30): NFC1 and NFC2 connect to NFCT. Reference circuits (p36-p46): NFC antenna NFC1 between P0.09 (pad 52) and P0.10 (pad 54); C19 (value printed \"*\") from P0.09 to GND and C21 (value printed \"*\") from P0.10 to GND. Chapter 8 note (p35): \"When NOT using NFC, please remove NFC1 / C19 / C21.\" Section 5.1 (p23): NFC antenna pin current I_NFC1/2 max 80 mA (in absolute_max). This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "54"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 17,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.04",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "56"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 17,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.06",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "57"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 17,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.07",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "58"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 17,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.05",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "59"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 17,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.03",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "60"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      },
+      {
+        "absolute_max": [
+          {
+            "condition": "VDD \u22643.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": null,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O. Max. printed as \"VDD + 0.3\" (symbolic, not resolved).",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "VDD >3.6 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 23,
+              "section": "5.1. Absolute Maximum Ratings"
+            },
+            "max": 3.9,
+            "min": -0.3,
+            "notes": "I/O pin voltage V_I/O.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "alt_functions": [],
+        "description": "General-purpose I/O",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 17,
+          "section": "2.5. Pin Assignment"
+        },
+        "is_5v_tolerant": false,
+        "name": "P1.01",
+        "notes": "Table restriction (verbatim): \"(standard drive, low frequency I/O only)\". Section 2.6 \"GPIO Located Near the Radio\" (p17): \"To maximize RF performance, these GPIO are only available to use under standard drive, low frequency I/O only, wrong usage may lead to undesirable performance.\" Definition (p17): \"Low frequency I/O is a signal with a frequency up to 10 kHz. SPI, I2C, UART, PWM are NOT low frequency I/O.\" This PDF assigns no SPI/I2C/UART/PWM function to specific pads; the block diagram (p30) shows those peripherals and the GPIO ranges P0.0 \u2013 P0.31 / P1.0 \u2013 P1.15 without a per-pad mapping. is_5v_tolerant=false and absolute_max come from Section 5.1 (p23) \"I/O pin voltage\": V_I/O max VDD + 0.3 V (VDD \u22643.6 V), 3.9 V (VDD >3.6 V).",
+        "numbers": [
+          "61"
+        ],
+        "power_domain": "VDD",
+        "recommended": null,
+        "subtype": "standard_drive_low_frequency_io_only",
+        "type": "bidirectional"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": "Operating temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": null,
+          "typ": 25,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TJ": [
+        {
+          "condition": "Junction temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 90,
+          "min": null,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VBUS": [
+        {
+          "condition": "VBUS USB supply voltage",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 5.5,
+          "min": 4.35,
+          "notes": null,
+          "typ": 5.0,
+          "unit": "V"
+        }
+      ],
+      "VDD": [
+        {
+          "condition": "VDD supply voltage, independent of DCDC enable",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 3.6,
+          "min": 1.7,
+          "notes": null,
+          "typ": 3.0,
+          "unit": "V"
+        }
+      ],
+      "VDDH": [
+        {
+          "condition": "VDDH supply voltage, independent of DCDC enable",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 5.5,
+          "min": 2.5,
+          "notes": null,
+          "typ": 3.7,
+          "unit": "V"
+        }
+      ],
+      "VDD_POR": [
+        {
+          "condition": "VDD supply voltage needed during power-on reset",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": null,
+          "min": 1.75,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "tR_VDD": [
+        {
+          "condition": "Supply rise time (0 V to 1.7 V)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 0.06,
+          "min": null,
+          "notes": "Printed as 60 ms. The on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.",
+          "typ": null,
+          "unit": "s"
+        }
+      ],
+      "tR_VDDH": [
+        {
+          "condition": "Supply rise time (0 V to 3.7 V)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 23,
+            "section": "5.2 Operating Conditions"
+          },
+          "max": 0.1,
+          "min": null,
+          "notes": "Printed as 100 ms. The on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.",
+          "typ": null,
+          "unit": "s"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "mcu"
+  ],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:46:58Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "MDBT50Q-P1MV2.plan.json",
+    "quality_score": 87
+  },
+  "mcu": {
+    "adc": {
+      "bit_depth": 12,
+      "channel_count": 8,
+      "sample_rate_max_hz": 200000
+    },
+    "boot_pins": [],
+    "core_family": "cortex_m4f",
+    "core_speed_max": 64000000,
+    "dac": null,
+    "debug_interface": "swd",
+    "eeprom_size": 0,
+    "flash_size": 1048576,
+    "gpio_count": 48,
+    "nvic_priorities": null,
+    "package": {
+      "body_mm": {
+        "height": 2.0,
+        "length": 15.5,
+        "width": 10.5
+      },
+      "code": "MDBT50Q-P1MV2 module",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 8,
+        "section": "2.1 PCB Dimensions & Pin Indication (MDBT50Q-P1MV2)"
+      },
+      "pin_count": 61,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "peripheral_counts": {
+      "can": 0,
+      "dac": 0,
+      "ethernet": 0,
+      "i2c": 2,
+      "spi": 4,
+      "timer_advanced": 0,
+      "timer_general": 5,
+      "uart": 2,
+      "usb": 1
+    },
+    "pin_count": 61,
+    "ram_size": 262144,
+    "reset_pin": "40",
+    "temperature_grades": [
+      "operating: -40 to +85"
+    ],
+    "thermal_resistance": null,
+    "vdd_range": [
+      {
+        "condition": "VDD pin (28) powered directly: Reg0 DC/DC and LDO disabled, VDD and VDDH tied to one supply (chapter 8.3, no L4); recommended when the highest input voltage is < 3.6 V",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 23,
+          "section": "5.2 Operating Conditions"
+        },
+        "max": 3.6,
+        "min": 1.7,
+        "notes": "5.2 Operating Conditions: VDD independent of DCDC enable, nominal 3.0 V; VDD_POR 1.75 V min. Module supply range is printed as 1.7 V to 5.5 V overall (page 6). When powered via VDDH or VBUS, VDD is the REG0 output (regulated 1.8 V to 3.3 V for external components, page 6; pages 37, 39). Inside the module (pages 17, 35): 32 MHz crystal and RF (VDD) DC/DC inductor (REG1). Not inside the module: 32.768 kHz crystal (X2 with C12/C13 12 pF is optional and external; remove X2/C12/C13 to use the internal 32.768 kHz RC oscillator; the module ships pre-programmed with Raytac test code whose default is LDO mode and which needs the external 32.768 kHz crystal to work; DC/DC mode can be used without adding it, the two are not related, page 35) and REG0 DC/DC inductor L4 (10 uH, 0603 chip inductor, IDC min 80 mA, +/-20%, page 35).",
+        "typ": 3.0,
+        "unit": "V"
+      },
+      {
+        "condition": "VDDH pin (30) powered, Reg0 enabled and VDD becomes the REG0 output: chapter 8.1 Reg0 DC/DC (external L4 from DCCH pin 31 to VDD pin 28) or chapter 8.2 Reg0 LDO (no L4, DCCH unconnected); recommended when the highest input voltage is >= 3.6 V",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 23,
+          "section": "5.2 Operating Conditions"
+        },
+        "max": 5.5,
+        "min": 2.5,
+        "notes": "5.2 Operating Conditions: VDDH independent of DCDC enable, nominal 3.7 V. Reference circuits use C24 10 uF on VDDH and C11 10 uF on VDD; VBUS (C25 10 uF) stays wired to the 5 V USB input (pages 36, 38).",
+        "typ": 3.7,
+        "unit": "V"
+      },
+      {
+        "condition": "VBUS pin (32) USB supply, the 5 V input for the USB 3.3 V regulator; USB powered mode (chapter 8.4): VBUS input (optional 2.2 ohm R32 in series) tied to both VBUS (32) and VDDH (30), with L4 from DCCH to VDD for Reg0 DC/DC (8.4.1) or without L4 for Reg0 LDO (8.4.2)",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 23,
+          "section": "5.2 Operating Conditions"
+        },
+        "max": 5.5,
+        "min": 4.35,
+        "notes": "5.2 Operating Conditions: VBUS USB supply voltage, nominal 5.0 V. D- (34) and D+ (35) use 27 ohm series resistors R30/R31 in the reference circuits. USB disabled (chapter 8.5, combines with the other circuits): leave D+ and D- NC; VBUS is drawn tied to GND (page 46).",
+        "typ": 5.0,
+        "unit": "V"
+      }
+    ],
+    "vdda_range": null,
+    "vddio_range": null
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "mcu": "1.0"
+    }
+  },
+  "source": {
+    "datasheet_date": "2023-05-24",
+    "datasheet_revision": "L",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\MDBT50Q-P1MV2.pdf",
+    "manufacturer": "Raytac Corporation",
+    "mpn": "MDBT50Q-P1MV2",
+    "page_count": 73,
+    "sha256": "sha256:61fec8c0c9f8c33175be2237a8ebba73c6cfc0a3572fe3835fd341079c103d03",
+    "source_url": null
+  }
+}

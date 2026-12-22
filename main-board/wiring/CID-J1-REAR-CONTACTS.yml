@@ -1,0 +1,134 @@
+# CID-J1 REAR CONTACTS: the four rear contact screws' solder lugs to main board J1 (JST SH SM06B-SRSS-TB).
+# Contact end: four Keystone 4004 tin-plated brass solder lugs, one under the head of each M2.5 x 8 solid-brass
+#   contact screw in the base's rear wall (2x2 square, case/parametric/cid_params.py CHG_PTS). Seen from inside,
+#   facing the rear wall: VBUS top left (X17 Z12), D- top right (X25 Z12), D+ bottom left (X17 Z5), GND bottom
+#   right (X25 Z5). The wire passes through the lug's 2.36 mm tab hole, is wrapped once and soldered off the case.
+# Board end: main board J1 nets from main-board.kicad_sch (kicad-cli netlist, wiring/main-board.xml):
+#   1 VBUS, 2 J1_CC1, 3 J1_CC2, 4 J1_D-, 5 J1_D+, 6 GND. Pins 2 and 3 stay empty (R1/R4 5.1 k Rd on the board).
+# Length: CAD route 66.9 mm (top row) / 71.2 mm (bottom row), case/checks/harness-routes/routes.py, plus strip,
+#   crimp and slack to plug J1 with the board lifted: cut 95 mm.
+# Wire: 28 AWG PTFE stranded (OD ~0.6, fits the SSH contact's 0.4-0.8 insulation range). VBUS and GND twisted
+#   together (up to 1.075 A passes 6 mm under magnetometer U2 while charging); D- and D+ twisted together.
+# The power pair crosses the data pair at J1: the pinout puts VBUS (1) and GND (6) either side of D-/D+ (4, 5).
+connectors:
+  VBUS Lug:
+    style: simple
+    type: Solder lug, tin-plated brass
+    subtype: '#4 (M2.5)'
+    manufacturer: Keystone Electronics
+    mpn: '4004'
+    pn: 36-4004-ND
+    notes: |-
+      VBUS: contact screw top left
+      (inside view, X17 Z12)
+  D- Lug:
+    style: simple
+    type: Solder lug, tin-plated brass
+    subtype: '#4 (M2.5)'
+    manufacturer: Keystone Electronics
+    mpn: '4004'
+    pn: 36-4004-ND
+    notes: 'D-: contact screw top right (X25 Z12)'
+  D+ Lug:
+    style: simple
+    type: Solder lug, tin-plated brass
+    subtype: '#4 (M2.5)'
+    manufacturer: Keystone Electronics
+    mpn: '4004'
+    pn: 36-4004-ND
+    notes: 'D+: contact screw bottom left (X17 Z5)'
+  GND Lug:
+    style: simple
+    type: Solder lug, tin-plated brass
+    subtype: '#4 (M2.5)'
+    manufacturer: Keystone Electronics
+    mpn: '4004'
+    pn: 36-4004-ND
+    notes: 'GND: contact screw bottom right (X25 Z5)'
+
+  J1 Main Board End:
+    pincount: 6
+    type: SH receptacle housing, 6 pos
+    subtype: 1.0 mm
+    pinlabels: [VBUS, J1_CC1, J1_CC2, J1_D-, J1_D+, GND]
+    manufacturer: JST
+    mpn: SHR-06V-S
+    pn: 455-1396-ND
+    image:
+      src: resources/SHR-housing-pin1.png
+      height: 110
+      caption: Pin 1 at the triangle
+    notes: |-
+      Main board J1 (SM06B-SRSS-TB)
+      positions 2 and 3 empty
+    additional_components:
+      -
+        type: Crimp contact, SH
+        subtype: 28-32 AWG
+        qty: 4
+        manufacturer: JST
+        mpn: SSH-003T-P0.2-H
+        pn: 455-2963-1-ND
+
+  J1 Assembly:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |-
+      CID-J1 REAR CONTACTS
+      Solder each wire through its lug's tab hole
+      off the case, bend the tab 90 deg past the ring,
+      then drive the screw from inside (BUILD 5).
+    image:
+      src: resources/rear-contact-lugs.png
+      height: 220
+      caption: Contact screws and lugs, inside the base
+
+cables:
+  J1 Power Pair:
+    category: bundle
+    wirecount: 2
+    type: |-
+      28 AWG PTFE hook-up wire,
+      twisted pair
+    gauge: 28 AWG
+    length: 95 mm
+    colors: [RD, BK]
+    manufacturer: [Generic, Generic]
+    mpn: [28 AWG PTFE stranded, 28 AWG PTFE stranded]
+    pn: [Amazon B072BCYZQF, Amazon B072BCYZQF]
+    notes: |-
+      VBUS + GND, up to 1.075 A while charging
+      Cut 95 mm (CAD route 71 mm + strip, crimp, slack)
+    additional_components:
+      -
+        type: Label on cable
+        subtype: CID-J1 REAR CONTACTS
+        qty: 1
+  J1 Data Pair:
+    category: bundle
+    wirecount: 2
+    type: |-
+      28 AWG PTFE hook-up wire,
+      twisted pair
+    gauge: 28 AWG
+    length: 95 mm
+    colors: [WH, GN]
+    manufacturer: [Generic, Generic]
+    mpn: [28 AWG PTFE stranded, 28 AWG PTFE stranded]
+    pn: [Amazon B072BCYZQF, Amazon B072BCYZQF]
+    notes: USB 2.0 D- / D+
+
+connections:
+  -
+    - [VBUS Lug, GND Lug]
+    - J1 Power Pair: [1, 2]
+    - J1 Main Board End: [1, 6]
+  -
+    - [D- Lug, D+ Lug]
+    - J1 Data Pair: [1, 2]
+    - J1 Main Board End: [4, 5]
+  -
+    - J1 Assembly  # WireViz 0.4 draws only what a connection set names

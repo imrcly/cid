@@ -1,0 +1,24 @@
+
+six wires bundled (NASA min: 3 x OD bend, 3 x OD straight): OD 2.40 mm, bend R 7.20, straight run 7.20, EI 108.52 N*mm2
+  CANNOT ROUTE - J1 SHR rear: cannot turn toward (39.2, 80.0, 16.3): it is 2.25 mm out along the exit direction and 6.33 mm to the side, but leaving straight for 7.20 mm and bending at R7.20 needs it at least 14.40 mm to the side, or further out
+
+each wire loose (same rules on the 0.8 mm wire): OD 0.80 mm, bend R 2.40, straight run 2.40, EI 18.09 N*mm2
+  centreline 70.7 mm, 5 bends
+  bend at (21.0, 114.5, 9.2) R2.40 90 deg, holds 7.54 N*mm
+  bend at (39.2, 114.5, 9.2) R2.40 90 deg, holds 7.54 N*mm
+  bend at (39.2, 114.5, 14.4) R2.40 87 deg, holds 7.54 N*mm
+  bend at (39.2, 80.0, 16.3) R2.40 40 deg, holds 7.54 N*mm
+  bend at (44.5, 73.7, 16.3) R2.40 130 deg, holds 7.54 N*mm
+clearance (min gap 0.2)
+  cable=M11 pigtail, one loose wire  part=base  gap=0.350  shared_mm3=0  result=PASS
+  cable=M11 pigtail, one loose wire  part=top  gap=3.057  shared_mm3=0  result=PASS
+  cable=M11 pigtail, one loose wire  part=board  gap=0.800  shared_mm3=0  result=PASS
+  cable=M11 pigtail, one loose wire  part=battery  gap=4.543  shared_mm3=0  result=PASS
+strain relief
+  cable=M11 pigtail, one loose wire  check=taut  run=70.664  straight=48.848  result=PASS
+  cable=M11 pigtail, one loose wire  check=spacing  run=70.664  max=19.100  result=WARN
+retention
+  cable=M11 pigtail, one loose wire  end=start  crimp_pull_min_N=22  moment_Nmm=7.536  result=INFO
+  cable=M11 pigtail, one loose wire  end=end  crimp_pull_min_N=22  moment_Nmm=7.536  result=INFO
+cut length: {'centreline': 70.7, 'end_a': 0.0, 'end_b': 3.9, 'slack': 3.5, 'service_loop': 0.0, 'cut': 79.0}
+overall: PASS

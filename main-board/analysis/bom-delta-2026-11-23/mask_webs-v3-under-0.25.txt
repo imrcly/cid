@@ -1,0 +1,4 @@
+F.Mask: 312 openings, 24 webs under 0.25 mm
+  U1            12 webs, narrowest 0.200 mm (0 between same-net pads)  e.g. U1.5-U1.6 @ (115.66, 132.56)
+  U2            12 webs, narrowest 0.200 mm (0 between same-net pads)  e.g. U2.6-U2.5 @ (115.73, 104.50)
+B.Mask: 9 openings, 0 webs under 0.25 mm

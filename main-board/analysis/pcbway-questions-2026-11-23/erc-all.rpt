@@ -1,0 +1,25 @@
+ERC report (2026-11-23T11:16:42, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[footprint_filter]: Assigned footprint (cpt9019asmttr) doesn't match footprint filters (*Buzzer*)
+    ; warning
+    @(64.77 mm, 107.95 mm): Symbol BZ1 [Buzzer]
+[four_way_junction]: Four items connected at 1968500, 673100
+    ; warning
+    @(196.85 mm, 69.85 mm): Vertical Wire, length 2.54 mm
+    @(193.04 mm, 67.31 mm): Horizontal Wire, length 3.81 mm
+[footprint_link_issues]: Footprint link issue
+    ; warning (excluded)
+    @(64.77 mm, 107.95 mm): Symbol BZ1 [Buzzer]
+
+***** Sheet /Power/
+
+***** Sheet /Sensor Cluster/
+
+***** Sheet /MCU/
+
+ ** ERC messages: 3  Errors 0  Warnings 3
+
+ ** Ignored checks:
+    - SPICE model issue

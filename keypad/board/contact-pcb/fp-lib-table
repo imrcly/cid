@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CID")(type "KiCad")(uri "${KIPRJMOD}/CID.pretty")(options "")(descr "CID keypad contact-PCB footprints (carbon-pill contacts, JST-GH, M2 mount)"))
+)

@@ -1,0 +1,41 @@
+lid group (21 parts) raised 0.75 mm: the 1.0 mm gasket clamped 25 %
+OK  battery            cid_base               7.977 mm^3  battery STEP's bottom face ~5 um below the floor (floor-contact sliver)
+OK  cid_base           laser_M88B             1.847 mm^3  printed spring nub + hook preload on the laser head (verify_fits: 0.5..3)
+OK  cid_base           parting_gasket       142.270 mm^3  parting rib biting the gasket (rib area x PRIB_H)
+OK  cid_base           screw(34.4,54.7)       6.940 mm^3  M2.5 self-tapping into a board-standoff / clip-boss pilot
+OK  cid_base           screw(34.8,110.5)      6.940 mm^3  M2.5 self-tapping into a board-standoff / clip-boss pilot
+OK  cid_base           screw(37.3,41.4)       6.397 mm^3  M2.5 self-tapping into a board-standoff / clip-boss pilot
+OK  cid_base           screw(5.5,41.4)        6.397 mm^3  M2.5 self-tapping into a board-standoff / clip-boss pilot
+OK  cid_base           screw(7.2,110.9)       6.940 mm^3  M2.5 self-tapping into a board-standoff / clip-boss pilot
+OK  cid_base           screw(7.2,54.9)        6.940 mm^3  M2.5 self-tapping into a board-standoff / clip-boss pilot
+OK  cid_base           usbc_connector         9.616 mm^3  vendor usbport.stp barrel reaches 5.10 from the axis where the caliper puts its flats (9.15 AF); the keyed hole follows the caliper
+OK  cid_top            insert(-2.7,118.8)     2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(-2.7,34.2)      2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(-2.7,6.0)       2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(-2.7,62.4)      2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(-2.7,90.6)      2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(44.8,118.8)     2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(44.8,34.2)      2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(44.8,6.0)       2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(44.8,62.4)      2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            insert(44.8,90.6)      2.811 mm^3  heat-set insert knurl displacing the O4.3 pocket wall
+OK  cid_top            parting_gasket       425.841 mm^3  lid parting face squeezing the gasket 25 %
+OK  cid_top            screw(0.4,19.0)        6.286 mm^3  M2.5 self-tapping into a lid post (bracket screws)
+OK  cid_top            screw(10.0,128.2)      6.286 mm^3  M2.5 self-tapping into a lid post (bracket screws)
+OK  cid_top            screw(10.0,64.7)       6.286 mm^3  M2.5 self-tapping into a lid post (bracket screws)
+OK  cid_top            screw(32.0,128.2)      6.286 mm^3  M2.5 self-tapping into a lid post (bracket screws)
+OK  cid_top            screw(32.0,64.7)       6.286 mm^3  M2.5 self-tapping into a lid post (bracket screws)
+OK  cid_top            screw(41.6,19.0)       6.286 mm^3  M2.5 self-tapping into a lid post (bracket screws)
+OK  insert(-2.7,118.8) parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(-2.7,34.2)  parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(-2.7,6.0)   parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(-2.7,62.4)  parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(-2.7,90.6)  parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(44.8,118.8) parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(44.8,34.2)  parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(44.8,6.0)   parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(44.8,62.4)  parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  insert(44.8,90.6)  parting_gasket         0.317 mm^3  flush insert face squeezing the gasket ring round its screw hole
+OK  m11_nut            usbc_connector        12.888 mm^3  printed M11 nut thread on the connector barrel
+46 parts, 132 pairs with touching boxes intersected
+RESULT: PASS

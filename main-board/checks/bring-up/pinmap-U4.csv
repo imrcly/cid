@@ -1,0 +1,48 @@
+header,define,gpio,mcu_pad,net,verdict,note
+board.h,PIN_LASER_PWREN,P1.11,4,/MCU/LASER_PWREN,match,
+board.h,PIN_LASER_EN,P1.15,8,/MCU/LASER_EN,match,
+board.h,PIN_LASER_TX,P0.08,24,/MCU/LASER_TX,match,
+board.h,PIN_LASER_RX,P0.06,22,/MCU/LASER_RX,match,
+board.h,PIN_I2C_A_SDA,P0.01,18,/MCU/I2C_A_SDA,match,
+board.h,PIN_I2C_A_SCL,P0.27,16,/MCU/I2C_A_SCL,match,
+board.h,PIN_I2C_B_SDA,P0.15,39,/MCU/I2C_B_SDA,match,
+board.h,PIN_I2C_B_SCL,P0.13,37,/MCU/I2C_B_SCL,match,
+board.h,PIN_MMC_A_INT,P0.30,14,/MCU/MMC_A_INT,match,
+board.h,PIN_MMC_B_INT,P0.17,41,/MCU/MMC_B_INT,match,
+board.h,PIN_IMU_INT1,P1.14,7,/MCU/IMU_INT1,match,
+board.h,PIN_IMU_INT2,P0.03,9,/MCU/IMU_INT2,match,
+board.h,PIN_BTN_ESC,P0.07,23,/MCU/BTN_ESC,match,
+board.h,PIN_BTN_SHOT,P0.26,19,/MCU/BTN_SHOT,match,
+board.h,PIN_BTN_UP,P0.05,21,/MCU/BTN_UP,match,
+board.h,PIN_BTN_DOWN,P0.11,27,/MCU/BTN_DOWN,match,
+board.h,PIN_BTN_MENU,P1.08,25,/MCU/BTN_MENU,match,
+board.h,PIN_DISP_SCK,P0.24,48,Net-(U4-P0.24),unnamed-net,
+board.h,PIN_DISP_MOSI,P0.23,45,/MCU/DISP_MOSI,match,
+board.h,PIN_DISP_DC,P0.21,43,/MCU/DISP_DC,match,
+board.h,PIN_DISP_BLK,P0.22,46,/MCU/DISP_BLK,match,
+board.h,PIN_DISP_RST,P0.19,42,/MCU/DISP_RST,match,
+board.h,PIN_DISP_EN,P1.00,47,/MCU/DISP_EN,match,
+board.h,PIN_BUZZER,P0.00,17,/MCU/Buzzer,match,
+board.h,PIN_STATUS_LED,P0.20,44,Net-(D3-A),unnamed-net,
+board.h,PIN_CHG_STAT,P0.31,12,/MCU/CHG_STAT,match,
+board.h,PIN_VBAT_SENSE,P0.04,20,/MCU/VBAT_SENSE,match,
+variant.h,PIN_LED1,P0.20,44,Net-(D3-A),unnamed-net,
+variant.h,PIN_A0,P0.04,20,/MCU/VBAT_SENSE,MISMATCH,
+variant.h,PIN_SERIAL1_TX,P0.08,24,/MCU/LASER_TX,function-only,common token(s) tx
+variant.h,PIN_SERIAL1_RX,P0.06,22,/MCU/LASER_RX,function-only,common token(s) rx
+variant.h,PIN_WIRE_SDA,P0.01,18,/MCU/I2C_A_SDA,function-only,common token(s) sda
+variant.h,PIN_WIRE_SCL,P0.27,16,/MCU/I2C_A_SCL,function-only,common token(s) scl
+variant.h,PIN_WIRE1_SDA,P0.15,39,/MCU/I2C_B_SDA,function-only,common token(s) sda
+variant.h,PIN_WIRE1_SCL,P0.13,37,/MCU/I2C_B_SCL,function-only,common token(s) scl
+variant.h,PIN_SPI_SCK,P0.24,48,Net-(U4-P0.24),unnamed-net,
+variant.h,PIN_SPI_MOSI,P0.23,45,/MCU/DISP_MOSI,function-only,common token(s) mosi
+variant.h,PIN_SPI_MISO,P0.16,38,unconnected-(U4-P0.16-Pad38),no-net,
+variant.h,A0,P0.04,20,/MCU/VBAT_SENSE,MISMATCH,
+variant.h,SS,P0.25,49,unconnected-(U4-P0.25-Pad49),no-net,
+variant.h,MOSI,P0.23,45,/MCU/DISP_MOSI,match,
+variant.h,MISO,P0.16,38,unconnected-(U4-P0.16-Pad38),no-net,
+variant.h,SCK,P0.24,48,Net-(U4-P0.24),unnamed-net,
+board.h,LED_PRIMARY_PIN,P0.20,44,Net-(D3-A),unnamed-net,
+board.h,BUTTON_DFU,P0.07,23,/MCU/BTN_ESC,MISMATCH,
+board.h,BUTTON_DFU_OTA,P0.26,19,/MCU/BTN_SHOT,MISMATCH,
+,,P0.18,40,/MCU/SWRST,undefined,MCU net with no firmware definition

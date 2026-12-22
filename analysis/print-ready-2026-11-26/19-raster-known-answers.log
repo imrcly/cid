@@ -1,0 +1,3 @@
+base z+4.05     z 4.05  raster: nothing
+cavity z+10.15  z 10.15  raster: [('thin', np.float64(3.786))]
+0.5 mm rib      raster: thin 10.811

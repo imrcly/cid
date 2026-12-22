@@ -1,0 +1,9 @@
+mpn,footprint,pads,count,pitch,pad_w,pad_l,drill,x,y,ext_x,ext_y,view,tol,source,note
+MMC5983MA,,*,16,0.5,0.30,0.45,,0,0,2.55,2.55,top,,reference/MMC5983MA.pdf p20 Land Pattern,"land 0.300 x 0.450, 0.500 pitch, 2.550 between opposite pad centres both ways; datum"
+MMC5983MA,,1,1,,,,,0.75,-1.275,,,top,,reference/MMC5983MA.pdf p20 Top View,"pin 1: top row, right end; 1-4 run right to left"
+MMC5983MA,,5,1,,,,,-1.275,-0.75,,,top,,reference/MMC5983MA.pdf p20 Top View,"pin 5: left column, top end; numbers run anticlockwise"
+MMC5983MA,,body,,,,,,0,0,3.0,3.0,top,,reference/MMC5983MA.pdf p20 Package Drawing,3.00 x 3.00
+ASM330LHHXTR,,*,14,0.5,0.35,0.575,,0,0,2.325,1.825,top,,"reference/ASM330LHHXTR.pdf p141 Figure 23; reference/tn0018-st-lga-mems-mounting.pdf p12 Figure 13","land = lead 0.25 x 0.475 + 0.1 each way (TN0018 3.7); centres: 3.0 - 2 x 0.1 - 0.475 = 2.325 and 2.5 - 2 x 0.1 - 0.475 = 1.825; datum"
+ASM330LHHXTR,,1,1,,,,,-1.1625,-0.75,,,top,,reference/ASM330LHHXTR.pdf p141 Figure 23,"pin 1: left column, top end (bottom view mirrored)"
+ASM330LHHXTR,,5,1,,,,,-0.5,0.9125,,,top,,reference/ASM330LHHXTR.pdf p141 Figure 23,"pin 5: bottom row, left end; numbers run anticlockwise"
+ASM330LHHXTR,,body,,,,,,0,0,3.1,2.6,top,,reference/ASM330LHHXTR.pdf p141 Figure 23,"3.00 x 2.50, each +/-0.1"

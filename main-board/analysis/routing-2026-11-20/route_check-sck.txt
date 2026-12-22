@@ -1,0 +1,148 @@
+== inventory
+teardrops: 386 on 63 nets
+zone net=+BATT layers=['F.Cu'] pads=yes keepout=False islands=0 filled mm2={'F.Cu': 1} fill bounds={'F.Cu': (110.5, 148.2, 112.1, 149.0)}
+zone net=/Power/+SYS layers=['F.Cu'] pads=yes keepout=False islands=0 filled mm2={'F.Cu': 1} fill bounds={'F.Cu': (114.3, 148.2, 116.0, 149.0)}
+zone net=GND layers=['F.Cu', 'B.Cu', 'In1.Cu'] pads=thermal keepout=False islands=0 filled mm2={'F.Cu': 1455, 'B.Cu': 1756, 'In1.Cu': 1981} fill bounds={'F.Cu': (100.4, 100.4, 133.6, 163.6), 'B.Cu': (100.4, 100.4, 133.6, 163.6), 'In1.Cu': (100.4, 100.4, 133.6, 163.6)}
+zone net=- layers=['F.Cu', 'B.Cu', 'In1.Cu', 'In2.Cu'] pads=thermal keepout=True islands=0 filled mm2={} fill bounds={}
+zone net=- layers=['B.Cu', 'In1.Cu', 'In2.Cu'] pads=thermal keepout=True islands=0 filled mm2={} fill bounds={}
+zone net=- layers=['B.Cu', 'In1.Cu', 'In2.Cu'] pads=thermal keepout=True islands=0 filled mm2={} fill bounds={}
+zone net=+3V3 layers=['In2.Cu'] pads=thermal keepout=False islands=0 filled mm2={'In2.Cu': 1832} fill bounds={'In2.Cu': (100.4, 100.4, 133.6, 163.6)}
+zone net=GND layers=['In2.Cu'] pads=thermal keepout=False islands=0 filled mm2={'In2.Cu': 39} fill bounds={'In2.Cu': (108.8, 109.0, 125.5, 121.0)}
+zone net=GND layers=['In2.Cu'] pads=thermal keepout=False islands=0 filled mm2={'In2.Cu': 56} fill bounds={'In2.Cu': (102.8, 109.7, 109.0, 126.2)}
+tracks B.Cu {0.2: 111, 0.3: 20}
+tracks F.Cu {0.2: 373, 0.25: 7, 0.3: 76}
+vias (size, drill): count {(0.45, 0.25): 146}
+
+== R1 track width below the fab minimum 0.1 mm
+  0 segments
+
+== R2 copper closer than 0.25 mm to the board edge or a routed slot
+  0 items
+
+== R3 low-voltage signal tracks not over their reference plane (F.Cu over In1, B.Cu over In2)
+  /MCU/LASER_TX: 3.48 of 21.95 mm off-plane
+  /MCU/I2C_A_SDA: 2.23 of 14.47 mm off-plane
+  /MCU/LASER_RX: 2.20 of 18.17 mm off-plane
+  /MCU/I2C_A_SCL: 2.17 of 10.41 mm off-plane
+  /MCU/SWRST: 1.84 of 4.98 mm off-plane
+  /MCU/DISP_RST: 1.77 of 15.59 mm off-plane
+  /MCU/DISP_EN: 1.77 of 3.54 mm off-plane
+  /MCU/DISP_MOSI: 1.76 of 5.89 mm off-plane
+  /MCU/VBAT_SENSE: 1.73 of 20.96 mm off-plane
+  /MCU/Buzzer: 1.73 of 13.59 mm off-plane
+  /MCU/DISP_DC: 1.71 of 9.31 mm off-plane
+  /MCU/DISP_BLK: 1.70 of 7.22 mm off-plane
+  /MCU/LASER_PWREN: 1.70 of 12.87 mm off-plane
+  /MCU/IMU_INT2: 1.70 of 13.05 mm off-plane
+  /MCU/IMU_INT1: 1.70 of 10.32 mm off-plane
+  /MCU/DISP_SCK: 1.70 of 26.61 mm off-plane
+  /MCU/CHG_STAT: 1.69 of 19.22 mm off-plane
+  /MCU/SWDIO: 1.55 of 11.83 mm off-plane
+  /MCU/SWDCLK: 1.53 of 3.30 mm off-plane
+  19 nets
+    /MCU/SWDIO B.Cu (103.4,126.2)-(103.4,125.2) off 0.70 ends over [['none'], ['GND']]
+    /MCU/SWDCLK B.Cu (104.7,126.2)-(104.7,124.7) off 0.69 ends over [['none'], ['GND']]
+    /MCU/SWRST B.Cu (106.0,125.3)-(106.0,126.2) off 0.70 ends over [['GND'], ['none']]
+    /MCU/I2C_A_SCL B.Cu (115.2,121.6)-(115.2,127.8) off 0.77 ends over [['none'], ['none']]
+
+== R4 decoupling: caps on U1 / U2 / U3 / U4 / U10 / U11 / U13 supply pins, distance to the pin and GND vias by the cap
+  U1 C13 ['+3V3', 'GND']: 1.64 mm to the U1 pin, 2 GND via(s) within 1 mm of its GND pad
+  U1 C24 ['+3V3', 'GND']: 1.24 mm to the U1 pin, 3 GND via(s) within 1 mm of its GND pad
+  U1 C25 ['+3V3', 'GND']: 2.23 mm to the U1 pin, 2 GND via(s) within 1 mm of its GND pad
+  U2 C14 ['+3V3', 'GND']: 1.64 mm to the U2 pin, 2 GND via(s) within 1 mm of its GND pad
+  U2 C32 ['+3V3', 'GND']: 1.30 mm to the U2 pin, 3 GND via(s) within 1 mm of its GND pad
+  U2 C33 ['+3V3', 'GND']: 2.30 mm to the U2 pin, 2 GND via(s) within 1 mm of its GND pad
+  U3 C20 ['+3V3', 'GND']: 1.33 mm to the U3 pin, 2 GND via(s) within 1 mm of its GND pad
+  U3 C21 ['+3V3', 'GND']: 2.42 mm to the U3 pin, 2 GND via(s) within 1 mm of its GND pad
+  U3 C30 ['+3V3', 'GND']: 1.47 mm to the U3 pin, 2 GND via(s) within 1 mm of its GND pad
+  U4 C7 ['+3V3', 'GND']: 1.86 mm to the U4 pin, 3 GND via(s) within 1 mm of its GND pad
+  U4 C8 ['+3V3', 'GND']: 1.99 mm to the U4 pin, 2 GND via(s) within 1 mm of its GND pad
+  U10 C10 ['VBUS', 'GND']: 1.13 mm to the U10 pin, 2 GND via(s) within 1 mm of its GND pad
+  U10 C11 ['GND', '+BATT']: 0.61 mm to the U10 pin, 2 GND via(s) within 1 mm of its GND pad
+  U10 C26 ['/Power/+SYS', 'GND']: 5.49 mm to the U10 pin, 2 GND via(s) within 1 mm of its GND pad
+  U10 C27 ['/Power/+SYS', 'GND']: 5.51 mm to the U10 pin, 2 GND via(s) within 1 mm of its GND pad
+  U10 C29 ['/Power/+SYS', 'GND']: 0.98 mm to the U10 pin, 2 GND via(s) within 1 mm of its GND pad
+  U11 C24 ['+3V3', 'GND']: 5.76 mm to the U11 pin, 3 GND via(s) within 1 mm of its GND pad
+  U11 C25 ['+3V3', 'GND']: 5.73 mm to the U11 pin, 2 GND via(s) within 1 mm of its GND pad
+  U11 C26 ['/Power/+SYS', 'GND']: 3.11 mm to the U11 pin, 2 GND via(s) within 1 mm of its GND pad
+  U11 C27 ['/Power/+SYS', 'GND']: 4.16 mm to the U11 pin, 2 GND via(s) within 1 mm of its GND pad
+  U11 C29 ['/Power/+SYS', 'GND']: 5.22 mm to the U11 pin, 2 GND via(s) within 1 mm of its GND pad
+  U11 C4 ['/Power/+SYS', 'GND']: 2.08 mm to the U11 pin, 3 GND via(s) within 1 mm of its GND pad
+  U11 C5 ['/Power/+SYS', 'GND']: 1.10 mm to the U11 pin, 2 GND via(s) within 1 mm of its GND pad
+  U11 C6 ['+3V3', 'GND']: 0.58 mm to the U11 pin, 2 GND via(s) within 1 mm of its GND pad
+  U13 C26 ['/Power/+SYS', 'GND']: 1.82 mm to the U13 pin, 2 GND via(s) within 1 mm of its GND pad
+  U13 C27 ['/Power/+SYS', 'GND']: 0.77 mm to the U13 pin, 2 GND via(s) within 1 mm of its GND pad
+  U13 C28 ['+3V3_LASER', 'GND']: 1.19 mm to the U13 pin, 2 GND via(s) within 1 mm of its GND pad
+  U13 C4 ['/Power/+SYS', 'GND']: 2.96 mm to the U13 pin, 3 GND via(s) within 1 mm of its GND pad
+  U13 C5 ['/Power/+SYS', 'GND']: 4.01 mm to the U13 pin, 2 GND via(s) within 1 mm of its GND pad
+
+== R5 zone pad connection (rule: thermal reliefs on through-hole pads, solid on SMD pads and vias)
+  +BATT ['F.Cu']: yes
+  /Power/+SYS ['F.Cu']: yes
+  GND ['F.Cu', 'B.Cu', 'In1.Cu']: thermal
+  +3V3 ['In2.Cu']: thermal
+  GND ['In2.Cu']: thermal
+  GND ['In2.Cu']: thermal
+  smd pads on a zone net: 81, ring filled min (0.16, 'C29.1') median 0.9 max (1.0, 'J5.MP')
+  tht pads on a zone net: 7, ring filled min (0.4, 'J2.1') median 1.0 max (1.0, 'U10.17')
+  through-hole pads joined solid (ring > 0.9): ['U10.17', 'U10.17', 'U10.17', 'U10.17', 'U10.17']
+  SMD pads relieved or starved (ring < 0.5): ['C29.1 0.16', 'C11.2 0.19', 'U1.11 0.36', 'U2.11 0.36', 'U10.17 0.38', 'U10.10 0.42', 'U10.11 0.42', 'U10.2 0.42', 'U10.3 0.42', 'U10.6 0.43', 'U10.15 0.46']
+
+== R7 copper under an isolator, any layer (TI SLLA284 4.3: keep the space under the isolator free)
+
+== R8 mains to low-voltage copper per layer, courtyards included (the DRC rule skips U21/U25 courtyards)
+
+== stackup copper
+  F.Cu 0.035 mm
+  In1.Cu 0.035 mm
+  In2.Cu 0.035 mm
+  B.Cu 0.035 mm
+
+== R10 current-carrying tracks outside their own pours against the conservative chart at a 10 C rise
+  VBUS 0.45 A: needs 0.26 mm in 1 oz; 1.9 of 75.6 mm of bare track is narrower; 10 vias [0.25]
+    F.Cu w 0.2 bare 0.5 mm (114.5,146.1)-(114.5,145.6)
+    F.Cu w 0.2 bare 0.8 mm (113.9,146.7)-(114.5,146.1)
+    F.Cu w 0.2 bare 0.5 mm (113.9,147.2)-(113.9,146.7)
+    via at (127.875, 130.449999) drill 0.25 joins ['B.Cu w0.3']
+    via at (111.949039, 150.821672) drill 0.25 joins ['F.Cu w0.3', 'F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+    via at (115.333914, 144.959133) drill 0.25 joins ['F.Cu w0.3', 'F.Cu w0.3', 'F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+    via at (127.875, 131.175) drill 0.25 joins ['F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+    via at (127.125, 134.65) drill 0.25 joins ['F.Cu w0.3', 'F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+    via at (112.399, 151.358) drill 0.25 joins ['F.Cu w0.3', 'B.Cu w0.3']
+    via at (125.672, 145.264) drill 0.25 joins ['F.Cu w0.3', 'B.Cu w0.3']
+    via at (125.55, 144.575) drill 0.25 joins ['F.Cu w0.3', 'F.Cu w0.3', 'F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+    via at (115.455, 145.648) drill 0.25 joins ['F.Cu w0.3', 'B.Cu w0.3']
+    via at (126.45, 134.57) drill 0.25 joins ['B.Cu w0.3']
+  /Power/+SYS 0.4 A: needs 0.22 mm in 1 oz; 1.4 of 19.5 mm of bare track is narrower; 4 vias [0.25]
+    F.Cu w 0.2 bare 0.9 mm (118.2,142.5)-(117.6,141.9)
+    F.Cu w 0.2 bare 0.4 mm (117.6,141.9)-(117.6,141.5)
+    F.Cu w 0.2 bare 0.1 mm (116.1,148.4)-(115.4,148.4)
+    via at (117.48941, 147.764255) drill 0.25 joins ['F.Cu w0.3', 'F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+    via at (116.05, 142.95) drill 0.25 joins ['F.Cu w0.3', 'B.Cu w0.3']
+    via at (117.489, 148.464) drill 0.25 joins ['F.Cu w0.3', 'B.Cu w0.3']
+    via at (115.35, 142.95) drill 0.25 joins ['F.Cu w0.3', 'F.Cu w0.3', 'F.Cu w0.3', 'B.Cu w0.3', 'B.Cu w0.3']
+  +BATT 0.4 A: needs 0.22 mm in 1 oz; 0.0 of 11.1 mm of bare track is narrower; 0 vias []
+  +3V3_LASER 0.3 A: needs 0.15 mm in 1 oz; 0.0 of 16.6 mm of bare track is narrower; 0 vias []
+  +3V3 0.2 A: needs 0.08 mm in 1 oz; 0.0 of 45.6 mm of bare track is narrower; 13 vias [0.25]
+    via at (116.224633, 129.736325) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2']
+    via at (113.425, 125.4) drill 0.25 joins ['F.Cu w0.2']
+    via at (119.817755, 105.511264) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2', 'F.Cu w0.2']
+    via at (123.46, 106.38) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2']
+    via at (116.8, 101.55) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2']
+    via at (119.15, 150.95) drill 0.25 joins ['F.Cu w0.2']
+    via at (117.85, 114.745) drill 0.25 joins ['F.Cu w0.2']
+    via at (121.15, 122.47) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2']
+    via at (106.44, 132.7) drill 0.25 joins ['F.Cu w0.2']
+    via at (109.168591, 134.073591) drill 0.25 joins ['F.Cu w0.2']
+    via at (122.425001, 140.274998) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2', 'F.Cu w0.2']
+    via at (112.3, 129.6) drill 0.25 joins ['F.Cu w0.2']
+    via at (120.29479, 133.491972) drill 0.25 joins ['F.Cu w0.2', 'F.Cu w0.2', 'F.Cu w0.2']
+
+== R6 vias per power / mains net
+  +3V3: 13
+  /Power/+SYS: 4
+  GND: 82
+  VBUS: 10
+
+== R11 track corners of 90 degrees or sharper (two tracks joined end to end, no pad or via at the joint)
+  0 corners

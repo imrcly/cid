@@ -1,0 +1,105 @@
+{
+ "task_id": "mcu",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:58Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "core_family": "cortex_m4f",
+  "core_speed_max": 64000000,
+  "flash_size": 1048576,
+  "ram_size": 262144,
+  "eeprom_size": 0,
+  "pin_count": 61,
+  "gpio_count": 48,
+  "nvic_priorities": null,
+  "vdd_range": [
+   {
+    "min": 1.7,
+    "typ": 3.0,
+    "max": 3.6,
+    "unit": "V",
+    "condition": "VDD pin (28) powered directly: Reg0 DC/DC and LDO disabled, VDD and VDDH tied to one supply (chapter 8.3, no L4); recommended when the highest input voltage is < 3.6 V",
+    "notes": "5.2 Operating Conditions: VDD independent of DCDC enable, nominal 3.0 V; VDD_POR 1.75 V min. Module supply range is printed as 1.7 V to 5.5 V overall (page 6). When powered via VDDH or VBUS, VDD is the REG0 output (regulated 1.8 V to 3.3 V for external components, page 6; pages 37, 39). Inside the module (pages 17, 35): 32 MHz crystal and RF (VDD) DC/DC inductor (REG1). Not inside the module: 32.768 kHz crystal (X2 with C12/C13 12 pF is optional and external; remove X2/C12/C13 to use the internal 32.768 kHz RC oscillator; the module ships pre-programmed with Raytac test code whose default is LDO mode and which needs the external 32.768 kHz crystal to work; DC/DC mode can be used without adding it, the two are not related, page 35) and REG0 DC/DC inductor L4 (10 uH, 0603 chip inductor, IDC min 80 mA, +/-20%, page 35).",
+    "evidence": {
+     "page": 23,
+     "section": "5.2 Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": 2.5,
+    "typ": 3.7,
+    "max": 5.5,
+    "unit": "V",
+    "condition": "VDDH pin (30) powered, Reg0 enabled and VDD becomes the REG0 output: chapter 8.1 Reg0 DC/DC (external L4 from DCCH pin 31 to VDD pin 28) or chapter 8.2 Reg0 LDO (no L4, DCCH unconnected); recommended when the highest input voltage is >= 3.6 V",
+    "notes": "5.2 Operating Conditions: VDDH independent of DCDC enable, nominal 3.7 V. Reference circuits use C24 10 uF on VDDH and C11 10 uF on VDD; VBUS (C25 10 uF) stays wired to the 5 V USB input (pages 36, 38).",
+    "evidence": {
+     "page": 23,
+     "section": "5.2 Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": 4.35,
+    "typ": 5.0,
+    "max": 5.5,
+    "unit": "V",
+    "condition": "VBUS pin (32) USB supply, the 5 V input for the USB 3.3 V regulator; USB powered mode (chapter 8.4): VBUS input (optional 2.2 ohm R32 in series) tied to both VBUS (32) and VDDH (30), with L4 from DCCH to VDD for Reg0 DC/DC (8.4.1) or without L4 for Reg0 LDO (8.4.2)",
+    "notes": "5.2 Operating Conditions: VBUS USB supply voltage, nominal 5.0 V. D- (34) and D+ (35) use 27 ohm series resistors R30/R31 in the reference circuits. USB disabled (chapter 8.5, combines with the other circuits): leave D+ and D- NC; VBUS is drawn tied to GND (page 46).",
+    "evidence": {
+     "page": 23,
+     "section": "5.2 Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "vddio_range": null,
+  "vdda_range": null,
+  "peripheral_counts": {
+   "uart": 2,
+   "spi": 4,
+   "i2c": 2,
+   "can": 0,
+   "usb": 1,
+   "ethernet": 0,
+   "dac": 0,
+   "timer_general": 5,
+   "timer_advanced": 0
+  },
+  "adc": {
+   "bit_depth": 12,
+   "channel_count": 8,
+   "sample_rate_max_hz": 200000
+  },
+  "dac": null,
+  "boot_pins": [],
+  "debug_interface": "swd",
+  "reset_pin": "40",
+  "temperature_grades": [
+   "operating: -40 to +85"
+  ],
+  "thermal_resistance": null,
+  "package": {
+   "code": "MDBT50Q-P1MV2 module",
+   "pin_count": 61,
+   "pitch_mm": null,
+   "body_mm": {
+    "length": 15.5,
+    "width": 10.5,
+    "height": 2.0
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 8,
+    "section": "2.1 PCB Dimensions & Pin Indication (MDBT50Q-P1MV2)",
+    "confidence": "high",
+    "method": "table"
+   }
+  }
+ }
+}

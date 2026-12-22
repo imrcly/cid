@@ -1,0 +1,322 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "IC BATT CHG LI-ION 1CELL 16QFN",
+   "DetailedDescription": "Charger IC Lithium Ion 16-VQFN (3x3)"
+  },
+  "Manufacturer": {
+   "Id": 296,
+   "Name": "Texas Instruments"
+  },
+  "ManufacturerProductNumber": "BQ24075RGTR",
+  "UnitPrice": 2.43,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/texas-instruments/BQ24075RGTR/2047273",
+  "DatasheetUrl": "https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=https%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fbq24075",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4117/296%7E4222419%7ERGT%7E16.JPG",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "296-38874-2-ND",
+    "PackageType": {
+     "Id": 1,
+     "Name": "Tape & Reel (TR)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 3000,
+      "UnitPrice": 1.24998,
+      "TotalPrice": 3749.94
+     },
+     {
+      "BreakQuantity": 6000,
+      "UnitPrice": 1.22533,
+      "TotalPrice": 7351.98
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 296,
+     "Name": "Texas Instruments"
+    },
+    "QuantityAvailableforPackageType": 0,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 3000,
+    "StandardPackage": 3000,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "296-38874-1-ND",
+    "PackageType": {
+     "Id": 2,
+     "Name": "Cut Tape (CT)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 2.57,
+      "TotalPrice": 2.57
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 1.91,
+      "TotalPrice": 19.1
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 1.744,
+      "TotalPrice": 43.6
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 1.5612,
+      "TotalPrice": 156.12
+     },
+     {
+      "BreakQuantity": 250,
+      "UnitPrice": 1.47408,
+      "TotalPrice": 368.52
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 1.43368,
+      "TotalPrice": 716.84
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 296,
+     "Name": "Texas Instruments"
+    },
+    "QuantityAvailableforPackageType": 2049,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "296-38874-6-ND",
+    "PackageType": {
+     "Id": 243,
+     "Name": "Digi-Reel\u00ae"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 2.43,
+      "TotalPrice": 2.43
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 1.802,
+      "TotalPrice": 18.02
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 1.6452,
+      "TotalPrice": 41.13
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 1.4728,
+      "TotalPrice": 147.28
+     },
+     {
+      "BreakQuantity": 250,
+      "UnitPrice": 1.39064,
+      "TotalPrice": 347.66
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 1.35252,
+      "TotalPrice": 676.26
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 296,
+     "Name": "Texas Instruments"
+    },
+    "QuantityAvailableforPackageType": 2049,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 7.0
+   }
+  ],
+  "QuantityAvailable": 2049,
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": false,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": false,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 412,
+    "ParameterText": "Battery Chemistry",
+    "ParameterType": "String",
+    "ValueId": "468225",
+    "ValueText": "Lithium Ion"
+   },
+   {
+    "ParameterId": 36,
+    "ParameterText": "Number of Cells",
+    "ParameterType": "String",
+    "ValueId": "39665",
+    "ValueText": "1"
+   },
+   {
+    "ParameterId": 1972,
+    "ParameterText": "Current - Charging",
+    "ParameterType": "String",
+    "ValueId": "333198",
+    "ValueText": "Constant - Programmable"
+   },
+   {
+    "ParameterId": 1680,
+    "ParameterText": "Programmable Features",
+    "ParameterType": "String",
+    "ValueId": "336137",
+    "ValueText": "Current, Timer"
+   },
+   {
+    "ParameterId": 1818,
+    "ParameterText": "Fault Protection",
+    "ParameterType": "String",
+    "ValueId": "382900",
+    "ValueText": "Over Temperature, Over Voltage, Reverse Current, Short Circuit"
+   },
+   {
+    "ParameterId": 1490,
+    "ParameterText": "Charge Current - Max",
+    "ParameterType": "String",
+    "ValueId": "55041",
+    "ValueText": "1.5A"
+   },
+   {
+    "ParameterId": 1971,
+    "ParameterText": "Battery Pack Voltage",
+    "ParameterType": "String",
+    "ValueId": "206189",
+    "ValueText": "4.2V"
+   },
+   {
+    "ParameterId": 1845,
+    "ParameterText": "Voltage - Supply (Max)",
+    "ParameterType": "String",
+    "ValueId": "252567",
+    "ValueText": "6.4V"
+   },
+   {
+    "ParameterId": 154,
+    "ParameterText": "Interface",
+    "ParameterType": "String",
+    "ValueId": "418344",
+    "ValueText": "USB"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "212481",
+    "ValueText": "-40\u00b0C ~ 125\u00b0C (TJ)"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409393",
+    "ValueText": "Surface Mount"
+   },
+   {
+    "ParameterId": 16,
+    "ParameterText": "Package / Case",
+    "ParameterType": "String",
+    "ValueId": "108825",
+    "ValueText": "16-VFQFN Exposed Pad"
+   },
+   {
+    "ParameterId": 1291,
+    "ParameterText": "Supplier Device Package",
+    "ParameterType": "String",
+    "ValueId": "108841",
+    "ValueText": "16-VQFN (3x3)"
+   }
+  ],
+  "BaseProductNumber": {
+   "Id": 66088,
+   "Name": "BQ24075"
+  },
+  "Category": {
+   "CategoryId": 32,
+   "ParentId": 0,
+   "Name": "Integrated Circuits (ICs)",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/010/153/598/8-SOIC%2CM8_tmb.jpg",
+   "SeoDescription": "Integrated circuits combine a large number of transistors and other elementary electronic components in miniaturized form into a single physical device, that is designed for a specific purpose or function and characterized by its performance of that function rather than by the behavior of its component pieces. Examples include microcontrollers, battery monitors and charge controllers, analog to digital converters, operational amplifiers, logic gates, voltage regulators, gate drivers, motro controllers, and others.",
+   "ChildCategories": [
+    {
+     "CategoryId": 2025,
+     "ParentId": 32,
+     "Name": "Power Management (PMIC)",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/300/314/540/846%3B-TO220CP-3%3B-%3B-3_tmb.jpg",
+     "SeoDescription": "PMIC, or Power Management Integrated Circuits, refers to a wide range of application-specific ICs or chips. Included in this category is PMICs for AC/DC Converters, Battery Chargers, Battery Management, Current Regulation, Display Drivers, Energy Metering, Full/Half-Bridge Drivers, Gate Drivers, Hot Swap Controllers, Laser Drivers, LED Drivers, Lighting/Ballast Controllers, Motor Drivers, OR Controllers, Power Factor Correction, Power Distribution Switches, PoE Controllers, Power Supply Controllers, RMS to DC Converters, Supervisors, Thermal Management, V/F and F/V Controllers, various Voltage Regulators, and More.",
+     "ChildCategories": [
+      {
+       "CategoryId": 781,
+       "ParentId": 2025,
+       "Name": "Battery Chargers",
+       "ProductCount": 0,
+       "NewProductCount": 0,
+       "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/002/457/069/175%3B30WLP-.69%3B%3B30_tmb%2864x64%29.jpg",
+       "SeoDescription": "Battery Charger PMICs (Power Management Integrated Circuits) are a family of component-level products used to implement battery charge control and charge management functions in electronic devices. Classified primarily by the battery chemistry and number of cells with which a device is designed for use, these devices provide current or voltage regulation and monitoring functions necessary for safe recharging of electrochemical cells and supercapacitors.",
+       "ChildCategories": []
+      }
+     ]
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "26",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 818,
+   "Name": "-"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH Unaffected",
+   "RohsStatus": "ROHS3 Compliant",
+   "MoistureSensitivityLevel": "2  (1 Year)",
+   "ExportControlClassNumber": "EAR99",
+   "HtsusCode": "8542.39.0070"
+  },
+  "OtherNames": [
+   "296-38874-2",
+   "BQ24075RGTRG4",
+   "BQ24075RGTRG4-ND",
+   "296-38874-1",
+   "TEXTISBQ24075RGTR",
+   "2156-BQ24075RGTR",
+   "BQ24075RGTR-ND",
+   "296-38874-6"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

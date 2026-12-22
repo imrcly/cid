@@ -1,0 +1,248 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:29Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "very low capacitance ESD protection array (2 data lines + VBUS; rail-to-rail steering diodes with a central TRANSIL clamp)",
+  "description": "USBLC6-2SC6 (SOT23-6L): monolithic application-specific ESD protection for high-speed interfaces such as USB 2.0, Ethernet links and video lines",
+  "package": {
+   "code": "SOT23-6L",
+   "pin_count": 6,
+   "pitch_mm": 0.95,
+   "body_mm": {
+    "length": 3.05,
+    "width": 1.75,
+    "height": 1.45
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 12,
+    "section": "4 Package information - Table 4. SOT23-6L dimensions; Figure 22 footprint (6 leads/pads, no exposed pad). body_mm = maxima of D, E, A (table gives min/max only, no typ)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "thermal": null,
+  "absolute_max": {
+   "VPP": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 15000,
+     "unit": "V",
+     "condition": "Peak pulse voltage, IEC 61000-4-2 air discharge",
+     "notes": "Table 1 prints 15 kV",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 15000,
+     "unit": "V",
+     "condition": "Peak pulse voltage, IEC 61000-4-2 contact discharge",
+     "notes": "Table 1 prints 15 kV; page 1 separately lists 8 kV contact discharge as the IEC 61000-4-2 level 4 compliance level",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 25000,
+     "unit": "V",
+     "condition": "Peak pulse voltage, MIL STD883G-Method 3015-7",
+     "notes": "Table 1 prints 25 kV",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -55,
+     "typ": null,
+     "max": 150,
+     "unit": "\u00b0C",
+     "condition": "Storage temperature range",
+     "notes": null,
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ_max": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Operating junction temperature range (Tj)",
+     "notes": "Listed by the datasheet inside Table 1 (Absolute ratings); there is no separate recommended-operating table",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TL": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 260,
+     "unit": "\u00b0C",
+     "condition": "Lead solder temperature, 10 seconds duration",
+     "notes": null,
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {},
+  "esd": {
+   "IEC61000-4-2_air": [
+    {
+     "min": null,
+     "typ": 15000,
+     "max": null,
+     "unit": "V",
+     "condition": "IEC 61000-4-2 air discharge, peak pulse voltage VPP",
+     "notes": "Absolute rating from Table 1",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": 15000,
+     "max": null,
+     "unit": "V",
+     "condition": "IEC 61000-4-2 level 4 compliance level, air discharge",
+     "notes": "Page 1 statement: complies with IEC 61000-4-2 level 4 (15 kV air discharge)",
+     "evidence": {
+      "page": 1,
+      "section": "Benefits; Complies with the following standards",
+      "confidence": "medium",
+      "method": "prose"
+     }
+    }
+   ],
+   "IEC61000-4-2_contact": [
+    {
+     "min": null,
+     "typ": 15000,
+     "max": null,
+     "unit": "V",
+     "condition": "IEC 61000-4-2 contact discharge, peak pulse voltage VPP",
+     "notes": "Absolute rating from Table 1",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": 8000,
+     "max": null,
+     "unit": "V",
+     "condition": "IEC 61000-4-2 level 4 compliance level, contact discharge",
+     "notes": "Page 1 statement: complies with IEC 61000-4-2 level 4 (8 kV contact discharge); lower than the 15 kV VPP absolute rating in Table 1",
+     "evidence": {
+      "page": 1,
+      "section": "Benefits; Complies with the following standards",
+      "confidence": "medium",
+      "method": "prose"
+     }
+    }
+   ],
+   "MIL-STD-883G_Method3015-7": [
+    {
+     "min": null,
+     "typ": 25000,
+     "max": null,
+     "unit": "V",
+     "condition": "MIL STD883G-Method 3015-7, peak pulse voltage VPP",
+     "notes": "Absolute rating from Table 1. The datasheet does not name the ESD model (e.g. HBM) for this method, so it is kept under the printed method name",
+     "evidence": {
+      "page": 2,
+      "section": "Table 1. Absolute ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": null,
+  "compliance": [
+   {
+    "mark": "RoHS",
+    "rating": null,
+    "evidence": {
+     "page": 1,
+     "section": "Features",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "IEC 61000-4-2",
+    "rating": "Level 4",
+    "evidence": {
+     "page": 1,
+     "section": "Benefits; Complies with the following standards",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "UL94",
+    "rating": "V0",
+    "evidence": {
+     "page": 11,
+     "section": "4 Package information (epoxy meets UL94, V0)",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "ECOPACK",
+    "rating": null,
+    "evidence": {
+     "page": 11,
+     "section": "4 Package information (devices offered in different grades of ECOPACK packages; grade for this MPN not stated)",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   }
+  ],
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

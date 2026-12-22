@@ -1,0 +1,31 @@
+{
+ "stage": "preflight",
+ "board": "main-board/main-board.kicad_pcb",
+ "inputs": {
+  "pcb": "main-board\\main-board.kicad_pcb",
+  "sch": "main-board\\main-board.kicad_sch",
+  "kicad_cli": "C:\\Program Files\\KiCad\\10.0\\bin\\kicad-cli.exe",
+  "kicad_version": "10.0.9"
+ },
+ "generated": "2026-12-15T12:58:05",
+ "findings": [
+  {
+   "key": "preflight.rules-not-evidenced||",
+   "check": "preflight.rules-not-evidenced",
+   "category": "process",
+   "severity": "info",
+   "confidence": "likely",
+   "refs": "",
+   "nets": "",
+   "layer": "",
+   "x_mm": "",
+   "y_mm": "",
+   "measured": 2,
+   "limit": 2,
+   "unit": "rules silent / total",
+   "evidence": "main-board\\main-board.kicad_dru",
+   "message": "2 custom rules load and parse; 2 never appear in a DRC item: via_not_in_pad; smd_pads_and_thermal_vias_solid_to_zones. A clean DRC cannot tell 'rule met' from 'rule not applied': put a positive-control rule that must fire in a test copy.",
+   "status": "open"
+  }
+ ]
+}

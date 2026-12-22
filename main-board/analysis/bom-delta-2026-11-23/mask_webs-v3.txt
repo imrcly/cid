@@ -1,0 +1,2 @@
+F.Mask: 312 openings, 0 webs under 0.19 mm
+B.Mask: 9 openings, 0 webs under 0.19 mm

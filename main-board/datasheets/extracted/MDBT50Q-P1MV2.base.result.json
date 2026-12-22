@@ -1,0 +1,449 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:29Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "Bluetooth Low Energy module (Nordic nRF52840 SoC, ARM Cortex-M4 MCU)",
+  "description": "Raytac MDBT50Q-P1MV2: nRF52840 Bluetooth 5.2 / IEEE 802.15.4 module with PCB antenna, 1 MB flash, 256 KB RAM, 61 pads, 15.5 x 10.5 x 2.0 mm. The 32 MHz crystal and the RF (VDD) DC/DC inductor (REG1) are inside the module; the 32.768 kHz crystal and the REG0 DC/DC inductor L4 are external.",
+  "package": {
+   "code": "MDBT50Q-P1MV2 module",
+   "pin_count": 61,
+   "pitch_mm": null,
+   "body_mm": {
+    "length": 15.5,
+    "width": 10.5,
+    "height": 2.0
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 8,
+    "section": "2.1 PCB Dimensions & Pin Indication (MDBT50Q-P1MV2)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "absolute_max": {
+   "VDD_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 3.9,
+     "unit": "V",
+     "condition": "VDD pin (28) referenced to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDDH_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 5.8,
+     "unit": "V",
+     "condition": "VDDH pin (30) referenced to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VBUS_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 5.8,
+     "unit": "V",
+     "condition": "VBUS pin (32) referenced to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VIO_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 3.9,
+     "unit": "V",
+     "condition": "I/O pin voltage, VDD <= 3.6 V",
+     "notes": "Printed as VDD + 0.3 V (symbolic). 3.9 V is that expression evaluated at VDD = 3.6 V, the top of the stated VDD <= 3.6 V condition; the limit is lower when VDD is lower.",
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "medium",
+      "method": "calculated"
+     }
+    },
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 3.9,
+     "unit": "V",
+     "condition": "I/O pin voltage, VDD > 3.6 V",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "INFC_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.08,
+     "unit": "A",
+     "condition": "NFC antenna pin current, NFC1/NFC2 (pins 52, 54)",
+     "notes": "Printed as 80 mA.",
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "RF_input_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.01,
+     "unit": "W",
+     "condition": "RF input level",
+     "notes": "Printed as 10 dBm (= 10 mW); converted to W for canonical SI units.",
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Storage temperature, Environmental aQFN 73 package row (nRF52840 chip)",
+     "notes": "Chip-level table reproduced from the Nordic nRF52840 Product Specification v1.7 (page 23 header).",
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Module storage before and after installation",
+     "notes": "Printed as: store it within -40 C to +125 C before and after installation.",
+     "evidence": {
+      "page": 64,
+      "section": "10. Notes and Cautions",
+      "confidence": "medium",
+      "method": "prose"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "VDD": [
+    {
+     "min": 1.7,
+     "typ": 3.0,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "VDD supply voltage, independent of DCDC enable",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDD_POR": [
+    {
+     "min": 1.75,
+     "typ": null,
+     "max": null,
+     "unit": "V",
+     "condition": "VDD supply voltage needed during power-on reset",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDDH": [
+    {
+     "min": 2.5,
+     "typ": 3.7,
+     "max": 5.5,
+     "unit": "V",
+     "condition": "VDDH supply voltage, independent of DCDC enable",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VBUS": [
+    {
+     "min": 4.35,
+     "typ": 5.0,
+     "max": 5.5,
+     "unit": "V",
+     "condition": "VBUS USB supply voltage",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "tR_VDD": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.06,
+     "unit": "s",
+     "condition": "Supply rise time (0 V to 1.7 V)",
+     "notes": "Printed as 60 ms. The on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.",
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "tR_VDDH": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.1,
+     "unit": "s",
+     "condition": "Supply rise time (0 V to 3.7 V)",
+     "notes": "Printed as 100 ms. The on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.",
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TA": [
+    {
+     "min": -40,
+     "typ": 25,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": "Operating temperature",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 90,
+     "unit": "\u00b0C",
+     "condition": "Junction temperature",
+     "notes": null,
+     "evidence": {
+      "page": 23,
+      "section": "5.2 Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "esd": {
+   "HBM": [
+    {
+     "min": null,
+     "typ": 2000,
+     "max": null,
+     "unit": "V",
+     "condition": "Human Body Model, ESD HBM Class 2 (Environmental aQFN 73 package row)",
+     "notes": "Printed as 2 kV in the Max. column. Chip-level rating from the Nordic nRF52840 spec reproduced by Raytac; no module-level ESD rating is printed.",
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "CDM": [
+    {
+     "min": null,
+     "typ": 450,
+     "max": null,
+     "unit": "V",
+     "condition": "Charged Device Model (Environmental aQFN 73 package row)",
+     "notes": "Printed as 450 V in the Max. column. Chip-level rating from the Nordic nRF52840 spec reproduced by Raytac; no module-level ESD rating is printed.",
+     "evidence": {
+      "page": 23,
+      "section": "5.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": {
+   "msl": 2,
+   "peak_reflow_c": null,
+   "evidence": {
+    "page": 23,
+    "section": "5.1 Absolute Maximum Ratings, Environmental aQFN 73 package row (chip-level MSL from the Nordic nRF52840 spec; no module MSL printed)",
+    "confidence": "medium",
+    "method": "table"
+   }
+  },
+  "compliance": [
+   {
+    "mark": "FCC Part 15C modular approval",
+    "rating": "FCC ID SH6MDBT50Q (grant dated 2018-07-26, single modular)",
+    "evidence": {
+     "page": 49,
+     "section": "9.2 FCC Certificate (USA)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "ISED / IC (Canada)",
+    "rating": "IC 8017A-MDBT50Q (RSS-102 Issue 5, RSS-247 Issue 2; certificate dated 25 Oct 2019; lists MDBT50Q, -1M, -P1M, -P)",
+    "evidence": {
+     "page": 57,
+     "section": "9.6 IC Certificate (Canada)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "CE / RED 2014/53/EU",
+    "rating": "ETSI EN 300 328 V2.2.2 (SGS E2/2018/50088-02 BLE, E2/2018/50089-02 IEEE 802.15.4); EMC art. 3.1b via EN 301 489-1, EN 301 489-17, EN 55032 (SGS MH/2018/60113C-01, page 56)",
+    "evidence": {
+     "page": 54,
+     "section": "9.5 CE (EU) & RCM (Australia & New Zealand) Test Report",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "RCM (Australia and New Zealand)",
+    "rating": "AS/NZS 4268:2017 (SGS E2/2018/50088-02, E2/2018/50089-02)",
+    "evidence": {
+     "page": 54,
+     "section": "9.5 CE (EU) & RCM (Australia & New Zealand) Test Report",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "TELEC (Japan)",
+    "rating": "Construction Type Certification CSRT180280-1, marking R 018-180280 (dated 2018-07-30)",
+    "evidence": {
+     "page": 50,
+     "section": "9.3 TELEC Certificate (Japan)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "NCC (Taiwan)",
+    "rating": "CCAM18LP0824T2 (MDBT50Q-P series)",
+    "evidence": {
+     "page": 53,
+     "section": "9.4 NCC Certificate (Taiwan)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "SRRC / CMIIT (China)",
+    "rating": "CMIIT ID 2018DJ5128 (sealed 2018-08-29, validity stated as five years)",
+    "evidence": {
+     "page": 58,
+     "section": "9.7 SRRC Certificate (China)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "KC (South Korea)",
+    "rating": "R-C-ryt-MDBT50Q (certified 2018-08-17; basic model MDBT50Q-U, series models MDBT50Q and MDBT50Q-P)",
+    "evidence": {
+     "page": 59,
+     "section": "9.8 KC Certificate (South Korea)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "WPC ETA (India)",
+    "rating": "ETA-1325/2017-RLO(SR) (dated 2018-10-22; certificate lists model MDBT50Q-P1M)",
+    "evidence": {
+     "page": 61,
+     "section": "9.9 WPC (ETA) Certificate (India)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "Bluetooth SIG qualification",
+    "rating": "Declaration ID D053149 (Bluetooth 5.2, QDID 159932, End Product); D047708 (Bluetooth 5.1, QDID 139361, End Product)",
+    "evidence": {
+     "page": 47,
+     "section": "9.1 Declaration ID",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

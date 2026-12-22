@@ -1,0 +1,96 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-13T13:16:03",
+    "ignored_checks": [
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade",
+            "violations": [
+                {
+                    "description": "Assigned footprint (cpt9019asmttr) doesn't match footprint filters (*Buzzer*)",
+                    "items": [
+                        {
+                            "description": "Symbol BZ1 [Buzzer]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 107.95
+                            },
+                            "uuid": "ea01e0e8-add1-4a7e-adb3-08e8ca14aaac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_filter"
+                },
+                {
+                    "description": "Four items connected at 1968500, 673100",
+                    "items": [
+                        {
+                            "description": "Vertical Wire, length 2.54 mm",
+                            "pos": {
+                                "x": 196.85,
+                                "y": 69.85
+                            },
+                            "uuid": "3ab2e790-754c-466b-a3fe-6aed19c4fe95"
+                        },
+                        {
+                            "description": "Horizontal Wire, length 3.81 mm",
+                            "pos": {
+                                "x": 193.04,
+                                "y": 67.31
+                            },
+                            "uuid": "7042a62a-5eec-4a20-b92a-230af1f1ae4e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "four_way_junction"
+                },
+                {
+                    "comment": "",
+                    "description": "Footprint link issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol BZ1 [Buzzer]",
+                            "pos": {
+                                "x": 64.77,
+                                "y": 107.95
+                            },
+                            "uuid": "ea01e0e8-add1-4a7e-adb3-08e8ca14aaac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                }
+            ]
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade/fb7ae7cd-3d56-4108-9556-b656b248c99c",
+            "violations": []
+        },
+        {
+            "path": "/Sensor Cluster/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade/bc3263e8-4732-43ee-9d16-37b5d3c7317e",
+            "violations": []
+        },
+        {
+            "path": "/MCU/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade/826126c6-3aac-4c89-8df5-175d94d2b3a7",
+            "violations": []
+        }
+    ],
+    "source": "main-board.kicad_sch"
+}

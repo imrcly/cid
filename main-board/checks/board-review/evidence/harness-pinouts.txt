@@ -1,0 +1,40 @@
+CID-J1-REAR-CONTACTS.yml [J1 Main Board End]  vs  netlist.xml J1
+  pin 1: harness VBUS       board net VBUS                         ok
+  pin 2: harness J1_CC1     board net /MCU/J1_CC1                  ok
+  pin 3: harness J1_CC2     board net /MCU/J1_CC2                  ok
+  pin 4: harness J1_D-      board net /MCU/J1_D-                   ok
+  pin 5: harness J1_D+      board net /MCU/J1_D+                   ok
+  pin 6: harness GND        board net GND                          ok
+  board pads with no harness pin: ['MP']  MISMATCH
+CID-J5-DISPLAY.yml [J5 Main Board End]  vs  netlist.xml J5
+  pin 1: harness DISP_SCK   board net /MCU/DISP_SCK                ok
+  pin 2: harness DISP_MOSI  board net /MCU/DISP_MOSI               ok
+  pin 3: harness DISP_DC    board net /MCU/DISP_DC                 ok
+  pin 4: harness DISP_BLK   board net /MCU/DISP_BLK                ok
+  pin 5: harness +3V3_DISP  board net /MCU/+3V3_DISP               ok
+  pin 6: harness GND        board net GND                          ok
+  pin 7: harness GND        board net GND                          ok
+  pin 8: harness DISP_RST   board net /MCU/DISP_RST                ok
+  board pads with no harness pin: ['MP']  MISMATCH
+CID-J3-LASER.yml [J3 Main Board End]  vs  netlist.xml J3
+  pin 1: harness LASER_PWREN board net /MCU/LASER_PWREN             ok
+  pin 2: harness LASER_TX   board net Net-(J3-Pin_2)               MISMATCH
+  pin 3: harness LASER_RX   board net /MCU/LASER_RX                ok
+  pin 4: harness +3V3_LASER board net +3V3_LASER                   ok
+  pin 5: harness GND        board net GND                          ok
+  board pads with no harness pin: ['MP']  MISMATCH
+CID-J4-KEYPAD.yml [J4 Main Board End]  vs  netlist.xml J4
+  pin 1: harness GND        board net GND                          ok
+  pin 2: harness BTN_DOWN   board net Net-(J4-Pin_2)               MISMATCH
+  pin 3: harness BTN_MENU   board net Net-(J4-Pin_3)               MISMATCH
+  pin 4: harness BTN_ESC    board net Net-(J4-Pin_4)               MISMATCH
+  pin 5: harness BTN_UP     board net Net-(J4-Pin_5)               MISMATCH
+  pin 6: harness BTN_SHOT   board net Net-(J4-Pin_6)               MISMATCH
+  board pads with no harness pin: ['MP']  MISMATCH
+CID-BT1-BATTERY.yml [BT1 Main Board End]  vs  netlist.xml BT1
+  pin 1: harness NTC        board net /Power/NTC                   ok
+  pin 2: harness GND        board net GND                          ok
+  pin 3: harness +BATT      board net +BATT                        ok
+  pin 4: harness GND        board net GND                          ok
+  board pads with no harness pin: ['MP']  MISMATCH
+pinout check: 11 mismatch(es)

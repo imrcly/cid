@@ -1,0 +1,65 @@
+OK  cid_base             valid=True solids=1 vol=54618.4
+OK  cid_top              valid=True solids=1 vol=28146.6
+OK  cid_laser_clip       valid=True solids=1 vol=381.4
+OK  cid_bracket          valid=True solids=1 vol=6392.3
+bbox laser      X 8.45..34.45  Y 1.00..47.80  Z 1.00..14.00   (expect Y 1.00..47.80 Z 1.00..14.00 (face on the pane back Y1.0))
+bbox board      X 4.00..38.00  Y 51.00..115.00  Z 12.49..18.80   (expect Y ~51..115 Z 13.2..19.0)
+bbox LCD        X 3.50..38.50  Y 3.20..61.20  Z 18.70..28.30   (expect X 3.50..38.50 Y 3.20..61.20 Z 18.70..28.30 (glass 28.3 = 0.2 bond line under the pocket floor))
+bbox M11 barrel X 15.75..26.25  Y 119.30..133.80  Z 4.62..13.77   (expect X 15.75..26.25 Y 119.3..133.8 Z 4.63..13.78 (flats TOP+BOTTOM; runs behind the board, board rear Y115))
+bbox M11 nut    X 12.57..29.43  Y 125.80..130.80  Z 1.70..16.70   (expect X ~12.6..29.4 Y 125.8..130.8 Z ~1.7..16.7 (behind the board, floor recess))
+boresight OK: RX X-datum edge 34.450 (pillar 34.5), Z-datum bottom 1.000 (cradle 0.95)
+smooth OK: both halves flat to the nominal 56.5-wide envelope (only the parting rib stands proud)
+OK  top-vs-base(closure)      142.270 mm^3  (intended contact)
+OK  base-laser                  1.847 mm^3
+OK  base-board                  0.000 mm^3
+OK  base-battery                7.977 mm^3  (intended contact)
+OK  base-laser_pane             0.000 mm^3
+OK  laser_pane-laser            0.000 mm^3
+OK  clip-laser                  0.000 mm^3
+OK  top-laser                   0.000 mm^3
+OK  top-LCD                     0.000 mm^3
+OK  brk-top                     0.000 mm^3
+OK  brk-LCD                     0.000 mm^3
+OK  brk-board                   0.000 mm^3
+OK  base-brk                    0.000 mm^3
+OK  base-LCD                    0.000 mm^3
+OK  brk-laser                   0.000 mm^3
+OK  LCD-keypad                  0.000 mm^3
+OK  barrel-board                0.000 mm^3
+OK  barrel-base                 0.000 mm^3
+OK  nut-battery                 0.000 mm^3
+OK  nut-board                   0.000 mm^3
+OK  nut-base                    0.000 mm^3
+OK  top-keypad                  0.000 mm^3
+OK  top-contactPCB              0.000 mm^3
+OK  brk-keypad                  0.000 mm^3
+OK  brk-contactPCB              0.000 mm^3
+OK  base-clip                   0.000 mm^3
+OK  top-board                   0.000 mm^3
+OK  LCD-board                   0.000 mm^3
+OK  SEAL bead-in-gland        108.217 mm^3  (bead-in-gland; must be >= 40 — a wrong-face/misaligned bead reads ~0)
+OK  LASER spring preload        1.847 mm^3  (spring nub + hook preload; must be 0.5..3.0 — 0 means the spring misses the head)
+OK  LASER face on pane     laser face Y1.00 vs pane back Y1.00 = -0.000 (must be 0: the face bears on the pane)
+bbox disp housing X 12.10..29.90  Y 11.10..17.95  Z 18.70..24.30
+bbox disp cable   X 16.00..26.00  Y 17.95..67.30  Z 18.90..24.05
+OK  T1 house-brk                0.000 mm^3
+OK  T1 house-top                0.000 mm^3
+OK  T1 house-base               0.000 mm^3
+OK  T1 house-board              0.000 mm^3
+OK  T1 house-laser              0.000 mm^3
+OK  T1 cable-brk                0.000 mm^3
+OK  T1 cable-top                0.000 mm^3
+OK  T1 cable-base               0.000 mm^3
+OK  T1 cable-LCD                0.000 mm^3
+OK  T1 cable-laser              0.000 mm^3
+OK  T1 cable-clip               0.000 mm^3
+OK  T1 cable-board              0.000 mm^3
+OK  T1 cutout-passthru     mated housing inside the bracket's header opening: X 1.65/1.65, Y(rear) 5.00 margins [needs >= 1.0]
+OK  T1 corridor-bend       drop 5.00 (housing rear 17.95 -> opening rear edge 22.95) >= bend R3.0 + OD/2 + 0.5 = 4.00
+OK  T1 under-bracket       board top Z18.80 -> bracket underside Z20.90 = 2.10 for the run to J5 [needs >= 1.2]
+OK  T1 j5-headroom         J5 mated stack top Z17.25 vs parting Z19.0 = 1.75 [needs >= 1.0]
+OK  SCR opening = active   lid opening at the glass is the 30.60 x 40.80 active area: open 0.1 inside every edge, solid 0.1 outside
+OK  SCR bond line          glass top Z28.30 -> lid pocket floor Z28.50 = 0.20 (silicone bond line, want 0.20)
+OK  SCR glass registered   panel edge to the pocket wall 0.100 (the 0.1 fit)
+OK  SCR bracket bears      bracket pad solid under the PCB beside all 4 M2 holes (Z24.30), a pin in each hole, touching the module
+RESULT: PASS

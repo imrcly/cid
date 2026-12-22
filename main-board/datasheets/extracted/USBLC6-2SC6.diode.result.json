@@ -1,0 +1,131 @@
+{
+ "task_id": "diode",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:29Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "diode_type": "tvs",
+  "vf": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 1.1,
+    "unit": "V",
+    "condition": "IF = 10 mA, Tamb = 25 \u00b0C",
+    "notes": "Clamping voltage VCL (Table 2, p2; the diode schema has no dedicated field): max 12 V at IPP = 1 A and max 17 V at IPP = 5 A, 8/20 \u00b5s, any I/O pin to GND. Section 2.1 (p4): VCL+ = VTRANSIL + VF for positive surges and VCL- = -VF for negative surges; its worked example assumes Rd = 0.5 \u03a9 and VT = 1.1 V for the clamping diode (assumed values, not specifications).",
+    "evidence": {
+     "page": 2,
+     "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "if_max": null,
+  "ifsm": null,
+  "vr_max": null,
+  "breakdown_voltage": [
+   {
+    "min": 6,
+    "typ": null,
+    "max": null,
+    "unit": "V",
+    "condition": "IR = 1 mA, between VBUS and GND, Tamb = 25 \u00b0C",
+    "notes": "VBR. Section 2.1 (p4) worked example assumes VBR = 6.1 V and Rd_TRANSIL = 0.5 \u03a9 (assumed values, not specifications); the PSpice Dzener model on p9 (Figure 17) uses BV = 7.3 at IBV = 1 mA (model parameter, not a specification).",
+    "evidence": {
+     "page": 2,
+     "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "ir": [
+   {
+    "min": null,
+    "typ": 1e-08,
+    "max": 1.5e-07,
+    "unit": "A",
+    "condition": "VRM = 5.25 V, Tamb = 25 \u00b0C",
+    "notes": "IRM. The revision history (p13) says the VRM = 5.25 V test point follows the USB standard; Table 2 prints no separate stand-off or working-voltage rating. Figure 4 (p3, typical, VBUS = 5 V): IRM(Tj)/IRM(25 \u00b0C) rises to about 19 at Tj = 125 \u00b0C (read off a log-scale curve, approximate).",
+    "evidence": {
+     "page": 2,
+     "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "trr": null,
+  "cd": [
+   {
+    "min": null,
+    "typ": 2.5e-12,
+    "max": 3.5e-12,
+    "unit": "F",
+    "condition": "VR = 1.65 V, capacitance between I/O and GND (Ci/o-GND), Tamb = 25 \u00b0C",
+    "notes": "Table 2 (p2) gives no test frequency; the Figure 2 (p3) typical curves are labelled F = 1 MHz, VOSC = 30 mVRMS, Tj = 25 \u00b0C. Matching tolerance \u0394Ci/o-GND = 0.015 pF typ (Table 2, p2; also page 1 Benefits).",
+    "evidence": {
+     "page": 2,
+     "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": 1.2e-12,
+    "max": 1.7e-12,
+    "unit": "F",
+    "condition": "VR = 1.65 V, capacitance between I/O lines (Ci/o-i/o), Tamb = 25 \u00b0C",
+    "notes": "Matching tolerance \u0394Ci/o-i/o = 0.04 pF typ (Table 2, p2). Test frequency not stated in Table 2; Figure 2 (p3) legend says F = 1 MHz.",
+    "evidence": {
+     "page": 2,
+     "section": "Table 2. Electrical characteristics (Tamb = 25 \u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "vz": null,
+  "power_dissipation": null,
+  "tj_max": [
+   {
+    "min": -40,
+    "typ": null,
+    "max": 125,
+    "unit": "\u00b0C",
+    "condition": "Operating junction temperature range (Tj)",
+    "notes": null,
+    "evidence": {
+     "page": 2,
+     "section": "Table 1. Absolute ratings",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "thermal_resistance": null,
+  "package": {
+   "code": "SOT23-6L",
+   "pin_count": 6,
+   "pitch_mm": 0.95,
+   "body_mm": {
+    "length": 3.05,
+    "width": 1.75,
+    "height": 1.45
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 12,
+    "section": "4 Package information - Table 4. SOT23-6L dimensions; Figure 22 footprint (6 leads/pads, no exposed pad). body_mm = maxima of D, E, A (table gives min/max only, no typ)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "marking_code": "UL26",
+  "polarity_marking_convention": null
+ }
+}

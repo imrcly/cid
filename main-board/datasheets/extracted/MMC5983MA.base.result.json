@@ -1,0 +1,211 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:19:13Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "3-axis AMR magnetometer (magnetic sensor) with I2C/SPI interface",
+  "description": "\u00b18 Gauss, High Performance 3-axis Magnetic Sensor",
+  "package": {
+   "code": "LGA16",
+   "pin_count": 16,
+   "pitch_mm": 0.5,
+   "body_mm": {
+    "length": 3.0,
+    "width": 3.0,
+    "height": 1.0
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 20,
+    "section": "PACKAGE DRAWING (LGA package); package code LGA16 is printed in the Ordering Guide on p9",
+    "confidence": "high",
+    "method": "curve"
+   }
+  },
+  "absolute_max": {
+   "VDD_max": [
+    {
+     "min": -0.5,
+     "typ": null,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "Supply Voltage",
+     "notes": "Datasheet prints one 'Supply Voltage -0.5 to +3.6V' rating and does not name a pin; pin 2 is listed as 'VDD / Power Supply'.",
+     "evidence": {
+      "page": 9,
+      "section": "ABSOLUTE MAXIMUM RATINGS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDDIO_max": [
+    {
+     "min": -0.5,
+     "typ": null,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "Supply Voltage (single rating printed; pin not named)",
+     "notes": "Same single 'Supply Voltage -0.5 to +3.6V' row reused for VDDIO. The datasheet does not say whether it applies to VDD, VDDIO or both; VDDIO has the same 2.8-3.6 V operating range as VDD (p2).",
+     "evidence": {
+      "page": 9,
+      "section": "ABSOLUTE MAXIMUM RATINGS",
+      "confidence": "medium",
+      "method": "derived"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -55,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Storage Temperature",
+     "notes": null,
+     "evidence": {
+      "page": 9,
+      "section": "ABSOLUTE MAXIMUM RATINGS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "B_field_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 10000,
+     "unit": null,
+     "condition": "Maximum Exposed Field",
+     "notes": "Printed as 10000 G (gauss, = 1 T) and stored in gauss as printed. The schema unit enum has no magnetic-flux-density unit, so unit is null.",
+     "evidence": {
+      "page": 9,
+      "section": "ABSOLUTE MAXIMUM RATINGS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "VDD": [
+    {
+     "min": 2.8,
+     "typ": 3.0,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "Supply Voltage, VDD",
+     "notes": null,
+     "evidence": {
+      "page": 2,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDDIO": [
+    {
+     "min": 2.8,
+     "typ": 3.0,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "Supply Voltage, VDDIO (I2C interface and INT)",
+     "notes": null,
+     "evidence": {
+      "page": 2,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TA": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 105,
+     "unit": "\u00b0C",
+     "condition": "Operating Temperature",
+     "notes": "Datasheet row is 'Operating Temperature' (p1 prose: -40 C to +105 C); it does not say whether this is ambient or junction temperature.",
+     "evidence": {
+      "page": 2,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "supply_rise_time": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.005,
+     "unit": "s",
+     "condition": "Supply Voltage Rise Time",
+     "notes": "Printed as 5.0 ms max. The row sits under the Supply Voltage rows and does not name VDD or VDDIO.",
+     "evidence": {
+      "page": 2,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "B_field": [
+    {
+     "min": -8,
+     "typ": null,
+     "max": 8,
+     "unit": null,
+     "condition": "Field Range (Each Axis), total applied field",
+     "notes": "Printed as +/-8 G in the Typ column (gauss) and stored in gauss as printed. The schema unit enum has no magnetic-flux-density unit, so unit is null.",
+     "evidence": {
+      "page": 2,
+      "section": "SPECIFICATIONS",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": {
+   "msl": 3,
+   "peak_reflow_c": 260,
+   "evidence": {
+    "page": 19,
+    "section": "SOLDERING RECOMMENDATIONS",
+    "confidence": "medium",
+    "method": "prose"
+   }
+  },
+  "compliance": [
+   {
+    "mark": "AEC-Q100",
+    "rating": null,
+    "evidence": {
+     "page": 1,
+     "section": "DESCRIPTION",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   },
+   {
+    "mark": "RoHS",
+    "rating": null,
+    "evidence": {
+     "page": 9,
+     "section": "Ordering Guide: Package type",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "pin_relationships": [],
+  "pinout": []
+ }
+}

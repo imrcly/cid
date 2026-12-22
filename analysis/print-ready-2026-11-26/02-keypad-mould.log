@@ -1,0 +1,36 @@
+part bb: [-0.5, -5.5, -3.0, 34.5, 52.5, 5.5]
+nut traps: 6x M3 hex AF5.7 x 4.90 deep, roof 2.10 | stack 21.5, M3x20+washer tip 2.00 above the bed face
+cavity: valid True  solids 1  vol 81444.7  bbox X[-16.5,50.5] Y[-21.5,68.5] Z[1.0,15.5]
+core: valid True  solids 1  vol 34912.9  bbox X[-16.5,50.5] Y[-21.5,68.5] Z[-6.0,3.6]
+release / vent checks (SOLID=material present, open=empty):
+  SHOT crown z5.5: cavity roof=True  crown-vent open=True | core seat=True  well blind=True
+  UP   crown z5.0: cavity roof=True  crown-vent open=True | core seat=True  well blind=True
+  MENU crown z5.0: cavity roof=True  crown-vent open=True | core seat=True  well blind=True
+  DOWN crown z5.0: cavity roof=True  crown-vent open=True | core seat=True  well blind=True
+  ESC  crown z5.0: cavity roof=True  crown-vent open=True | core seat=True  well blind=True
+bead groove: on flange TOP, pokes up to Z1.8; cavity void along gland CL=True => groove in CAVITY (fixes rev4 wrong-face)
+injection port @(10.0,56.0) Ø5.4 x 8 deep, tap 1/4-28 UNF: feed open=True | wall to +Y face=9.8  bead clearance=1.5  peg gap=15.5
+ring runner 4.0x2.5 (land 1.0): open {'-X': True, '+X': True, '-Y': True, '+Y': True}  sprue->ring=True
+pin gates 0.8x0.6 — one per button at its nearest flange point:
+  SHOT   gate @( 17.0, -5.5) y-axis: open=True
+  UP     gate @( -0.5, 20.4) x-axis: open=True
+  MENU   gate @( 34.5, 27.2) x-axis: open=True
+  DOWN   gate @( -0.5, 34.0) x-axis: open=True
+  ESC    gate @( 34.5, 40.9) x-axis: open=True
+  +Yend  gate @( 17.0, 52.5) y-axis: open=True
+skin flow path per button (mm from the window edge it is gated against):
+  SHOT 10.05
+  UP    8.90
+  MENU  8.90
+  DOWN  8.90
+  ESC   8.90
+  -> worst 10.05 mm, spread 1.13x (single +Y end gate was 40.7 mm / 3.0x)
+fdm cavity: waived {'center': (9.9, 56.1, 7.5), 'w_est': 1.2, 'area': 15.8, 'h_above_bed': 8.0, 'waiver': 'port counterbore shoulder: annular bridge enclosed by the bore wall all round; sags harmlessly and the 1/4-28 tap cuts it anyway'}
+fdm core: waived {'center': (-12.0, -17.0, -1.1), 'w_est': 1.25, 'area': 19.1, 'h_above_bed': 4.9, 'waiver': 'nut-trap roof: a 5.7 mm hex bridge enclosed by the trap walls all round; the nut is pulled up against it, so a little sag costs nothing'}
+fdm core: waived {'center': (46.0, -17.0, -1.1), 'w_est': 1.25, 'area': 19.1, 'h_above_bed': 4.9, 'waiver': 'nut-trap roof: a 5.7 mm hex bridge enclosed by the trap walls all round; the nut is pulled up against it, so a little sag costs nothing'}
+fdm core: waived {'center': (-12.0, 23.5, -1.1), 'w_est': 1.25, 'area': 19.1, 'h_above_bed': 4.9, 'waiver': 'nut-trap roof: a 5.7 mm hex bridge enclosed by the trap walls all round; the nut is pulled up against it, so a little sag costs nothing'}
+fdm core: waived {'center': (-12.0, 64.0, -1.1), 'w_est': 1.25, 'area': 19.1, 'h_above_bed': 4.9, 'waiver': 'nut-trap roof: a 5.7 mm hex bridge enclosed by the trap walls all round; the nut is pulled up against it, so a little sag costs nothing'}
+fdm core: waived {'center': (46.0, 23.5, -1.1), 'w_est': 1.25, 'area': 19.1, 'h_above_bed': 4.9, 'waiver': 'nut-trap roof: a 5.7 mm hex bridge enclosed by the trap walls all round; the nut is pulled up against it, so a little sag costs nothing'}
+fdm core: waived {'center': (46.0, 64.0, -1.1), 'w_est': 1.25, 'area': 19.1, 'h_above_bed': 4.9, 'waiver': 'nut-trap roof: a 5.7 mm hex bridge enclosed by the trap walls all round; the nut is pulled up against it, so a little sag costs nothing'}
+fdm printability: cavity + core clean in their print orientations
+wrote mold_{cavity,core}_b123d.step  (+ print/ copies, print-up = +Z)

@@ -1,0 +1,54 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:28Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "TERMINAL_1",
+   "type": "passive",
+   "subtype": null,
+   "description": "Terminal of the externally driven piezo buzzer transducer (one of two hatched surface-mount pads in the mechanical drawing). Number and name are placeholders: the datasheet prints none.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Number and name are placeholders in arbitrary order: which physical pad is 1 is not defined. The datasheet prints no pad numbers, pin names or polarity marks anywhere in its 4 pages (drawings or text) and does not state whether the terminals are polarised or interchangeable. Page 2 shows two hatched terminal pads drawn the same size at opposite edges (bottom view) and two hatched lands in the recommended PCB layout (10.0 overall, 7.4 between lands, 3.4 tall). Small unhatched features at the other two edges of the bottom view are not identified as terminals. The top view also shows two circles (a \u00d80.65 callout near one corner and an unlabelled circle near the opposite corner); the datasheet does not say what either marks. The page 1 drive figure (square wave, Vp-p arrow between its high and low levels, 0V line at mid-height) does not say which terminal it is applied to. Type 'passive' is the extractor's classification of a bare two-terminal transducer; the datasheet assigns no electrical role.",
+   "evidence": {
+    "page": 2,
+    "section": "MECHANICAL DRAWING",
+    "confidence": "low",
+    "method": "derived"
+   }
+  },
+  {
+   "numbers": [
+    "2"
+   ],
+   "name": "TERMINAL_2",
+   "type": "passive",
+   "subtype": null,
+   "description": "Second terminal of the externally driven piezo buzzer transducer (the other hatched surface-mount pad in the mechanical drawing). Number and name are placeholders: the datasheet prints none.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Placeholder number and name, arbitrary order; see TERMINAL_1 notes. The datasheet prints no pad number, pin name or polarity mark and does not state whether the terminals are polarised or interchangeable.",
+   "evidence": {
+    "page": 2,
+    "section": "MECHANICAL DRAWING",
+    "confidence": "low",
+    "method": "derived"
+   }
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+== 4.7uF 16V X5R 0603 ceramic capacitor
+   CC0603KRX5R7BB475 YAGEO ['311-1785-1-ND'] 217117 Active 16V X5R ±10% 0.037" (0.95mm)
+   C1608X5R1C475M080AC TDK ['445-7479-1-ND'] 194080 Not For New Designs 16V X5R ±20% 0.035" (0.90mm)
+   GMC10X5R475M16NT Cal-Chip Electronics, Inc. [] 81000 Active 16V X5R ±20% 0.039" (1.00mm)
+   GMC10X5R475K16NT Cal-Chip Electronics, Inc. [] 81000 Active 16V X5R ±10% 0.039" (1.00mm)
+   EMK107ABJ475MA-T Taiyo Yuden ['587-6003-1-ND'] 56238 Active 16V X5R ±20% 0.037" (0.95mm)
+   C1608X5R1C475K080AE TDK ['445-175225-1-ND'] 42292 Active 16V X5R ±10% 0.039" (1.00mm)
+   EMK107BBJ475KAHT Taiyo Yuden ['587-4332-1-ND'] 29878 Active 16V X5R ±10% 0.035" (0.90mm)
+== 4.7uF 25V X5R 0603 ceramic capacitor
+   GMC10X5R475K25NT Cal-Chip Electronics, Inc. [] 1080000 Active 25V X5R ±10% 0.039" (1.00mm)
+   GMC10X5R475M25NT Cal-Chip Electronics, Inc. [] 1080000 Active 25V X5R ±20% 0.039" (1.00mm)
+   C1608X5R1E475K080AC TDK ['445-9050-1-ND'] 237768 Active 25V X5R ±10% 0.037" (0.95mm)
+   TMK107BBJ475KA-T Taiyo Yuden ['587-4321-1-ND'] 147242 Active 25V X5R ±10% 0.039" (1.00mm)
+   CL10A475MA8NQNC Samsung Electro-Mechanics ['1276-1903-1-ND'] 114190 Active 25V X5R ±20% 0.035" (0.90mm)
+   CL10A475KA8NQNC Samsung Electro-Mechanics ['1276-1900-1-ND'] 91629 Not For New Designs 25V X5R ±10% 0.035" (0.90mm)
+   C0603X5R475M250NTK EYang Technology [] 80000 Active 25V X5R ±20% 0.039" (1.00mm)
+== GRM188R61C475
+   GRM188R61C475ME11D Murata Electronics ['490-14638-1-ND'] 1 Active 16V X5R ±20% 0.037" (0.95mm)
+   GRM188R61C475KE11D Murata Electronics ['490-10730-1-ND'] None Active 16V X5R ±10% 0.037" (0.95mm)
+   GRM188R61C475KE11J Murata Electronics ['490-GRM188R61C475KE11JCT-ND'] None Active 16V X5R ±10% 0.037" (0.95mm)
+   GRM188R61C475ME11J Murata Electronics ['490-GRM188R61C475ME11JCT-ND'] None Active 16V X5R ±20% 0.037" (0.95mm)
+   GRM188R61C475KAAJD Murata Electronics ['490-10481-1-ND'] None Active 16V X5R ±10% 0.037" (0.95mm)
+== SM05B-SRSS-TB
+   SM05B-SRSS-TB JST Sales America Inc. ['455-SM05B-SRSS-TBCT-ND'] None Active None None None None
+   SM05B-SRSS-TB (PP) JST Sales America Inc. [] None Active None None None None
+== CI1105M1HR0-NH
+   CI1105M1HR0-NH Cvilux USA ['2987-CI1105M1HR0-NHCT-ND'] 7044 Active None None None None

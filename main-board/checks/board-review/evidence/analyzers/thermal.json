@@ -1,0 +1,98 @@
+{
+  "analyzer_type": "thermal",
+  "schema_version": "1.4.0",
+  "inputs": {
+    "source_files": [
+      "C:\\Users\\tmiller\\AppData\\Local\\Temp\\claude\\s\\171944453928\\scratchpad\\an\\schematic.json",
+      "C:\\Users\\tmiller\\AppData\\Local\\Temp\\claude\\s\\171944453928\\scratchpad\\an\\pcb.json"
+    ],
+    "source_hashes": {
+      "C:\\Users\\tmiller\\AppData\\Local\\Temp\\claude\\s\\171944453928\\scratchpad\\an\\schematic.json": "54698aeeb0d26bcaffd36970652f7c152fef8f2e42afe4a719d4fa56e12b2995",
+      "C:\\Users\\tmiller\\AppData\\Local\\Temp\\claude\\s\\171944453928\\scratchpad\\an\\pcb.json": "8ebf0594ebfa2b92fa50de21014305085835c5132f917e9518be503c84029a9e"
+    },
+    "run_id": "20261214T194040Z-078e61",
+    "config_hash": null,
+    "upstream_artifacts": {
+      "schematic": {
+        "path": "C:\\Users\\tmiller\\AppData\\Local\\Temp\\claude\\s\\171944453928\\scratchpad\\an\\schematic.json",
+        "sha256": "54698aeeb0d26bcaffd36970652f7c152fef8f2e42afe4a719d4fa56e12b2995",
+        "schema_version": "1.4.0",
+        "run_id": "20261214T194040Z-078e61"
+      },
+      "pcb": {
+        "path": "C:\\Users\\tmiller\\AppData\\Local\\Temp\\claude\\s\\171944453928\\scratchpad\\an\\pcb.json",
+        "sha256": "8ebf0594ebfa2b92fa50de21014305085835c5132f917e9518be503c84029a9e",
+        "schema_version": "1.4.0",
+        "run_id": "20261214T194040Z-078e61"
+      }
+    }
+  },
+  "compat": {
+    "minimum_consumer_version": "1.4.0",
+    "deprecated_fields": [],
+    "experimental_fields": []
+  },
+  "diagnostics": [],
+  "summary": {
+    "total_findings": 0,
+    "components_assessed": 0,
+    "components_skipped": 3,
+    "active": 0,
+    "suppressed": 0,
+    "by_severity": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "thermal_score": null,
+    "skipped_reason": "No components had quantifiable power dissipation data (missing MPNs or no datasheet extraction cache)",
+    "total_board_dissipation_w": 0,
+    "components_analyzed": 0,
+    "components_above_85c": 0,
+    "components_above_tjmax": 0,
+    "ambient_c": 25.0
+  },
+  "findings": [],
+  "assessments": [],
+  "elapsed_s": 0.0,
+  "skipped_components": [
+    {
+      "ref": "U11",
+      "value": "ADP151AUJZ-3.3-R7",
+      "reason": "no_pdiss_estimate"
+    },
+    {
+      "ref": "U13",
+      "value": "AP2112K-3.3TRG1",
+      "reason": "no_pdiss_estimate"
+    },
+    {
+      "ref": "U10",
+      "value": "BQ24075RGTR",
+      "reason": "no_vout"
+    }
+  ],
+  "trust_summary": {
+    "total_findings": 0,
+    "trust_level": "high",
+    "by_confidence": {
+      "deterministic": 0,
+      "heuristic": 0,
+      "datasheet_backed": 0
+    },
+    "by_evidence_source": {
+      "datasheet": 0,
+      "topology": 0,
+      "heuristic_rule": 0,
+      "symbol_footprint": 0,
+      "bom": 0,
+      "geometry": 0,
+      "api_lookup": 0
+    },
+    "provenance_coverage_pct": null
+  },
+  "capability_mode_ref": {
+    "source": "analysis/capability_mode.json",
+    "run_id": "20261214T194040Z-078e61"
+  }
+}

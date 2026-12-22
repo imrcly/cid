@@ -1,0 +1,757 @@
+{
+  "base": {
+    "absolute_max": {
+      "EN_max": [
+        {
+          "condition": "EN to GND",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3"
+          },
+          "max": 6.5,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "TA_max": [
+        {
+          "condition": "Operating ambient temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "Listed in Table 3 as 'Operating Ambient'.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TJ_max": [
+        {
+          "condition": "Operating junction temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "Listed in Table 3 as 'Operating Junction'. p15 states that for reliable operation the junction temperature must not exceed 125 \u00b0C.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3"
+          },
+          "max": 150,
+          "min": -65,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VIN_max": [
+        {
+          "condition": "VIN to GND",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3"
+          },
+          "max": 6.5,
+          "min": -0.3,
+          "notes": null,
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VOUT_max": [
+        {
+          "condition": "VOUT to GND",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3"
+          },
+          "max": null,
+          "min": -0.3,
+          "notes": "Printed as -0.3 V to VIN: the upper limit tracks VIN, so no fixed maximum is stored.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 23,
+          "section": "Ordering Guide, Table 8 footnote 1 (Z = RoHS Compliant Part); the model ADP151AUJZ-3.3-R7 carries the Z suffix"
+        },
+        "mark": "RoHS",
+        "rating": null
+      }
+    ],
+    "description": "Ultralow noise, 200 mA, CMOS linear regulator (LDO); ADP151AUJZ-3.3-R7 is the 3.3 V fixed-output option in the 5-lead TSOT (UJ-5) package",
+    "esd": null,
+    "family": "ultralow noise CMOS linear regulator (LDO)",
+    "moisture_sensitivity": null,
+    "package": {
+      "body_mm": {
+        "height": 1.0,
+        "length": 2.9,
+        "width": 1.6
+      },
+      "code": "TSOT-5 (UJ-5)",
+      "evidence": {
+        "confidence": "high",
+        "method": "curve",
+        "page": 21,
+        "section": "Outline Dimensions, Figure 63 (5-Lead TSOT, UJ-5, JEDEC MO-193-AB), printed dimension callouts: length 2.90 and width 1.60 are the nominal body values, height is the 1.00 MAX overall value, pitch is 0.95 BSC; no exposed pad (Table 5, p6)"
+      },
+      "pin_count": 5,
+      "pitch_mm": 0.95,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Regulator Input Supply. Bypass VIN to GND with a 1 uF or greater capacitor.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VIN",
+        "notes": "Pin numbering is the 5-lead TSOT (UJ-5) package only, taken from Figure 4 (5-Lead TSOT Pin Configuration) and the TSOT column of Table 5 (Pin Function Descriptions), both on p6. The WLCSP (A1, A2, B1, B2) and LFCSP (1 to 6 plus EPAD) numbering printed in the same table is not used. Input capacitor: 1 uF or greater (Table 5); Table 2 (p4) sets a 0.7 uF minimum effective capacitance.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": "VIN",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Ground.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "GND",
+        "notes": null,
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "ground",
+        "type": "power_in"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Enable Input. Drive EN high to turn on the regulator and drive EN low to turn off the regulator. For automatic startup, connect EN to VIN.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "EN",
+        "notes": "EN may be tied directly to VIN: Table 5 says 'For automatic startup, connect EN to VIN' (p6). Logic thresholds VIH min 1.2 V and VIL max 0.4 V apply for 2.2 V <= VIN <= 5.5 V (Table 1, p4). The active and inactive thresholds are derived from VIN and vary with it; typical rising and falling thresholds versus VIN are plotted in Figure 31 and the pin has built-in hysteresis (Figures 30 and 31, p13). Internal pull-down resistor on EN: 2.6 Mohm typ at VIN = VEN = 5.5 V (Table 1, p4). EN to GND absolute maximum is -0.3 V to +6.5 V (Table 3, p5).",
+        "numbers": [
+          "3"
+        ],
+        "power_domain": "VIN",
+        "recommended": [
+          {
+            "condition": "EN input logic high (VIH), 2.2 V <= VIN <= 5.5 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 4,
+              "section": "Specifications, Table 1 (EN Input)"
+            },
+            "max": null,
+            "min": 1.2,
+            "notes": "Drive EN at or above this level to turn the regulator on.",
+            "typ": null,
+            "unit": "V"
+          },
+          {
+            "condition": "EN input logic low (VIL), 2.2 V <= VIN <= 5.5 V",
+            "evidence": {
+              "confidence": "high",
+              "method": "table",
+              "page": 4,
+              "section": "Specifications, Table 1 (EN Input)"
+            },
+            "max": 0.4,
+            "min": null,
+            "notes": "Drive EN at or below this level to turn the regulator off.",
+            "typ": null,
+            "unit": "V"
+          }
+        ],
+        "subtype": null,
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "No Connect. Not connected internally.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "NC",
+        "notes": "Figure 4 prints 'NC = NO CONNECT'; the TSOT typical application circuit (Figure 1, p1) adds 'DO NOT CONNECT TO THIS PIN'.",
+        "numbers": [
+          "4"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "not_connected"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Regulated Output Voltage. Bypass VOUT to GND with a 1 uF or greater capacitor.",
+        "drive_strength": [
+          {
+            "condition": "Maximum output current",
+            "evidence": {
+              "confidence": "medium",
+              "method": "prose",
+              "page": 1,
+              "section": "Features"
+            },
+            "max": 0.2,
+            "min": null,
+            "notes": "The current-limit threshold is 300 mA typ (Table 1, p3), a protection threshold and not a rating.",
+            "typ": null,
+            "unit": "A"
+          }
+        ],
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Figure 4 and Table 5 (TSOT column)"
+        },
+        "is_5v_tolerant": null,
+        "name": "VOUT",
+        "notes": "power_domain is VIN because Table 3 (p5) rates VOUT to GND as -0.3 V to VIN; VOUT is the regulated output (3.3 V for this option), not an input supply. Output capacitor: 1 uF or greater (Table 5), 0.7 uF minimum effective capacitance and 0.001 to 0.2 ohm ESR (Table 2, p4).",
+        "numbers": [
+          "5"
+        ],
+        "power_domain": "VIN",
+        "recommended": null,
+        "subtype": null,
+        "type": "power_out"
+      }
+    ],
+    "recommended_operating": {
+      "IL": [
+        {
+          "condition": "Maximum output current (IOUT)",
+          "evidence": {
+            "confidence": "medium",
+            "method": "prose",
+            "page": 1,
+            "section": "Features"
+          },
+          "max": 0.2,
+          "min": null,
+          "notes": "The current-limit threshold is 300 mA typ (220 mA min, 400 mA max, TJ = 0 \u00b0C to +125 \u00b0C; Table 1, p3), a protection threshold and not a rating. Keep the junction temperature at or below 125 \u00b0C (p15).",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "TA": [
+        {
+          "condition": "Operating ambient temperature range",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Absolute Maximum Ratings, Table 3 (Operating Ambient)"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": "The datasheet has no separate Recommended Operating Conditions table; this range is listed under Absolute Maximum Ratings (Table 3) and matches the ordering-guide temperature range for this model (Table 8, p22).",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "TJ": [
+        {
+          "condition": "Junction temperature range over which the Table 1 specifications are stated",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Specifications, Table 1 (TJ = -40 \u00b0C to +125 \u00b0C test condition)"
+          },
+          "max": 125,
+          "min": -40,
+          "notes": null,
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VIN": [
+        {
+          "condition": "Input voltage range, TJ = -40 \u00b0C to +125 \u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 3,
+            "section": "Specifications, Table 1 (Input Voltage Range)"
+          },
+          "max": 5.5,
+          "min": 2.2,
+          "notes": "Table 1 conditions are VIN = (VOUT + 0.4 V) or 2.2 V, whichever is greater; output accuracy rows use VIN = (VOUT + 0.4 V) to 5.5 V, which is 3.7 V to 5.5 V for the 3.3 V option (calculated).",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "thermal": {
+      "psi_jb": [
+        {
+          "condition": "5-Lead TSOT (UJ-5); junction-to-board thermal characterization parameter, based on modeling and calculation using a 4-layer board",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Thermal Resistance, Table 4"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Same value in Table 7 (p15).",
+          "typ": 43,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_ja": [
+        {
+          "condition": "5-Lead TSOT (UJ-5); worst case, device soldered in a circuit board; based on modeling and calculation on a 4-layer, 4 in x 3 in board (JESD51-7, JESD51-9)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 5,
+            "section": "Thermal Resistance, Table 4"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Table 4 gives one value with no min/typ/max label; stored as typ. Same as the Table 6 value for 0 mm2 of copper (device soldered to minimum size pin traces, p15).",
+          "typ": 170,
+          "unit": "\u00b0C/W"
+        },
+        {
+          "condition": "5-Lead TSOT; 50 mm2 of copper",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Thermal Considerations, Table 6 Typical \u03b8JA Values"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Table 6 typical value versus PCB copper size.",
+          "typ": 152,
+          "unit": "\u00b0C/W"
+        },
+        {
+          "condition": "5-Lead TSOT; 100 mm2 of copper",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Thermal Considerations, Table 6 Typical \u03b8JA Values"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Table 6 typical value versus PCB copper size.",
+          "typ": 146,
+          "unit": "\u00b0C/W"
+        },
+        {
+          "condition": "5-Lead TSOT; 300 mm2 of copper",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Thermal Considerations, Table 6 Typical \u03b8JA Values"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Table 6 typical value versus PCB copper size.",
+          "typ": 134,
+          "unit": "\u00b0C/W"
+        },
+        {
+          "condition": "5-Lead TSOT; 500 mm2 of copper",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 15,
+            "section": "Thermal Considerations, Table 6 Typical \u03b8JA Values"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Table 6 typical value versus PCB copper size.",
+          "typ": 131,
+          "unit": "\u00b0C/W"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "regulator"
+  ],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:46:57Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "ADP151AUJZ-3.3-R7.plan.json",
+    "quality_score": 92
+  },
+  "regulator": {
+    "cin_min": [
+      {
+        "condition": "Minimum input and output capacitance over the full range of operating conditions, TA = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "Input and Output Capacitor, Recommended Specifications, Table 2"
+        },
+        "max": null,
+        "min": 7e-07,
+        "notes": "Table 2 CMIN. Footnote 1: the capacitance must be greater than 0.7 uF over the full range of operating conditions, so this is an effective value after dc bias, temperature and tolerance derating, not a nominal rating.",
+        "typ": null,
+        "unit": "F"
+      },
+      {
+        "condition": "Nominal input capacitor: bypass VIN to GND with a 1 uF or greater capacitor",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Table 5 (VIN)"
+        },
+        "max": null,
+        "min": 1e-06,
+        "notes": "Table 5 (p6); also 'Input Bypass Capacitor' (p12). If more than 1 uF of output capacitance is required, the input capacitor must be increased to match it (p12).",
+        "typ": null,
+        "unit": "F"
+      }
+    ],
+    "compensation_pin": null,
+    "cout_min": [
+      {
+        "condition": "Minimum input and output capacitance over the full range of operating conditions, TA = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "Input and Output Capacitor, Recommended Specifications, Table 2"
+        },
+        "max": null,
+        "min": 7e-07,
+        "notes": "Table 2 CMIN applies to both the input and the output capacitor. Footnote 1: the capacitance must be greater than 0.7 uF over the full range of operating conditions, so this is an effective value after dc bias, temperature and tolerance derating, not a nominal rating.",
+        "typ": null,
+        "unit": "F"
+      },
+      {
+        "condition": "Nominal output capacitor: bypass VOUT to GND with a 1 uF or greater capacitor",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 6,
+          "section": "Pin Configurations and Function Descriptions, Table 5 (VOUT)"
+        },
+        "max": null,
+        "min": 1e-06,
+        "notes": "Table 5 (p6). Output Capacitor text (p12): a minimum of 1 uF capacitance with an ESR of 1 ohm or less is recommended to ensure stability; a larger output capacitance improves the transient response.",
+        "typ": null,
+        "unit": "F"
+      }
+    ],
+    "dropout": [
+      {
+        "condition": "IOUT = 200 mA, TSOT/LFCSP; typ at TA = 25 \u00b0C, max over TJ = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "Specifications, Table 1 (Dropout Voltage, TSOT/LFCSP)"
+        },
+        "max": 0.23,
+        "min": null,
+        "notes": "Variant-specific: the WLCSP figure is 135 mV typ and 200 mV max. The Features bullet and General Description quote 135 mV at 200 mA, which is the WLCSP value and does not apply to the TSOT package. Dropout is defined with VIN set to the nominal output voltage and applies only to output voltages above 2.2 V (Table 1 footnote 2, p4).",
+        "typ": 0.15,
+        "unit": "V"
+      },
+      {
+        "condition": "IOUT = 10 mA; typ at TA = 25 \u00b0C, max over TJ = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "Specifications, Table 1 (Dropout Voltage)"
+        },
+        "max": 0.03,
+        "min": null,
+        "notes": "Row is common to all packages in Table 1.",
+        "typ": 0.01,
+        "unit": "V"
+      }
+    ],
+    "enable_pin": "3",
+    "feedback_pin": null,
+    "inductor_range": null,
+    "iout_max": [
+      {
+        "condition": "Maximum output current; device power dissipation must be externally limited so the junction temperature does not exceed 125 \u00b0C (p15)",
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features"
+        },
+        "max": 0.2,
+        "min": null,
+        "notes": "The current-limit threshold is 300 mA typ (220 mA min, 400 mA max, TJ = 0 \u00b0C to +125 \u00b0C; Table 1, p3), a protection threshold and not a rating.",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "line_regulation": [
+      {
+        "condition": "VIN = (VOUT + 0.4 V) to 5.5 V, TJ = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "Specifications, Table 1 (Regulation, Line Regulation)"
+        },
+        "max": 0.05,
+        "min": -0.05,
+        "notes": "Datasheet unit is %/V (percent of VOUT per volt of VIN change); the schema unit list has no %/V, so '%' is stored and the per-volt basis is stated here.",
+        "typ": null,
+        "unit": "%"
+      }
+    ],
+    "load_regulation": [
+      {
+        "condition": "TSOT/LFCSP, VOUT >= 1.8 V, IOUT = 100 uA to 200 mA; typ at TA = 25 \u00b0C, max over TJ = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "Specifications, Table 1 (Regulation, Load Regulation TSOT/LFCSP)"
+        },
+        "max": 0.008,
+        "min": null,
+        "notes": "Datasheet unit is %/mA (percent of VOUT per mA of load current change); the schema unit list has no %/mA, so '%' is stored and the per-mA basis is stated here. Based on an end-point calculation using 0.1 mA and 200 mA loads; Figure 8 shows typical load regulation for loads below 1 mA (Table 1 footnote 1, p4).",
+        "typ": 0.003,
+        "unit": "%"
+      }
+    ],
+    "power_good_pin": null,
+    "psrr": [
+      {
+        "condition": "10 kHz, VIN = 3.8 V (VOUT + 0.5 V), VOUT = 3.3 V, IOUT = 10 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "Specifications, Table 1 (Power Supply Rejection Ratio)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 70,
+        "unit": "dB"
+      },
+      {
+        "condition": "100 kHz, VIN = 3.8 V (VOUT + 0.5 V), VOUT = 3.3 V, IOUT = 10 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "Specifications, Table 1 (Power Supply Rejection Ratio)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 55,
+        "unit": "dB"
+      },
+      {
+        "condition": "10 kHz, VIN = 4.3 V (VOUT + 1 V), VOUT = 3.3 V, IOUT = 10 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "Specifications, Table 1 (Power Supply Rejection Ratio)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 70,
+        "unit": "dB"
+      },
+      {
+        "condition": "100 kHz, VIN = 4.3 V (VOUT + 1 V), VOUT = 3.3 V, IOUT = 10 mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 4,
+          "section": "Specifications, Table 1 (Power Supply Rejection Ratio)"
+        },
+        "max": null,
+        "min": null,
+        "notes": null,
+        "typ": 55,
+        "unit": "dB"
+      }
+    ],
+    "reference_voltage": null,
+    "sequencing": null,
+    "stability_conditions": {
+      "cap_types_allowed": [
+        "ceramic_x5r",
+        "ceramic_x7r"
+      ],
+      "esr_range": [
+        {
+          "condition": "Input and output capacitors, TA = -40 \u00b0C to +125 \u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 4,
+            "section": "Input and Output Capacitor, Recommended Specifications, Table 2"
+          },
+          "max": 0.2,
+          "min": 0.001,
+          "notes": "Table 2 Capacitor ESR (RESR).",
+          "typ": null,
+          "unit": "\u03a9"
+        },
+        {
+          "condition": "Output capacitor: a minimum of 1 uF capacitance with an ESR of 1 ohm or less is recommended to ensure stability",
+          "evidence": {
+            "confidence": "medium",
+            "method": "prose",
+            "page": 12,
+            "section": "Applications Information, Capacitor Selection, Output Capacitor"
+          },
+          "max": 1,
+          "min": null,
+          "notes": "Capacitor Selection text; looser than the 0.2 ohm Table 2 maximum, so the datasheet is internally inconsistent and the Table 2 window is the tighter one.",
+          "typ": null,
+          "unit": "\u03a9"
+        }
+      ],
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 4,
+        "section": "Input and Output Capacitor, Recommended Specifications, Table 2 and footnote 1; see also Capacitor Selection (p12)"
+      },
+      "notes": "Effective (not nominal) input and output capacitance must stay above 0.7 uF over the full operating range, so dc bias, temperature and tolerance derating must be evaluated; the datasheet example (p12, Equation 1: 1 uF, 0402, 10 V X5R, CBIAS 0.94 uF at 1.8 V dc bias, worst-case TEMPCO 15% and TOL 10%) gives CEFF = 0.719 uF. Nominal 1 uF ceramic is recommended on VIN and VOUT; if more than 1 uF is used on VOUT, the input capacitor must be increased to match. X5R or X7R with a 6.3 V or 10 V rating are the only dielectrics named as recommended (Table 2 footnote p4, p12); Y5V and Z5U are not recommended. p12 also says any good quality ceramic meeting the minimum capacitance and maximum ESR can be used and that most commonly used capacitors can function if ESR is respected, but no other dielectric or bulk type (tantalum, polymer, electrolytic) is named. ESR: Table 2 gives 0.001 to 0.2 ohm while the p12 text says 1 ohm or less; the tighter Table 2 window is listed first."
+    },
+    "switching_freq": null,
+    "topology": "ldo",
+    "vin_range": [
+      {
+        "condition": "Input voltage range, TJ = -40 \u00b0C to +125 \u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 3,
+          "section": "Specifications, Table 1 (Input Voltage Range)"
+        },
+        "max": 5.5,
+        "min": 2.2,
+        "notes": "Table 1 conditions are VIN = (VOUT + 0.4 V) or 2.2 V, whichever is greater; output accuracy rows use VIN = (VOUT + 0.4 V) to 5.5 V, which is 3.7 V to 5.5 V for the 3.3 V option (calculated).",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vout_range": [
+      {
+        "condition": "Fixed output option ADP151AUJZ-3.3-R7",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 23,
+          "section": "Output Voltage Options, Table 9 (ADP151AUJZ-3.3-R7 is listed in the 3.3 V row); ordering entry in Table 8 (p22)"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Nominal fixed output, no adjustment pin. Accuracy (TSOT/LFCSP, VOUT >= 1.8 V): -1% to +1% at IOUT = 10 mA; -2.5% to +1.5% over 100 uA < IOUT < 200 mA, VIN = (VOUT + 0.4 V) to 5.5 V, TJ = -40 \u00b0C to +125 \u00b0C (Table 1, p3).",
+        "typ": 3.3,
+        "unit": "V"
+      }
+    ]
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "regulator": "0.3"
+    }
+  },
+  "source": {
+    "datasheet_date": "2022-03",
+    "datasheet_revision": "Rev. J",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\ADP151.pdf",
+    "manufacturer": "Analog Devices",
+    "mpn": "ADP151AUJZ-3.3-R7",
+    "page_count": 23,
+    "sha256": "sha256:9de3bb3e2302ff62f4c84d8a7733dbe28ac4077ebc85074adce07c210eab4445",
+    "source_url": null
+  }
+}

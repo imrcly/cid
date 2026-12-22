@@ -1,0 +1,6 @@
+Id	Description	Qty	Unit	Designators	P/N	Manufacturer	MPN
+1	Connector, PH receptacle housing, 8 pos, 2.0 mm, 8 pins	1		Display J2 End	455-1189-ND	JST	PHR-8
+2	Connector, SH receptacle housing, 8 pos, 1.0 mm, 8 pins	1		J5 Main Board End	455-1398-ND	JST	SHR-08V-S
+3	Crimp contact, PH, 24-30 AWG	8		Display J2 End	455-1127-1-ND	JST	SPH-002T-P0.5S
+4	Label on cable, CID-J5 DISPLAY	1		J5 Leads			
+5	SH pre-crimped lead, 28 AWG, 150 mm, red	8		J5 Leads	RS 311-6647	JST	SH3-SS5-28150

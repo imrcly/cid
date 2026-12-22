@@ -1,0 +1,2 @@
+# J5 value follows the schematic: the display is the Waveshare 1.9in module.
+value J5 Waveshare 1.9″ ST7789V2

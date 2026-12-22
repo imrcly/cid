@@ -1,0 +1,83 @@
+# CID-J4 KEYPAD: the keypad contact PCB's J4 solder lands to main board J4 (JST SH SM06B-SRSS-TB).
+# Contact PCB end: keypad/board/contact-pcb (contact-pcb.kicad_pcb J4, six 2.0 mm pitch lands on B.Cu):
+#   1 BTN_UP, 2 BTN_DOWN, 3 BTN_SHOT, 4 BTN_ESC, 5 BTN_MENU, 6 GND (silk UP DN SH ES MN G).
+# Board end: J4 nets from main-board.kicad_sch (kicad-cli netlist, wiring/main-board.xml): 1 GND,
+#   2 BTN_DOWN (R19), 3 BTN_MENU (R18), 4 BTN_ESC (R17), 5 BTN_UP (R16), 6 BTN_SHOT (R15); each button line
+#   reaches the MCU through its series resistor.
+# The cable remaps: land 1->5, 2->2, 3->6, 4->4, 5->3, 6->1. The wires cross; both pinouts force it.
+# Length: CAD route 32.8 (GND land) to 42.8 mm (UP land), case/checks/harness-routes/routes.py: down off the
+#   lands, under the bracket's clamp ring, down the right-hand gap beside the board, back into the plug. Cut
+#   80 mm so the lid (which carries the contact PCB) lifts off with J4 still plugged.
+# Wire: 28 AWG PTFE stranded (fits the SSH contact's 0.4-0.8 insulation range).
+connectors:
+  Contact PCB J4 Lands:
+    pincount: 6
+    type: Solder lands, 2.0 mm pitch
+    pinlabels: [BTN_UP, BTN_DOWN, BTN_SHOT, BTN_ESC, BTN_MENU, GND]
+    notes: |-
+      Keypad contact PCB, back side
+      silk UP DN SH ES MN G
+    image:
+      src: resources/contact-pcb-J4-lands.png
+      height: 60
+      caption: Lands seen from the back (land 1 = UP)
+
+  J4 Main Board End:
+    pincount: 6
+    type: SH receptacle housing, 6 pos
+    subtype: 1.0 mm
+    pinlabels: [GND, BTN_DOWN, BTN_MENU, BTN_ESC, BTN_UP, BTN_SHOT]
+    manufacturer: JST
+    mpn: SHR-06V-S
+    pn: 455-1396-ND
+    image:
+      src: resources/SHR-housing-pin1.png
+      height: 110
+      caption: Pin 1 at the triangle
+    notes: Main board J4 (SM06B-SRSS-TB)
+    additional_components:
+      -
+        type: Crimp contact, SH
+        subtype: 28-32 AWG
+        qty: 6
+        manufacturer: JST
+        mpn: SSH-003T-P0.2-H
+        pn: 455-2963-1-ND
+
+  J4 Assembly:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |-
+      CID-J4 KEYPAD
+      Solder the wires to the lands before the
+      contact PCB goes into the lid.
+
+cables:
+  J4 Wires:
+    category: bundle
+    wirecount: 6
+    type: 28 AWG PTFE hook-up wire
+    gauge: 28 AWG
+    length: 80 mm
+    colors: [YE, BU, VT, WH, GN, BK]
+    manufacturer: [Generic, Generic, Generic, Generic, Generic, Generic]
+    mpn: [28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded]
+    pn: [Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF]
+    notes: |-
+      CAD route 43 mm max; 80 mm lets the lid lift off plugged
+    additional_components:
+      -
+        type: Label on cable
+        subtype: CID-J4 KEYPAD
+        qty: 1
+
+connections:
+  -
+    - Contact PCB J4 Lands: [1, 2, 3, 4, 5, 6]
+    - J4 Wires: [1, 2, 3, 4, 5, 6]
+    - J4 Main Board End: [5, 2, 6, 4, 3, 1]
+  -
+    - J4 Assembly  # WireViz 0.4 draws only what a connection set names

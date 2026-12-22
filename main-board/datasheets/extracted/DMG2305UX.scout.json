@@ -1,0 +1,36 @@
+{
+ "mpn": "DMG2305UX",
+ "metadata": {
+  "manufacturer": "Diodes Incorporated",
+  "datasheet_revision": "DS36196 Rev. 8 - 2",
+  "datasheet_date": "July 2021",
+  "page_count": 6,
+  "source_url": "www.diodes.com",
+  "is_family_pdf": false,
+  "family_member_mpns": [
+   "DMG2305UX-7",
+   "DMG2305UX-13"
+  ]
+ },
+ "categories": [
+  "transistor"
+ ],
+ "extraction_pages": {
+  "base": [
+   2
+  ],
+  "pinout": [
+   1,
+   5
+  ],
+  "transistor": [
+   2,
+   3,
+   4
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": null
+ }
+}

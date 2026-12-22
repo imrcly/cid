@@ -1,0 +1,89 @@
+{
+ "mpn": "ADP151AUJZ-3.3-R7",
+ "metadata": {
+  "manufacturer": "Analog Devices",
+  "datasheet_revision": "Rev. J",
+  "datasheet_date": "2022-03",
+  "page_count": 23,
+  "source_url": null,
+  "is_family_pdf": true,
+  "family_member_mpns": [
+   "ADP151ACBZ-1.1-R7",
+   "ADP151ACBZ-1.2-R7",
+   "ADP151ACBZ-1.5-R7",
+   "ADP151ACBZ-1.8-R7",
+   "ADP151ACBZ-2.1-R7",
+   "ADP151ACBZ-2.5-R7",
+   "ADP151ACBZ-2.6-R7",
+   "ADP151ACBZ-2.75-R7",
+   "ADP151ACBZ-2.85-R7",
+   "ADP151ACBZ-2.8-R7",
+   "ADP151ACBZ-3.0-R7",
+   "ADP151ACBZ-3.3-R7",
+   "ADP151ACPZ-1.2-R7",
+   "ADP151ACPZ-1.5-R7",
+   "ADP151ACPZ-1.8-R7",
+   "ADP151ACPZ-2.5-R7",
+   "ADP151ACPZ-2.7-R7",
+   "ADP151ACPZ-2.8-R7",
+   "ADP151ACPZ-3.0-R7",
+   "ADP151ACPZ-3.3-R7",
+   "ADP151AUJZ-1.2-R7",
+   "ADP151AUJZ-1.5-R7",
+   "ADP151AUJZ-1.8-R7",
+   "ADP151AUJZ-2.5-R7",
+   "ADP151AUJZ-2.8-R7",
+   "ADP151AUJZ-2.9-R7",
+   "ADP151AUJZ-3.0-R7",
+   "ADP151AUJZ-3.3-R7",
+   "ADP151WACBZ-1.1-R7",
+   "ADP151WACBZ-1.2-R7",
+   "ADP151WACBZ-1.5-R7",
+   "ADP151WACBZ-1.8-R7",
+   "ADP151WACBZ-2.1-R7",
+   "ADP151WACBZ-2.5-R7",
+   "ADP151WACBZ-2.6-R7",
+   "ADP151WACBZ-2.75-R7",
+   "ADP151WACBZ-2.85-R7",
+   "ADP151WACBZ-2.8-R7",
+   "ADP151WACBZ-3.0-R7",
+   "ADP151WACBZ-3.3-R7",
+   "ADP151WAUJZ-1.2-R7",
+   "ADP151WAUJZ-1.8-R7",
+   "ADP151WAUJZ-2.5-R7",
+   "ADP151WAUJZ-2.9-R7",
+   "ADP151WAUJZ-3.0-R7",
+   "ADP151WAUJZ-3.3-R7"
+  ]
+ },
+ "categories": [
+  "regulator"
+ ],
+ "extraction_pages": {
+  "base": [
+   1,
+   3,
+   4,
+   5,
+   15,
+   21
+  ],
+  "pinout": [
+   1,
+   6
+  ],
+  "regulator": [
+   1,
+   3,
+   4,
+   6,
+   12,
+   13,
+   23
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": null
+ }
+}

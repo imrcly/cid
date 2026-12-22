@@ -1,0 +1,36 @@
+{
+ "mpn": "150060RS75000",
+ "metadata": {
+  "manufacturer": "W\u00fcrth Elektronik",
+  "datasheet_revision": "002.009",
+  "datasheet_date": "2019-02-26",
+  "page_count": 8,
+  "source_url": "www.we-online.com",
+  "is_family_pdf": false,
+  "family_member_mpns": []
+ },
+ "categories": [
+  "diode"
+ ],
+ "extraction_pages": {
+  "base": [
+   1,
+   2,
+   4,
+   6
+  ],
+  "pinout": [
+   1
+  ],
+  "diode": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": null
+ }
+}

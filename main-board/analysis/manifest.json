@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "project": "main-board.kicad_pro",
+  "current": "2026-11-13_1316",
+  "runs": {
+    "2026-11-13_1316": {
+      "source_hashes": {
+        "main-board.kicad_sch": "sha256:a22c3ec9d292d01d80459661040d999185eb5a4d33cc0e1b429dc83d3d74d2bb",
+        "main-board.kicad_pcb": "sha256:b4e03ea3047e4d7b3bccf26d72095356b0dcb3a482cc2f4465ce07b2814c07bb",
+        "schematic.json": "sha256:453027f7ad01792d4e77e929643f8e286f728f21901f874abc61af097f60351d",
+        "pcb.json": "sha256:071d1a14c6323640ebf15145079378cbf7988fbedb9c159f71590474096d4be1"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json",
+        "emc": "emc.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py main-board.kicad_sch"
+      },
+      "generated": "2026-11-13T13:30:12-05:00",
+      "pinned": false
+    }
+  }
+}

@@ -1,0 +1,370 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "BUZZER PIEZO 3V 9X9MM W SMD",
+   "DetailedDescription": "Buzzers Transducer, Externally Driven Piezo 3 V 1mA 4kHz 72dB @ 3V, 10cm Surface Mount Solder Pads"
+  },
+  "Manufacturer": {
+   "Id": 2223,
+   "Name": "Same Sky (Formerly CUI Devices)"
+  },
+  "ManufacturerProductNumber": "CPT-9019A-SMT-TR",
+  "UnitPrice": 1.24,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/CPT-9019A-SMT-TR/19105220",
+  "DatasheetUrl": "https://www.sameskydevices.com/product/resource/digikeypdf/cpt-9019a-smt-tr.pdf",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/6131/CPT-9019A-SMT-TR.jpg",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "2223-CPT-9019A-SMT-TR-ND",
+    "PackageType": {
+     "Id": 1,
+     "Name": "Tape & Reel (TR)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1500,
+      "UnitPrice": 0.5703,
+      "TotalPrice": 855.45
+     },
+     {
+      "BreakQuantity": 3000,
+      "UnitPrice": 0.53119,
+      "TotalPrice": 1593.57
+     },
+     {
+      "BreakQuantity": 4500,
+      "UnitPrice": 0.50986,
+      "TotalPrice": 2294.37
+     },
+     {
+      "BreakQuantity": 7500,
+      "UnitPrice": 0.49025,
+      "TotalPrice": 3676.875
+     },
+     {
+      "BreakQuantity": 15000,
+      "UnitPrice": 0.4625,
+      "TotalPrice": 6937.5
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 2223,
+     "Name": "Same Sky (Formerly CUI Devices)"
+    },
+    "QuantityAvailableforPackageType": 46500,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1500,
+    "StandardPackage": 1500,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "2223-CPT-9019A-SMT-TRCT-ND",
+    "PackageType": {
+     "Id": 2,
+     "Name": "Cut Tape (CT)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 1.31,
+      "TotalPrice": 1.31
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 0.992,
+      "TotalPrice": 9.92
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 0.8912,
+      "TotalPrice": 22.28
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 0.8234,
+      "TotalPrice": 41.17
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 0.762,
+      "TotalPrice": 76.2
+     },
+     {
+      "BreakQuantity": 250,
+      "UnitPrice": 0.68928,
+      "TotalPrice": 172.32
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 0.63992,
+      "TotalPrice": 319.96
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 2223,
+     "Name": "Same Sky (Formerly CUI Devices)"
+    },
+    "QuantityAvailableforPackageType": 46715,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "2223-CPT-9019A-SMT-TRDKR-ND",
+    "PackageType": {
+     "Id": 243,
+     "Name": "Digi-Reel\u00ae"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 1.24,
+      "TotalPrice": 1.24
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 0.935,
+      "TotalPrice": 9.35
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 0.8408,
+      "TotalPrice": 21.02
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 0.7768,
+      "TotalPrice": 38.84
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 0.7189,
+      "TotalPrice": 71.89
+     },
+     {
+      "BreakQuantity": 250,
+      "UnitPrice": 0.65028,
+      "TotalPrice": 162.57
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 0.6037,
+      "TotalPrice": 301.85
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 2223,
+     "Name": "Same Sky (Formerly CUI Devices)"
+    },
+    "QuantityAvailableforPackageType": 46715,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 7.0
+   }
+  ],
+  "QuantityAvailable": 46715,
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": false,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": false,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 1398,
+    "ParameterText": "Driver Circuitry",
+    "ParameterType": "String",
+    "ValueId": "415673",
+    "ValueText": "Transducer, Externally Driven"
+   },
+   {
+    "ParameterId": 474,
+    "ParameterText": "Input Type",
+    "ParameterType": "String",
+    "ValueId": "385538",
+    "ValueText": "Peak-Peak Signal"
+   },
+   {
+    "ParameterId": 2079,
+    "ParameterText": "Voltage - Rated",
+    "ParameterType": "UnitOfMeasure",
+    "ValueId": "3 V",
+    "ValueText": "3 V"
+   },
+   {
+    "ParameterId": 569,
+    "ParameterText": "Voltage Range",
+    "ParameterType": "String",
+    "ValueId": "39829",
+    "ValueText": "1 ~ 25V"
+   },
+   {
+    "ParameterId": 139,
+    "ParameterText": "Frequency",
+    "ParameterType": "String",
+    "ValueId": "227761",
+    "ValueText": "4kHz"
+   },
+   {
+    "ParameterId": 570,
+    "ParameterText": "Technology",
+    "ParameterType": "String",
+    "ValueId": "387291",
+    "ValueText": "Piezo"
+   },
+   {
+    "ParameterId": 538,
+    "ParameterText": "Operating Mode",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 402,
+    "ParameterText": "Duration",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 397,
+    "ParameterText": "Sound Pressure Level (SPL)",
+    "ParameterType": "String",
+    "ValueId": "275486",
+    "ValueText": "72dB @ 3V, 10cm"
+   },
+   {
+    "ParameterId": 449,
+    "ParameterText": "Current - Supply",
+    "ParameterType": "String",
+    "ValueId": "120434",
+    "ValueText": "1mA"
+   },
+   {
+    "ParameterId": 811,
+    "ParameterText": "Port Location",
+    "ParameterType": "String",
+    "ValueId": "413825",
+    "ValueText": "Top"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "212617",
+    "ValueText": "-40\u00b0C ~ 85\u00b0C"
+   },
+   {
+    "ParameterId": 660,
+    "ParameterText": "Approval Agency",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 707,
+    "ParameterText": "Ratings",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 697,
+    "ParameterText": "Ingress Protection",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409393",
+    "ValueText": "Surface Mount"
+   },
+   {
+    "ParameterId": 589,
+    "ParameterText": "Termination",
+    "ParameterType": "String",
+    "ValueId": "405029",
+    "ValueText": "Solder Pads"
+   },
+   {
+    "ParameterId": 46,
+    "ParameterText": "Size / Dimension",
+    "ParameterType": "String",
+    "ValueId": "20120",
+    "ValueText": "0.354\" L x 0.354\" W (9.00mm x 9.00mm)"
+   },
+   {
+    "ParameterId": 1500,
+    "ParameterText": "Height - Seated (Max)",
+    "ParameterType": "String",
+    "ValueId": "8806",
+    "ValueText": "0.083\" (2.10mm)"
+   }
+  ],
+  "BaseProductNumber": {},
+  "Category": {
+   "CategoryId": 10,
+   "ParentId": 0,
+   "Name": "Audio Products",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/100/014/569/MFG_ASE02506MS-LW90-DSM-R_tmb.jpg",
+   "SeoDescription": "The Audio Products category encompasses various types of electroacoustic transducers--devices which change sound energy into an electrical signal and vice-versa. They are grouped according to their basic function, such as changing sound into an electrical signal (microphones), an electrical signal into sound (speakers), or an electric power source into some manner of noise (buzzers, sirens). Also included are related accessories for such products, such as gaskets and mounting harware.",
+   "ChildCategories": [
+    {
+     "CategoryId": 157,
+     "ParentId": 10,
+     "Name": "Alarms, Buzzers, and Sirens",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/003/302/481/CEM-1206S_tmb%2864x64%29.jpg",
+     "SeoDescription": "Alarms, Buzzers, and Sirens are devices that produce an audible signal usually like a steady high-pitched hum that is encased within a molded housing. The characteristics are driver circuitry, input type, voltage rated, voltage range, frequency, technology, operating mode, current supply, and port location. The technology is electromechanical, magnetic, piezo, and piezo (with feedback) with a frequency from multiple, 200Hz to 8kHz.",
+     "ChildCategories": []
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "13",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 27214,
+   "Name": "CPT"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH not applicable",
+   "RohsStatus": "RoHS Compliant",
+   "MoistureSensitivityLevel": "Not Applicable",
+   "ExportControlClassNumber": "EAR99",
+   "HtsusCode": "8531.80.9041"
+  },
+  "OtherNames": [
+   "2223-CPT-9019A-SMT-TRDKR",
+   "2223-CPT-9019A-SMT-TRCT",
+   "2223-CPT-9019A-SMT-TR"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

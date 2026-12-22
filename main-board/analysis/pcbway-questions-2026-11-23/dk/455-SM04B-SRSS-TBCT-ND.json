@@ -1,0 +1,450 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "CONN HEADER SMD R/A 4POS 1MM",
+   "DetailedDescription": "Connector Header Surface Mount, Right Angle 4 position 0.039\" (1.00mm)"
+  },
+  "Manufacturer": {
+   "Id": 455,
+   "Name": "JST Sales America Inc."
+  },
+  "ManufacturerProductNumber": "SM04B-SRSS-TB",
+  "UnitPrice": 0.51,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/jst-sales-america-inc/SM04B-SRSS-TB/926710",
+  "DatasheetUrl": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/826/SM04B-SRSS-TB%28LF%29%28SN%29.jpg",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "455-SM04B-SRSS-TBTR-ND",
+    "PackageType": {
+     "Id": 1,
+     "Name": "Tape & Reel (TR)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 3000,
+      "UnitPrice": 0.28899,
+      "TotalPrice": 866.97
+     },
+     {
+      "BreakQuantity": 6000,
+      "UnitPrice": 0.2752,
+      "TotalPrice": 1651.2
+     },
+     {
+      "BreakQuantity": 9000,
+      "UnitPrice": 0.26744,
+      "TotalPrice": 2406.96
+     },
+     {
+      "BreakQuantity": 15000,
+      "UnitPrice": 0.25798,
+      "TotalPrice": 3869.7
+     },
+     {
+      "BreakQuantity": 21000,
+      "UnitPrice": 0.25193,
+      "TotalPrice": 5290.53
+     },
+     {
+      "BreakQuantity": 30000,
+      "UnitPrice": 0.24567,
+      "TotalPrice": 7370.1
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 455,
+     "Name": "JST Sales America Inc."
+    },
+    "QuantityAvailableforPackageType": 194399,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 3000,
+    "StandardPackage": 3000,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "455-SM04B-SRSS-TBCT-ND",
+    "PackageType": {
+     "Id": 2,
+     "Name": "Cut Tape (CT)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 0.51,
+      "TotalPrice": 0.51
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 0.433,
+      "TotalPrice": 4.33
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 0.3675,
+      "TotalPrice": 36.75
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 0.32796,
+      "TotalPrice": 163.98
+     },
+     {
+      "BreakQuantity": 1000,
+      "UnitPrice": 0.31229,
+      "TotalPrice": 312.29
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 455,
+     "Name": "JST Sales America Inc."
+    },
+    "QuantityAvailableforPackageType": 194489,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "455-SM04B-SRSS-TBDKR-ND",
+    "PackageType": {
+     "Id": 243,
+     "Name": "Digi-Reel\u00ae"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 0.51,
+      "TotalPrice": 0.51
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 0.433,
+      "TotalPrice": 4.33
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 0.3675,
+      "TotalPrice": 36.75
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 0.32796,
+      "TotalPrice": 163.98
+     },
+     {
+      "BreakQuantity": 1000,
+      "UnitPrice": 0.31229,
+      "TotalPrice": 312.29
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 455,
+     "Name": "JST Sales America Inc."
+    },
+    "QuantityAvailableforPackageType": 194489,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 7.0
+   }
+  ],
+  "QuantityAvailable": 194489,
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": false,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": false,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 28,
+    "ParameterText": "Connector Type",
+    "ParameterType": "String",
+    "ValueId": "353507",
+    "ValueText": "Header"
+   },
+   {
+    "ParameterId": 512,
+    "ParameterText": "Contact Type",
+    "ParameterType": "String",
+    "ValueId": "371353",
+    "ValueText": "Male Pin"
+   },
+   {
+    "ParameterId": 1790,
+    "ParameterText": "Pitch - Mating",
+    "ParameterType": "String",
+    "ValueId": "6219",
+    "ValueText": "0.039\" (1.00mm)"
+   },
+   {
+    "ParameterId": 88,
+    "ParameterText": "Number of Positions",
+    "ParameterType": "String",
+    "ValueId": "203167",
+    "ValueText": "4"
+   },
+   {
+    "ParameterId": 90,
+    "ParameterText": "Number of Rows",
+    "ParameterType": "String",
+    "ValueId": "39665",
+    "ValueText": "1"
+   },
+   {
+    "ParameterId": 2024,
+    "ParameterText": "Row Spacing - Mating",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 564,
+    "ParameterText": "Number of Positions Loaded",
+    "ParameterType": "String",
+    "ValueId": "312745",
+    "ValueText": "All"
+   },
+   {
+    "ParameterId": 91,
+    "ParameterText": "Style",
+    "ParameterType": "String",
+    "ValueId": "321623",
+    "ValueText": "Board to Cable/Wire"
+   },
+   {
+    "ParameterId": 2021,
+    "ParameterText": "Shrouding",
+    "ParameterType": "String",
+    "ValueId": "402177",
+    "ValueText": "Shrouded - 4 Wall"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409420",
+    "ValueText": "Surface Mount, Right Angle"
+   },
+   {
+    "ParameterId": 589,
+    "ParameterText": "Termination",
+    "ParameterType": "String",
+    "ValueId": "405002",
+    "ValueText": "Solder"
+   },
+   {
+    "ParameterId": 518,
+    "ParameterText": "Fastening Type",
+    "ParameterType": "String",
+    "ValueId": "390971",
+    "ValueText": "Push-Pull"
+   },
+   {
+    "ParameterId": 2025,
+    "ParameterText": "Contact Length - Mating",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 2012,
+    "ParameterText": "Contact Length - Post",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 2022,
+    "ParameterText": "Overall Contact Length",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 2018,
+    "ParameterText": "Insulation Height",
+    "ParameterType": "String",
+    "ValueId": "10208",
+    "ValueText": "0.114\" (2.90mm)"
+   },
+   {
+    "ParameterId": 2011,
+    "ParameterText": "Contact Shape",
+    "ParameterType": "String",
+    "ValueId": "406666",
+    "ValueText": "Square"
+   },
+   {
+    "ParameterId": 1791,
+    "ParameterText": "Contact Finish - Mating",
+    "ParameterType": "String",
+    "ValueId": "412237",
+    "ValueText": "Tin"
+   },
+   {
+    "ParameterId": 1792,
+    "ParameterText": "Contact Finish Thickness - Mating",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 1795,
+    "ParameterText": "Contact Finish - Post",
+    "ParameterType": "String",
+    "ValueId": "412237",
+    "ValueText": "Tin"
+   },
+   {
+    "ParameterId": 1084,
+    "ParameterText": "Contact Material",
+    "ParameterType": "String",
+    "ValueId": "333922",
+    "ValueText": "Copper Alloy"
+   },
+   {
+    "ParameterId": 2023,
+    "ParameterText": "Insulation Material",
+    "ParameterType": "String",
+    "ValueId": "388351",
+    "ValueText": "Polyamide (PA), Nylon"
+   },
+   {
+    "ParameterId": 5,
+    "ParameterText": "Features",
+    "ParameterType": "String",
+    "ValueId": "405044",
+    "ValueText": "Solder Retention"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "156454",
+    "ValueText": "-25\u00b0C ~ 85\u00b0C"
+   },
+   {
+    "ParameterId": 697,
+    "ParameterText": "Ingress Protection",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 903,
+    "ParameterText": "Material Flammability Rating",
+    "ParameterType": "String",
+    "ValueId": "417627",
+    "ValueText": "UL94 V-0"
+   },
+   {
+    "ParameterId": 1693,
+    "ParameterText": "Insulation Color",
+    "ParameterType": "String",
+    "ValueId": "378855",
+    "ValueText": "Natural"
+   },
+   {
+    "ParameterId": 66,
+    "ParameterText": "Current Rating (Amps)",
+    "ParameterType": "String",
+    "ValueId": "119750",
+    "ValueText": "1A"
+   },
+   {
+    "ParameterId": 63,
+    "ParameterText": "Voltage Rating",
+    "ParameterType": "String",
+    "ValueId": "238738",
+    "ValueText": "50V"
+   }
+  ],
+  "BaseProductNumber": {
+   "Id": 581017,
+   "Name": "SM04B-SR"
+  },
+  "Category": {
+   "CategoryId": 20,
+   "ParentId": 0,
+   "Name": "Connectors, Interconnects",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/002/279/043/204507-1_tmb%2864x64%29.jpg",
+   "SeoDescription": "Connector and interconnect products facilitate the joining of electrical or fiber optic conductors & cables. An enormous variety of styles are available, to accommodate most any application; banana plugs for lab equipment, coaxial connectors for RF, modular plugs for network and phone systems, spade and ring terminals for connecting discrete wires to terminal blocks, terminal blocks, sockets for transistors and integrated circuits, standard AC power connectors, headphone plugs and jacks, high-voltage connectors, USB connectors, and many, many more.",
+   "ChildCategories": [
+    {
+     "CategoryId": 2027,
+     "ParentId": 20,
+     "Name": "Rectangular Connectors",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/002/244/550/C-Grid-III-90131%282-POS%29tin_tmb%2864x64%29.jpg",
+     "SeoDescription": "Rectangular Connectors include a wide variety of connector solutions for power, data, and signal applications. As the name implies, they are rectangular in shape and can provide ease to the design process. Many of the most commonly found connectors and connector accessories fall into this category.",
+     "ChildCategories": [
+      {
+       "CategoryId": 314,
+       "ParentId": 2027,
+       "Name": "Headers, Male Pins",
+       "ProductCount": 0,
+       "NewProductCount": 0,
+       "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/300/507/986/45212-600230_tmb.jpg",
+       "SeoDescription": "This type of header contains male pins within a plastic base and is meant to be mated with a rectangular cable connector or a female socket header for board-to-board connection. These come in a variety of position and pitch options, with some having a breakaway option to manually change position count with ease. Some are shrouded with 1 to 4 walls or unshrouded. Mounting types include panel mount, board edge, stacking, surface mount, and through-hole.",
+       "ChildCategories": []
+      }
+     ]
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "16",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 86050,
+   "Name": "SH/SR"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH Unknown",
+   "RohsStatus": "ROHS3 Compliant",
+   "MoistureSensitivityLevel": "1  (Unlimited)",
+   "ExportControlClassNumber": "EAR99",
+   "HtsusCode": "8536.69.4040"
+  },
+  "OtherNames": [
+   "455-1804-2-ND",
+   "455-1804-1-ND",
+   "SM04BSRSSTB",
+   "SM04BSRSSTBLFSNP",
+   "455-1804-6-ND",
+   "SM04B-SRSS-TB(LF)(SN)",
+   "455-SM04B-SRSS-TBDKR",
+   "455-SM04B-SRSS-TBTR",
+   "SM04B-SRSS-TB(LF)(SN)(P)",
+   "(G)SM04B-SRSS-TB(LF)(SN)(P)",
+   "455-1804-6",
+   "455-1804-2",
+   "455-1804-1",
+   "455-SM04B-SRSS-TBCT"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

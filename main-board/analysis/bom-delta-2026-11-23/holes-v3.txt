@@ -1,0 +1,6 @@
+160 holes on the board, by size:
+  0.250 mm  PTH    x 5
+  0.250 mm  via    x 146
+  0.650 mm  PTH    x 5
+  2.700 mm  NPTH   x 4
+under 0.2 mm: 0

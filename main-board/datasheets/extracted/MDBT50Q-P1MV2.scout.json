@@ -1,0 +1,72 @@
+{
+ "mpn": "MDBT50Q-P1MV2",
+ "metadata": {
+  "manufacturer": "Raytac Corporation",
+  "datasheet_revision": "L",
+  "datasheet_date": "2023-05-24",
+  "page_count": 73,
+  "source_url": null,
+  "is_family_pdf": true,
+  "family_member_mpns": [
+   "MDBT50Q-1MV2",
+   "MDBT50Q-P1MV2"
+  ]
+ },
+ "categories": [
+  "mcu"
+ ],
+ "extraction_pages": {
+  "base": [
+   1,
+   8,
+   10,
+   19,
+   23,
+   47,
+   62,
+   63
+  ],
+  "pinout": [
+   8,
+   14,
+   15,
+   16,
+   17,
+   35,
+   36,
+   38,
+   40,
+   42,
+   44,
+   46
+  ],
+  "mcu": [
+   4,
+   5,
+   6,
+   8,
+   10,
+   14,
+   15,
+   16,
+   17,
+   23,
+   29,
+   30,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   44,
+   46
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": null
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:19:12Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "SMT mono-color chip LED, waterclear lens (WL-SMCW)",
+  "description": "Red AlInGaP chip LED, waterclear lens, 0603; 250 mcd typ. at 20 mA",
+  "package": {
+   "code": "0603",
+   "pin_count": 2,
+   "pitch_mm": null,
+   "body_mm": {
+    "length": 1.6,
+    "width": 0.8,
+    "height": 0.7
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 1,
+    "section": "Dimensions [mm] (1,6 / 0,8 / 0,7 \u00b10,1; two pads, 1 and 2); Size/Type 0603 in title block",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "absolute_max": {
+   "PDiss_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.072,
+     "unit": "W",
+     "condition": "TA=25\u00b0C",
+     "notes": "Power Dissipation PDiss (72 mW)",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IF_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.03,
+     "unit": "A",
+     "condition": "TA=25\u00b0C",
+     "notes": "Continuous Forward Current IF (30 mA)",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.0143,
+     "unit": "A",
+     "condition": "TA=85\u00b0C (derated)",
+     "notes": "Derating Curve: 30 mA up to TA=50\u00b0C, then linear derating to about 14.3 mA at TA=85\u00b0C, 0 mA above 85\u00b0C. Approximate value read from the graph's vector coordinates.",
+     "evidence": {
+      "page": 4,
+      "section": "Derating Curve",
+      "confidence": "medium",
+      "method": "curve"
+     }
+    }
+   ],
+   "IF_peak_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.1,
+     "unit": "A",
+     "condition": "duty/ 10 @ 1 kHz, TA=25\u00b0C",
+     "notes": "Peak Forward Current IF Peak (100 mA); test condition printed as 'duty/ 10 @ 1 kHz'",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VREV_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 5,
+     "unit": "V",
+     "condition": "TA=25\u00b0C",
+     "notes": "Reverse Voltage VREV (5 V)",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Vesd_HBM": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 2000,
+     "unit": "V",
+     "condition": "TA=25\u00b0C",
+     "notes": "ESD Threshold/ Human Body Model VESD HBM (2000 V)",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 95,
+     "unit": "\u00b0C",
+     "condition": "TA=25\u00b0C",
+     "notes": "Junction Temperature TJ (95 \u00b0C)",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": "Storage Conditions (for single parts)",
+     "notes": "printed '-40 up to +85 \u00b0C'",
+     "evidence": {
+      "page": 1,
+      "section": "General Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 40,
+     "unit": "\u00b0C",
+     "condition": "Storage Conditions (in original packaging)",
+     "notes": "printed '< 40 \u00b0C ; < 90 % RH'",
+     "evidence": {
+      "page": 1,
+      "section": "General Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Storage_RH_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 90,
+     "unit": "%",
+     "condition": "Storage Conditions (in original packaging), < 40 \u00b0C",
+     "notes": "printed '< 40 \u00b0C ; < 90 % RH'",
+     "evidence": {
+      "page": 1,
+      "section": "General Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tpeak_reflow": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 260,
+     "unit": "\u00b0C",
+     "condition": "PB-Free assembly, package thickness < 1.6 mm (260 \u00b0C in all three volume classes); time within 5 \u00b0C of actual peak max. 10 s; applied cycles 2 max.",
+     "notes": "Package Classification Reflow Temperature table row selected by the part's 0,7 mm thickness (page 1 Dimensions); refer to IPC/ JEDEC J-STD-020E as printed",
+     "evidence": {
+      "page": 6,
+      "section": "Package Classification Reflow Temperature",
+      "confidence": "high",
+      "method": "derived"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "TA": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": "Operating Temperature",
+     "notes": "printed '-40 up to +85 \u00b0C'",
+     "evidence": {
+      "page": 1,
+      "section": "General Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "esd": {
+   "HBM": [
+    {
+     "min": null,
+     "typ": 2000,
+     "max": null,
+     "unit": "V",
+     "condition": "ESD Threshold/ Human Body Model",
+     "notes": "Listed in the Absolute Maximum Ratings table as VESD HBM",
+     "evidence": {
+      "page": 1,
+      "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": {
+   "msl": 3,
+   "peak_reflow_c": null,
+   "evidence": {
+    "page": 1,
+    "section": "General Information",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "compliance": [
+   {
+    "mark": "RoHS",
+    "rating": "Compliant [ 2011/65/EU&2015/863 ]",
+    "evidence": {
+     "page": 2,
+     "section": "Certification",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "REACh",
+    "rating": "Conform or declared [ (EC)1907/2006 ]",
+    "evidence": {
+     "page": 2,
+     "section": "Certification",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "Halogen Free",
+    "rating": "Conform [ IEC 61249-2-21 ]",
+    "evidence": {
+     "page": 2,
+     "section": "Certification",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "Halogen Free",
+    "rating": "Conform [ JEDEC JS709B ]",
+    "evidence": {
+     "page": 2,
+     "section": "Certification",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "task_id": "regulator",
+ "schema_version": "0.3",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "topology": "ldo",
+  "vin_range": [
+   {
+    "min": 2.5,
+    "typ": null,
+    "max": 6.0,
+    "unit": "V",
+    "condition": "Recommended operating supply voltage",
+    "notes": "Family-wide table (all AP2112 output options). For the 3.3 V option the electrical characteristics are tested at VIN = 4.3 V (p.8) and the output only regulates while VIN exceeds VOUT plus dropout.",
+    "evidence": {
+     "page": 3,
+     "section": "Recommended Operating Conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "vout_range": [
+   {
+    "min": 3.2505,
+    "typ": 3.3,
+    "max": 3.3495,
+    "unit": "V",
+    "condition": "VIN = 4.3 V, 1 mA <= IOUT <= 30 mA, typical TA = +25 \u00b0C",
+    "notes": "Fixed 3.3 V option (AP2112K-3.3TRG1, Ordering Information p.12). The table prints min/max as 'VOUT*98.5%' and 'VOUT*101.5%' (+/-1.5% accuracy); resolved with VOUT = 3.3 V to 3.2505 V and 3.3495 V. typ 3.3 V is printed directly.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "calculated"
+    }
+   }
+  ],
+  "iout_max": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 0.6,
+    "unit": "A",
+    "condition": "Guaranteed output current: IOUT(MAX) min 600 mA at VIN = 4.3 V, VOUT = 3.251 V to 3.350 V, typical TA = +25 \u00b0C",
+    "notes": "The table prints 600 mA in the Min column of IOUT(MAX), and the Description (p.1) says 'guaranteed 600mA (min.) continuous load current'. Stored as max = rated continuous output current; a unit may deliver more but that is not guaranteed. Short-circuit foldback limit is 50 mA typ at VOUT = 0 V (ISHORT).",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "reference_voltage": null,
+  "feedback_pin": null,
+  "compensation_pin": null,
+  "enable_pin": "3",
+  "power_good_pin": null,
+  "cin_min": [
+   {
+    "min": 1e-06,
+    "typ": null,
+    "max": null,
+    "unit": "F",
+    "condition": "CIN = 1 uF in the typical application circuit; X7R or X5R dielectric recommended if ceramic",
+    "notes": "The datasheet gives 1.0 uF as the input capacitor value but does not state a minimum; stored as min because smaller values are not characterized.",
+    "evidence": {
+     "page": 2,
+     "section": "Typical Applications Circuit (Note 4)",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   }
+  ],
+  "cout_min": [
+   {
+    "min": 1e-06,
+    "typ": null,
+    "max": null,
+    "unit": "F",
+    "condition": "COUT = 1 uF; Features: 'Stable with 1.0uF Flexible Cap: Ceramic, Tantalum and Aluminum Electrolytic'",
+    "notes": "The datasheet states stability with 1.0 uF and uses COUT = 1 uF in the typical application circuit and every electrical-characteristics table, but does not state a minimum; stored as min because smaller values are not characterized.",
+    "evidence": {
+     "page": 1,
+     "section": "Features",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   }
+  ],
+  "inductor_range": null,
+  "switching_freq": null,
+  "dropout": [
+   {
+    "min": null,
+    "typ": 0.25,
+    "max": 0.4,
+    "unit": "V",
+    "condition": "IOUT = 600 mA (rated load), typical TA = +25 \u00b0C",
+    "notes": "Table prints 250 mV typ / 400 mV max. Features (p.1): 'Low Dropout Voltage (3.3V): 250mV (Typ.) @IOUT = 600mA'.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": 0.125,
+    "max": 0.2,
+    "unit": "V",
+    "condition": "IOUT = 300 mA, typical TA = +25 \u00b0C",
+    "notes": "Table prints 125 mV typ / 200 mV max.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": 0.005,
+    "max": 0.008,
+    "unit": "V",
+    "condition": "IOUT = 10 mA, typical TA = +25 \u00b0C",
+    "notes": "Table prints 5 mV typ / 8 mV max.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "psrr": [
+   {
+    "min": null,
+    "typ": 65,
+    "max": null,
+    "unit": "dB",
+    "condition": "f = 100 Hz, ripple 0.5 Vp-p, VIN = 4.3 V, IOUT = 100 mA",
+    "notes": "Table prints 65 (dB of rejection); Features (p.1) writes it as -65 dB.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": 65,
+    "max": null,
+    "unit": "dB",
+    "condition": "f = 1 kHz, ripple 0.5 Vp-p, VIN = 4.3 V, IOUT = 100 mA",
+    "notes": null,
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "line_regulation": [
+   {
+    "min": -0.1,
+    "typ": 0.02,
+    "max": 0.1,
+    "unit": "%",
+    "condition": "4.3 V <= VIN <= 6 V, IOUT = 30 mA",
+    "notes": "Datasheet unit is %/V, i.e. (dVOUT/VOUT)/dVIN: percent change of VOUT per volt of VIN. The schema unit list has no per-volt unit, so the numbers are stored as printed with unit '%'.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "load_regulation": [
+   {
+    "min": -1,
+    "typ": 0.2,
+    "max": 1,
+    "unit": "%",
+    "condition": "VIN = 4.3 V, 1 mA <= IOUT <= 600 mA",
+    "notes": "Datasheet unit is %/A, i.e. (dVOUT/VOUT)/dIOUT: percent change of VOUT per amp of load current. The schema unit list has no per-amp unit, so the numbers are stored as printed with unit '%'.",
+    "evidence": {
+     "page": 8,
+     "section": "AP2112-3.3 Electrical Characteristics",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "stability_conditions": {
+   "cap_types_allowed": [
+    "ceramic_x5r",
+    "ceramic_x7r",
+    "tantalum",
+    "electrolytic"
+   ],
+   "esr_range": null,
+   "notes": "Features (p.1): 'Stable with 1.0uF Flexible Cap: Ceramic, Tantalum and Aluminum Electrolytic' (aluminum electrolytic mapped to 'electrolytic'). Note 4 (p.2) recommends X7R or X5R dielectric when a 1.0 uF ceramic capacitor is used as input/output capacitor, so only those two ceramic classes are listed; C0G, X7S and other ceramic classes are not addressed by the datasheet. No ESR range and no minimum/maximum output capacitance is published, only the 1.0 uF value.",
+   "evidence": {
+    "page": 1,
+    "section": "Features",
+    "confidence": "medium",
+    "method": "prose"
+   }
+  },
+  "sequencing": null
+ }
+}

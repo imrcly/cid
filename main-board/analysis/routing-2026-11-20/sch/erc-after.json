@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-20T15:22:44",
+    "ignored_checks": [
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade/fb7ae7cd-3d56-4108-9556-b656b248c99c",
+            "violations": []
+        },
+        {
+            "path": "/Sensor Cluster/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade/bc3263e8-4732-43ee-9d16-37b5d3c7317e",
+            "violations": []
+        },
+        {
+            "path": "/MCU/",
+            "uuid_path": "/0afaf3c8-861a-48ea-8f3c-0d9266635ade/826126c6-3aac-4c89-8df5-175d94d2b3a7",
+            "violations": []
+        }
+    ],
+    "source": "main-board.kicad_sch"
+}

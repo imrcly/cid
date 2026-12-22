@@ -1,0 +1,24 @@
+display switch-on (U1/U2 need 2.80 V)
+  gate-source     0 nF: nominal 3.13 V, worst case 2.90 V, peak 11.9 A
+  gate-source    10 nF: nominal 3.13 V, worst case 2.91 V, peak 3.0 A
+  gate-source    47 nF: nominal 3.15 V, worst case 2.94 V, peak 1.2 A
+  gate-source   100 nF: nominal 3.17 V, worst case 2.99 V, peak 0.8 A
+  with R28 changed from 1 k to 10 k
+  gate-source     0 nF: worst case 2.91 V, peak 2.36 A
+  gate-source    10 nF: worst case 2.99 V, peak 0.67 A
+  gate-source    47 nF: worst case 3.15 V, peak 0.29 A
+  gate-source   100 nF: worst case 3.20 V, peak 0.18 A
+  switch-off with 100 nF: gate below threshold after 2.7 ms (display.cpp OFF_MS)
+hot plug (U4 VBUS abs max 5.8 V; U10 EN2, half of VBUS through R31/R32, abs max 7 V; U10 IN 28 V)
+  0.3 m lead, 5.25 V, C10 1.1 uF, C9 2.58 uF: VBUS 7.17 V (7.70 V without U5), EN2 3.58 V, U4 pin 5.25 V
+  0.3 m lead, 5.25 V, C10 0.5 uF, C9 2.30 uF: VBUS 6.99 V (7.64 V without U5), EN2 3.50 V, U4 pin 5.25 V
+  0.3 m lead, 5.50 V, C10 1.1 uF, C9 2.58 uF: VBUS 7.38 V (8.07 V without U5), EN2 3.69 V, U4 pin 5.50 V
+  0.3 m lead, 5.50 V, C10 0.5 uF, C9 2.30 uF: VBUS 7.18 V (8.00 V without U5), EN2 3.59 V, U4 pin 5.50 V
+  1 m cable, 5.25 V, C10 1.1 uF, C9 2.58 uF: VBUS 6.43 V (6.63 V without U5), EN2 3.21 V, U4 pin 5.25 V
+  1 m cable, 5.25 V, C10 0.5 uF, C9 2.30 uF: VBUS 6.32 V (6.50 V without U5), EN2 3.16 V, U4 pin 5.25 V
+  1 m cable, 5.50 V, C10 1.1 uF, C9 2.58 uF: VBUS 6.59 V (6.95 V without U5), EN2 3.30 V, U4 pin 5.50 V
+  1 m cable, 5.50 V, C10 0.5 uF, C9 2.30 uF: VBUS 6.46 V (6.81 V without U5), EN2 3.23 V, U4 pin 5.50 V
+  2 m cable, 5.25 V, C10 1.1 uF, C9 2.58 uF: VBUS 6.08 V (6.08 V without U5), EN2 3.04 V, U4 pin 5.25 V
+  2 m cable, 5.25 V, C10 0.5 uF, C9 2.30 uF: VBUS 5.88 V (5.88 V without U5), EN2 2.94 V, U4 pin 5.25 V
+  2 m cable, 5.50 V, C10 1.1 uF, C9 2.58 uF: VBUS 6.26 V (6.37 V without U5), EN2 3.13 V, U4 pin 5.50 V
+  2 m cable, 5.50 V, C10 0.5 uF, C9 2.30 uF: VBUS 6.14 V (6.16 V without U5), EN2 3.07 V, U4 pin 5.50 V

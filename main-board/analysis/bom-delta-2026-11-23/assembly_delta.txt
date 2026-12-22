@@ -1,0 +1,3 @@
+PCBWay package: 80 refs; current board: 81 refs
+CHANGED  J5    value: 'Waveshare 1.69″ ST7789V2' -> 'Waveshare 1.9″ ST7789V2'
+ADDED    R30   27 | R_0402_1005Metric | MPN RC0402FR-0727RL | (108.420, -110.520) rot 90 top

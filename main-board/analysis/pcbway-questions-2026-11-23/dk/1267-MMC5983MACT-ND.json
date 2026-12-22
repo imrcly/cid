@@ -1,0 +1,353 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "SEN MR I2C/SPI 16-LGA",
+   "DetailedDescription": "Magnetoresistive Sensor X, Y, Z Axis 16-LGA (3x3)"
+  },
+  "Manufacturer": {
+   "Id": 1267,
+   "Name": "Memsic Inc."
+  },
+  "ManufacturerProductNumber": "MMC5983MA",
+  "UnitPrice": 3.32,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/memsic-inc/MMC5983MA/10452795",
+  "DatasheetUrl": "//mm.digikey.com/Volume0/opasdata/d220001/medias/docus/333/MMC5983MA_RevA_4-3-19.pdf",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/6154/1267%7E16LGA-1-3X3%7E%7E16.jpg",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "1267-MMC5983MATR-ND",
+    "PackageType": {
+     "Id": 1,
+     "Name": "Tape & Reel (TR)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 5000,
+      "UnitPrice": 2.04426,
+      "TotalPrice": 10221.3
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 1267,
+     "Name": "Memsic Inc."
+    },
+    "QuantityAvailableforPackageType": 30000,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 5000,
+    "StandardPackage": 5000,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "1267-MMC5983MACT-ND",
+    "PackageType": {
+     "Id": 2,
+     "Name": "Cut Tape (CT)"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 3.32,
+      "TotalPrice": 3.32
+     },
+     {
+      "BreakQuantity": 5,
+      "UnitPrice": 2.962,
+      "TotalPrice": 14.81
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 2.829,
+      "TotalPrice": 28.29
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 2.6716,
+      "TotalPrice": 66.79
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 2.564,
+      "TotalPrice": 128.2
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 2.4653,
+      "TotalPrice": 246.53
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 2.26692,
+      "TotalPrice": 1133.46
+     },
+     {
+      "BreakQuantity": 1000,
+      "UnitPrice": 2.19306,
+      "TotalPrice": 2193.06
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 1267,
+     "Name": "Memsic Inc."
+    },
+    "QuantityAvailableforPackageType": 40073,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   },
+   {
+    "DigiKeyProductNumber": "1267-MMC5983MADKR-ND",
+    "PackageType": {
+     "Id": 243,
+     "Name": "Digi-Reel\u00ae"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 3.32,
+      "TotalPrice": 3.32
+     },
+     {
+      "BreakQuantity": 5,
+      "UnitPrice": 2.962,
+      "TotalPrice": 14.81
+     },
+     {
+      "BreakQuantity": 10,
+      "UnitPrice": 2.829,
+      "TotalPrice": 28.29
+     },
+     {
+      "BreakQuantity": 25,
+      "UnitPrice": 2.6716,
+      "TotalPrice": 66.79
+     },
+     {
+      "BreakQuantity": 50,
+      "UnitPrice": 2.564,
+      "TotalPrice": 128.2
+     },
+     {
+      "BreakQuantity": 100,
+      "UnitPrice": 2.4653,
+      "TotalPrice": 246.53
+     },
+     {
+      "BreakQuantity": 500,
+      "UnitPrice": 2.26692,
+      "TotalPrice": 1133.46
+     },
+     {
+      "BreakQuantity": 1000,
+      "UnitPrice": 2.19306,
+      "TotalPrice": 2193.06
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": false,
+    "TariffActive": true,
+    "Supplier": {
+     "Id": 1267,
+     "Name": "Memsic Inc."
+    },
+    "QuantityAvailableforPackageType": 40073,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 7.0
+   }
+  ],
+  "QuantityAvailable": 40073,
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": false,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": false,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 570,
+    "ParameterText": "Technology",
+    "ParameterType": "String",
+    "ValueId": "370989",
+    "ValueText": "Magnetoresistive"
+   },
+   {
+    "ParameterId": 216,
+    "ParameterText": "Axis",
+    "ParameterType": "String",
+    "ValueId": "422301",
+    "ValueText": "X, Y, Z"
+   },
+   {
+    "ParameterId": 41,
+    "ParameterText": "Output Type",
+    "ParameterType": "String",
+    "ValueId": "752314",
+    "ValueText": "I2C, SPI"
+   },
+   {
+    "ParameterId": 1030,
+    "ParameterText": "Sensing Range",
+    "ParameterType": "String",
+    "ValueId": "1097",
+    "ValueText": "\u00b10.8mT"
+   },
+   {
+    "ParameterId": 276,
+    "ParameterText": "Voltage - Supply",
+    "ParameterType": "String",
+    "ValueId": "136260",
+    "ValueText": "2.8V ~ 3.5V"
+   },
+   {
+    "ParameterId": 1121,
+    "ParameterText": "Current - Supply (Max)",
+    "ParameterType": "String",
+    "ValueId": "221132",
+    "ValueText": "450\u00b5A"
+   },
+   {
+    "ParameterId": 1120,
+    "ParameterText": "Current - Output (Max)",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 688,
+    "ParameterText": "Resolution",
+    "ParameterType": "String",
+    "ValueId": "112809",
+    "ValueText": "18 b"
+   },
+   {
+    "ParameterId": 398,
+    "ParameterText": "Bandwidth",
+    "ParameterType": "String",
+    "ValueId": "120334",
+    "ValueText": "1kHz"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "212434",
+    "ValueText": "-40\u00b0C ~ 105\u00b0C"
+   },
+   {
+    "ParameterId": 1977,
+    "ParameterText": "Grade",
+    "ParameterType": "String",
+    "ValueId": "316912",
+    "ValueText": "Automotive"
+   },
+   {
+    "ParameterId": 2700,
+    "ParameterText": "Qualification",
+    "ParameterType": "String",
+    "ValueId": "312102",
+    "ValueText": "AEC-Q100"
+   },
+   {
+    "ParameterId": 5,
+    "ParameterText": "Features",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 1291,
+    "ParameterText": "Supplier Device Package",
+    "ParameterType": "String",
+    "ValueId": "108088",
+    "ValueText": "16-LGA (3x3)"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409393",
+    "ValueText": "Surface Mount"
+   },
+   {
+    "ParameterId": 16,
+    "ParameterText": "Package / Case",
+    "ParameterType": "String",
+    "ValueId": "108819",
+    "ValueText": "16-VFLGA"
+   }
+  ],
+  "BaseProductNumber": {
+   "Id": 325734,
+   "Name": "MMC5983"
+  },
+  "Category": {
+   "CategoryId": 25,
+   "ParentId": 0,
+   "Name": "Sensors, Transducers",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/003/103/177/MFG_TE-M32Mx-A11x_side_tmb%2864x64%29.jpg",
+   "SeoDescription": "Sensor and transducer products facilitate the measurement or detection of physical processes and phenomena, often though not always by transforming them into an electrical signal of some format. Among others, products are available for the measurement of color, fluid level or flow, gas concentration, image detection, magnetic field, linear acceleration or rotation, vibration, light intensity, object presence, distance, temperature, mechanical strain, and others.",
+   "ChildCategories": [
+    {
+     "CategoryId": 2068,
+     "ParentId": 25,
+     "Name": "Magnetic Sensors",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/300/344/106/59150-SPST-NO%20SERIES_tmb.jpg",
+     "SeoDescription": "Magnetic Sensors are used to detect and respond to a magnetic field generated by a magnet or current. Types include compass modules, magnetic field modules, linear ICs, compass ICs, position modules, proximity modules, speed modules, solid state switches, and more.",
+     "ChildCategories": [
+      {
+       "CategoryId": 554,
+       "ParentId": 2068,
+       "Name": "Linear, Compass (ICs)",
+       "ProductCount": 0,
+       "NewProductCount": 0,
+       "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/100/954/264/296_TO-92-3_tmb.jpg",
+       "SeoDescription": "Products in this family are designed to measure the strength of a magnetic field as a variable quantity, as contrasted with similar products that simply detect the presence of a magnetic field having a strength in excess of some limiting value. A common application involves the measurement of the earth's magnetic field for direction finding purposes in a manner similar to a traditional compass, and some devices designed to allow measurements to be directly read in terms of physical orientation relative to a magnetic field are available.",
+       "ChildCategories": []
+      }
+     ]
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "8",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 818,
+   "Name": "-"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH Unaffected",
+   "RohsStatus": "ROHS3 Compliant",
+   "MoistureSensitivityLevel": "3  (168 Hours)",
+   "ExportControlClassNumber": "EAR99",
+   "HtsusCode": "8542.39.0070"
+  },
+  "OtherNames": [
+   "1267-MMC5983MACT",
+   "1267-MMC5983MATR",
+   "1267-MMC5983MADKR"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

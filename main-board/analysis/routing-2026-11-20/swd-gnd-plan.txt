@@ -1,0 +1,7 @@
+# In2 GND under the whole SWD bundle (SWDIO, SWDCLK, SWRST) from U4 to J2, so none of them runs along a plane edge;
+# it replaces the first SWDCLK-only strip and overlaps the DISP_SCK strip above U4 (priority 3: overlapping zones
+# need distinct priorities). Its edges keep EN, LASER_TX and LASER_PWREN over the +3V3 plane.
+# Applied with Nuke_You led_controller9 checks/routing-review/apply_plan.py.
+
+delzone SWD_return
+zone In2.Cu GND 3 SWD_return 104.75,109.7 109.0,109.7 109.0,110.7 108.2,110.7 108.2,123.51 107.7,124.01 107.7,126.34 107.19,126.85 102.85,126.85 102.85,124.87 104.75,122.97

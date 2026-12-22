@@ -1,0 +1,80 @@
+# CID-J3 LASER: main board J3 (JST SH SM05B-SRSS-TB) to the JRT M88B laser rangefinder's solder pads.
+# Board end: J3 nets from main-board.kicad_sch (kicad-cli netlist, wiring/main-board.xml): 1 LASER_PWREN,
+#   2 LASER_TX (the MCU's TX, through R26), 3 LASER_RX (the MCU's RX), 4 +3V3_LASER, 5 GND.
+# Module end: M88x user manual (reference/jrt-m88x-series-user-manual.pdf, table 4-1): 1 PWREN, 2 TXD, 3 RXD,
+#   4/6/7 VCC, 5 GND; wires solder to the module's on-board pads (manual 4.1.1). One wire to pad 4 feeds VCC.
+# The cable crosses TX and RX: J3.2 (MCU TX) -> module 3 (RXD), J3.3 (MCU RX) -> module 2 (TXD).
+# Length: CAD route from the farthest pad to the back of the SHR plug (case/checks/harness-routes/routes.py):
+#   40.7 mm with the pad row on the module's low-X half, 51.5 mm on the high-X half (the manual's fig. 3-1 and
+#   fig. 4 views disagree on which half; the STEP carries no pads). Cut 75 mm: 23.5 mm over the longer route.
+# Wire: 28 AWG PTFE stranded (fits the SSH contact's 0.4-0.8 insulation range).
+connectors:
+  J3 Main Board End:
+    pincount: 5
+    type: SH receptacle housing, 5 pos
+    subtype: 1.0 mm
+    pinlabels: [LASER_PWREN, LASER_TX, LASER_RX, +3V3_LASER, GND]
+    manufacturer: JST
+    mpn: SHR-05V-S
+    pn: 455-1395-ND
+    image:
+      src: resources/SHR-housing-pin1.png
+      height: 110
+      caption: Pin 1 at the triangle
+    notes: Main board J3 (SM05B-SRSS-TB)
+    additional_components:
+      -
+        type: Crimp contact, SH
+        subtype: 28-32 AWG
+        qty: 5
+        manufacturer: JST
+        mpn: SSH-003T-P0.2-H
+        pn: 455-2963-1-ND
+
+  M88B Pads:
+    pincount: 5
+    type: Solder pads on the module
+    pinlabels: [PWREN, TXD, RXD, VCC, GND]
+    manufacturer: Chengdu JRT
+    mpn: M88B
+    notes: |-
+      Laser rangefinder module
+      VCC = pads 4/6/7, wire to pad 4
+
+  J3 Assembly:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |-
+      CID-J3 LASER
+      TX and RX cross in the cable.
+
+cables:
+  J3 Wires:
+    category: bundle
+    wirecount: 5
+    type: 28 AWG PTFE hook-up wire
+    gauge: 28 AWG
+    length: 75 mm
+    colors: [GN, BU, WH, OG, BK]
+    manufacturer: [Generic, Generic, Generic, Generic, Generic]
+    mpn: [28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded, 28 AWG PTFE stranded]
+    pn: [Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF, Amazon B072BCYZQF]
+    notes: |-
+      CAD route 52 mm max + strip, crimp, slack
+      +3V3_LASER up to 300 mA (M88 manual)
+    additional_components:
+      -
+        type: Label on cable
+        subtype: CID-J3 LASER
+        qty: 1
+
+connections:
+  -
+    - J3 Main Board End: [1, 2, 3, 4, 5]
+    - J3 Wires: [1, 2, 3, 4, 5]
+    - M88B Pads: [1, 3, 2, 4, 5]
+  -
+    - J3 Assembly  # WireViz 0.4 draws only what a connection set names

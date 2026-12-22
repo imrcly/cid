@@ -1,0 +1,110 @@
+{
+ "task_id": "mcu",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:58Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "core_family": "cortex_m4f",
+  "core_speed_max": 64000000,
+  "flash_size": 1048576,
+  "ram_size": 262144,
+  "eeprom_size": 0,
+  "pin_count": 73,
+  "gpio_count": 48,
+  "nvic_priorities": 8,
+  "vdd_range": [
+   {
+    "min": 1.7,
+    "typ": 3.0,
+    "max": 3.6,
+    "unit": "V",
+    "condition": "Normal voltage mode: supply connected to both VDD and VDDH pins (VDD pin shorted to VDDH pin)",
+    "notes": "VDD must be at least 1.75 V during power-on reset (VDD,POR). Typ is the datasheet Nom. value. Same values in Table 100 on p971.",
+    "evidence": {
+     "page": 155,
+     "section": "5.3.8.1 Regulator operating conditions",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": 2.5,
+    "typ": 3.7,
+    "max": 5.5,
+    "unit": "V",
+    "condition": "High voltage mode: supply connected to the VDDH pin only, VDD pin not connected to any voltage supply",
+    "notes": "In this mode REG0 regulates VDDH down to the VDD pin. The REG0 output is set by UICR.REGOUT0 (1.8, 2.1, 2.4, 2.7, 3.0 or 3.3 V; DEFAULT = 1.8 V, which is the value with the register at its 0xFFFFFFFF reset state) and it becomes the GPIO high level. REGOUT0 must not exceed VDDH minus 0.3 V (V_VDDH-VDD min 0.3 V). Typ is the datasheet Nom. value. Same values in Table 100 on p971.",
+    "evidence": {
+     "page": 155,
+     "section": "5.3.8.1 Regulator operating conditions (mode behaviour: 5.3.1 Main supply p81-82; REGOUT0 p63)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "vddio_range": null,
+  "vdda_range": null,
+  "peripheral_counts": {
+   "uart": 2,
+   "spi": 4,
+   "i2c": 2,
+   "can": 0,
+   "usb": 1,
+   "ethernet": 0,
+   "dac": 0,
+   "timer_general": 5,
+   "timer_advanced": 0
+  },
+  "adc": {
+   "bit_depth": 12,
+   "channel_count": 8,
+   "sample_rate_max_hz": 200000
+  },
+  "dac": null,
+  "boot_pins": [],
+  "debug_interface": "swd",
+  "reset_pin": "AC13",
+  "temperature_grades": [
+   "operating: -40 to +85"
+  ],
+  "thermal_resistance": {
+   "rtheta_ja": [
+    {
+     "min": null,
+     "typ": 24.11,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "aQFN73, still air, JEDEC PCB (EIA/JESD51-2)",
+     "notes": "Variant-specific (symbol thetaJA,aQFN73). Value obtained by simulation, not measurement.",
+     "evidence": {
+      "page": 970,
+      "section": "7.4 Package thermal characteristics, Table 98",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "rtheta_jc": null,
+   "rtheta_jl": null
+  },
+  "package": {
+   "code": "aQFN73",
+   "pin_count": 73,
+   "pitch_mm": 0.5,
+   "body_mm": {
+    "length": 7.0,
+    "width": 7.0,
+    "height": 0.85
+   },
+   "thermal_pad": true,
+   "evidence": {
+    "page": 936,
+    "section": "7.2.1 aQFN73 7 x 7 mm package, Table 64 (D,E nom 7.00; A max 0.85; e nom 0.50); pin/ball count 73 and pitch 0.5 from Table 103 (p976); exposed die pad to VSS from Table 61 (p929)",
+    "confidence": "high",
+    "method": "table"
+   }
+  }
+ }
+}

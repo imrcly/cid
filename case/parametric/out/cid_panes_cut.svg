@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80.6mm" height="58.3mm" viewBox="0 0 80.6 58.3">
+  <!-- laser pane 31 x 15.6 x 1.5 (AR, bonded from inside) -->
+  <rect x="5.00" y="5.00" width="31.00" height="15.60" rx="2.00" ry="2.00" fill="none" stroke="#FF0000" stroke-width="0.1"/>
+  <!-- screen stand-in blank 34.60 x 48.33 (water test without a display) -->
+  <rect x="41.00" y="5.00" width="34.60" height="48.33" rx="0.00" ry="0.00" fill="none" stroke="#FF0000" stroke-width="0.1"/>
+</svg>

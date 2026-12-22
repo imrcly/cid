@@ -1,0 +1,8 @@
+Id	Description	Qty	Unit	Designators	P/N	Manufacturer	MPN
+1	Connector, Spring pin, solder cup	4			ED10461-ND	Mill-Max	0868-0-15-20-82-14-11-0
+2	Connector, USB-C receptacle breakout, 8 pins	1		USB-C Breakout	1528-2873-ND	Adafruit	4090
+3	Label on cable, CID-CHARGER CLIP	1		Clip Power Pair			
+4	Wire, 28 AWG PTFE hook-up wire, 28 AWG, BLACK	20	mm	Clip Power Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+5	Wire, 28 AWG PTFE hook-up wire, 28 AWG, GREEN	20	mm	Clip Data Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+6	Wire, 28 AWG PTFE hook-up wire, 28 AWG, RED	20	mm	Clip Power Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded
+7	Wire, 28 AWG PTFE hook-up wire, 28 AWG, WHITE	20	mm	Clip Data Pair	Amazon B072BCYZQF	Generic	28 AWG PTFE stranded

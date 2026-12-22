@@ -1,0 +1,160 @@
+{
+ "task_id": "diode",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:19:13Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "diode_type": "signal",
+  "vf": [
+   {
+    "min": null,
+    "typ": 2,
+    "max": 2.4,
+    "unit": "V",
+    "condition": "IF=20mA",
+    "notes": "Forward Voltage VF, typ. 2 V / max. 2.4 V",
+    "evidence": {
+     "page": 2,
+     "section": "Electrical & Optical Properties",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "if_max": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 0.03,
+    "unit": "A",
+    "condition": "Continuous forward current IF, TA=25\u00b0C",
+    "notes": null,
+    "evidence": {
+     "page": 1,
+     "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": null,
+    "max": 0.1,
+    "unit": "A",
+    "condition": "Peak forward current IF Peak, duty/ 10 @ 1 kHz, TA=25\u00b0C",
+    "notes": "test condition printed as 'duty/ 10 @ 1 kHz'",
+    "evidence": {
+     "page": 1,
+     "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "min": null,
+    "typ": null,
+    "max": 0.0143,
+    "unit": "A",
+    "condition": "Continuous forward current derated to TA=85\u00b0C",
+    "notes": "Derating Curve: 30 mA up to TA=50\u00b0C, then linear derating to about 14.3 mA at TA=85\u00b0C, 0 mA above 85\u00b0C. Approximate value read from the graph's vector coordinates.",
+    "evidence": {
+     "page": 4,
+     "section": "Derating Curve",
+     "confidence": "medium",
+     "method": "curve"
+    }
+   }
+  ],
+  "ifsm": null,
+  "vr_max": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 5,
+    "unit": "V",
+    "condition": "Reverse Voltage VREV, TA=25\u00b0C",
+    "notes": null,
+    "evidence": {
+     "page": 1,
+     "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "breakdown_voltage": null,
+  "ir": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 1e-05,
+    "unit": "A",
+    "condition": "VR=5V",
+    "notes": "Reverse Current IREV, max. 10 \u00b5A",
+    "evidence": {
+     "page": 2,
+     "section": "Electrical & Optical Properties",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "trr": null,
+  "cd": null,
+  "vz": null,
+  "power_dissipation": [
+   {
+    "min": null,
+    "typ": null,
+    "max": 0.072,
+    "unit": "W",
+    "condition": "TA=25\u00b0C",
+    "notes": "Power Dissipation PDiss (72 mW)",
+    "evidence": {
+     "page": 1,
+     "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "tj_max": [
+   {
+    "min": -40,
+    "typ": null,
+    "max": 95,
+    "unit": "\u00b0C",
+    "condition": "max: Junction Temperature TJ, TA=25\u00b0C; min: lower limit of the ambient Operating Temperature (-40 up to +85 \u00b0C)",
+    "notes": "The datasheet gives no junction-temperature lower bound; min is the ambient operating lower limit.",
+    "evidence": {
+     "page": 1,
+     "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C); General Information",
+     "confidence": "high",
+     "method": "table"
+    }
+   }
+  ],
+  "thermal_resistance": null,
+  "package": {
+   "code": "0603",
+   "pin_count": 2,
+   "pitch_mm": null,
+   "body_mm": {
+    "length": 1.6,
+    "width": 0.8,
+    "height": 0.7
+   },
+   "thermal_pad": false,
+   "evidence": {
+    "page": 1,
+    "section": "Dimensions [mm] (1,6 / 0,8 / 0,7 \u00b10,1; two pads, 1 and 2); Size/Type 0603 in title block",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "marking_code": null,
+  "polarity_marking_convention": "Polarity Mark (small black triangle on the body) at the pad-1 end; the datasheet Schematic labels pad 1 '-' (cathode, symbol bar side) and pad 2 '+' (anode)"
+ }
+}

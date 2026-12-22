@@ -1,0 +1,136 @@
+(footprint "Switch_ESC"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "10.0")
+		(layer "F.Cu")
+		(uuid "00000000-0000-0000-0000-000000000044")
+		(property "Reference" "SW_ESC1"
+			(at 0 -4.35 0)
+			(layer "F.SilkS")
+			(uuid "00000000-0000-0000-0000-000000000045")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ESC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00000000-0000-0000-0000-000000000046")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2eeaf83-1535-4e5b-b1a8-939d280f7edd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1578da74-83bd-4041-8efc-175c11d48b6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(sheetname "/")
+		(sheetfile "contact-pcb.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_text user "ESC"
+			(at 0 4.35 0)
+			(layer "F.SilkS")
+			(uuid "00000000-0000-0000-0000-000000000043")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at 0 0)
+			(size 5.8 5.8)
+			(layers "F.Mask")
+			(uuid "00000000-0000-0000-0000-000000000042")
+		)
+		(pad "1" smd rect
+			(at -1.6 -0.2)
+			(size 0.4 4.1)
+			(layers "F.Cu")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000035")
+		)
+		(pad "1" smd rect
+			(at 0 -2.5)
+			(size 5.5 0.5)
+			(layers "F.Cu")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000040")
+		)
+		(pad "1" smd rect
+			(at 0 -0.2)
+			(size 0.4 4.1)
+			(layers "F.Cu")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000037")
+		)
+		(pad "1" smd rect
+			(at 1.6 -0.2)
+			(size 0.4 4.1)
+			(layers "F.Cu")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000039")
+		)
+		(pad "2" smd rect
+			(at -0.8 0.2)
+			(size 0.4 4.1)
+			(layers "F.Cu")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000036")
+		)
+		(pad "2" smd rect
+			(at 0 2.5)
+			(size 5.5 0.5)
+			(layers "F.Cu")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000041")
+		)
+		(pad "2" smd rect
+			(at 0.8 0.2)
+			(size 0.4 4.1)
+			(layers "F.Cu")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "00000000-0000-0000-0000-000000000038")
+		)
+		(embedded_fonts no)
+	)

@@ -1,0 +1,84 @@
+PCBWay_bom.csv                   differs: 35 lines only in A, 35 only in B
+    -Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,BOM Comments,DigiKey,Manufacturer,Manufacturer_Name,Sim.Pins,Mouser Part N
+    -BT1,1,JST-SH 4-pin side-entry,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,,SM04B-SRSS-TB(LF)(SN),,smt,"Generic connector, single row, 01x04, scr
+    -BZ1,1,Buzzer,CPT9019ASMTTR,,CPT-9019A-SMT-TR,,smt,"Buzzer, polarized",,2223-CPT-9019A-SMT-TR-ND,,CUI Devices,,,,,,
+    -"C10, C25, C26, C28, C33, C4, C6",7,1uF,C_0402_1005Metric,,CL05A105KO5NNND,,smt,Unpolarized capacitor,,1276-CL05A105KO5NNNDCT-ND,Samsung Electro-Mech
+    -"C11, C12, C15, C21, C29",5,10uF,C_0603_1608Metric,,CL10A106MP8NQWC,,smt,Unpolarized capacitor,,1276-CL10A106MP8NQWCCT-ND,Murata,Samsung Electro-Mech
+    -"C13, C14, C16, C20, C24, C27, C3, C30, C32, C34, C5, C8",12,0.1uF,C_0402_1005Metric,,CC0402KRX7R7BB104,,smt,Unpolarized capacitor,,311-1338-1-ND,,Ya
+PCBWay_netlist.ipc               differs: 7 lines only in A, 43 only in B
+    -317+3V3             VIA        MD0098PA00X+046397Y-045175X0177Y0000R000 S3      
+    +317+3V3             VIA        MD0098PA00X+046398Y-045175X0177Y0000R000 S3      
+    -317/MCU/DISP_EN     VIA        MD0098PA00X+042717Y-044016X0177Y0000R000 S3      
+    +317/MCU/DISP_EN     VIA        MD0098PA00X+042717Y-044961X0177Y0000R000 S3      
+    -327/MCU/DISP_EN     U4    -48         A01X+042685Y-044350X0236Y0157R270 S2      
+    +327/MCU/DISP_EN     U4    -47         A01X+042843Y-044705X0236Y0157R270 S2      
+PCBWay_positions.csv             differs: 1 lines only in A, 2 only in B
+    -127.36,-116.21,90.0,top,J5,SM08B-SRSS-TB(LF)(SN),,JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal,Waveshare 1.69″ ST7789V2,smt
+    +127.36,-116.21,90.0,top,J5,SM08B-SRSS-TB(LF)(SN),,JST_SH_SM08B-SRSS-TB_1x08-1MP_P1.00mm_Horizontal,Waveshare 1.9″ ST7789V2,smt
+    +108.42,-110.52,90.0,top,R30,RC0402FR-0727RL,,R_0402_1005Metric,27,smt
+main-board-B_Cu.gbr              differs: 1683 lines only in A, 6151 only in B
+    +X127875000Y-130449999D03*
+    +X112399000Y-151358000D03*
+    +X125672000Y-145264000D03*
+    +X115455000Y-145648000D03*
+    +X126450000Y-134570000D03*
+    +X120765000Y-114190000D03*
+main-board-B_Mask.gbr            same
+main-board-B_Paste.gbr           same
+main-board-B_SilkS.gbr           differs: 20 lines only in A, 26 only in B
+    -X118200001Y-159338485D02*
+    -X118161905Y-159300390D01*
+    -X118161905Y-159300390D02*
+    -X118085715Y-159262295D01*
+    -X118085715Y-159262295D02*
+    -X117895239Y-159262295D01*
+main-board-Edge_Cuts.gbr         same
+main-board-F_Cu.gbr              differs: 7057 lines only in A, 24737 only in B
+    -%TO.N,/MCU/DISP_SCK*%
+    +%TO.N,/MCU/DISP_EN*%
+    -%TO.N,/MCU/DISP_EN*%
+    +%TO.N,Net-(U4-P0.24)*%
+    +%TD*%
+    +D15*
+main-board-F_Mask.gbr            differs: 0 lines only in A, 5 only in B
+    +D16*
+    +%TO.C,R30*%
+    +X108420000Y-111030000D03*
+    +X108420000Y-110010000D03*
+    +%TD*%
+main-board-F_Paste.gbr           differs: 0 lines only in A, 5 only in B
+    +D15*
+    +%TO.C,R30*%
+    +X108420000Y-111030000D03*
+    +X108420000Y-110010000D03*
+    +%TD*%
+main-board-F_SilkS.gbr           differs: 0 lines only in A, 10 only in B
+    +%TO.C,R30*%
+    +X108040000Y-110673640D02*
+    +X108040000Y-110366359D01*
+    +X108800000Y-110673641D02*
+    +X108800000Y-110366360D01*
+    +D20*
+main-board-In1_Cu.gbr            differs: 615 lines only in A, 516 only in B
+    +X127875000Y-130449999D03*
+    +X112399000Y-151358000D03*
+    +X125672000Y-145264000D03*
+    +X115455000Y-145648000D03*
+    +X126450000Y-134570000D03*
+    +X120765000Y-114190000D03*
+main-board-In2_Cu.gbr            differs: 2088 lines only in A, 4296 only in B
+    +X127875000Y-130449999D03*
+    +X112399000Y-151358000D03*
+    +X125672000Y-145264000D03*
+    +X115455000Y-145648000D03*
+    +X126450000Y-134570000D03*
+    +X120765000Y-114190000D03*
+main-board-NPTH.drl              same
+main-board-PTH.drl               differs: 4 lines only in A, 38 only in B
+    +X4.1516Y-4.3681
+    +X4.2343Y-4.3307
+    -X4.252Y-4.3307
+    +X4.2494Y-5.1744
+    -X4.2717Y-4.4016
+    +X4.2675Y-5.3947
+main-board-User_Comments.gbr     same

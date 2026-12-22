@@ -1,0 +1,388 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:19:13Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "SCL/SPI_SCK",
+   "type": "input",
+   "subtype": "i2c/spi",
+   "description": "Serial Clock Line for I2C/SPI bus",
+   "power_domain": "VDDIO",
+   "alt_functions": [
+    {
+     "name": "SCL",
+     "peripheral": "I2C",
+     "role": "SCL",
+     "af_code": null
+    },
+    {
+     "name": "SPI_SCK",
+     "peripheral": "SPI",
+     "role": "SCK",
+     "af_code": null
+    }
+   ],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Package: LGA16 (Ordering Guide code A, p9); this pinout is for that package. Table I/O column: I. Shared I2C SCL / SPI SCK clock line; operates in FAST (400 KHz)/SPI mode (p11). The interface is selected on SPI_CS (pin 4): tie it to VDDIO for I2C (p9, p11). Reference diagrams show a 2.7K pull-up from this pin to the VIO/VDDIO rail (p10); Rp guide as printed: 2.7K ohm for an I2C bus less than 10 cm, 10K ohm for a bus less than 5 cm (p12). I2C 7-bit address is 0110000 (0x30 in hex; 8-bit write byte 01100000, read byte 01100001), set by ordering code 3 (p9, p17). Referenced to VDDIO, the digital-interface supply (p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "2"
+   ],
+   "name": "VDD",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Power Supply",
+   "power_domain": "VDD",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: P. Power supply of the ASIC (p11); operating range 2.8-3.6 V (p2). VDD and CAP (pin 10) are shorted together inside the device (p11). Reference diagrams show a 1uF capacitor from the supply at VDD to GND (p10, p11); no text states a decoupling requirement. VDD and VDDIO may share one 2.8-3.6 V supply or be fed from separate 2.8-3.6 V supplies (p10).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "3"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "Not Connected",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "4"
+   ],
+   "name": "SPI_CS",
+   "type": "input",
+   "subtype": "spi",
+   "description": "Chip Select line for SPI (active low). Tie to VDDIO for I2C Interface",
+   "power_domain": "VDDIO",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: I. Chip select line for SPI, active low (p9, p11). Tie to VDDIO for the I2C interface (p9, p11); the I2C reference diagrams show this pin wired to the VDDIO/VIO rail (p10). In SPI use it is controlled by the SPI master: low at the start of a transmission, high again at the end (p5). Referenced to VDDIO, the digital-interface supply (p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "5"
+   ],
+   "name": "SPI_SDO",
+   "type": "output",
+   "subtype": "spi",
+   "description": "SPI Serial Data Out",
+   "power_domain": "VDDIO",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: O. SPI serial data out line (p11). Left unwired in the I2C reference diagrams (p10). Referenced to VDDIO, the digital-interface supply (p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "6"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "Not Connected",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "7"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "Not Connected",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "8"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "Not Connected",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "9"
+   ],
+   "name": "GND",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Connect to Ground",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: P. Connect to Ground (p9); ground pin for the magnetic sensor (p11). Reference diagrams tie pins 9 and 11 to the same ground net; the return of the CAP 10uF capacitor joins the ground wire at pin 9 (p10, p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "10"
+   ],
+   "name": "CAP",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Connect a 10uF capacitor for SET/RESET",
+   "power_domain": "VDD",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: P. Connect a 10uF capacitor for SET/RESET (p9). Supply input for the SET/RESET coil; MEMSIC recommends a minimum 10 uF low ESR capacitor placed in close proximity to the CAP pin (p11). Reference diagrams show the 10uF capacitor between CAP and ground (p10, p11). VDD and CAP pins are shorted together inside the device (p11), so the pin sits at the VDD potential.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "11"
+   ],
+   "name": "GND",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Connect to Ground",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: P. Connect to Ground (p9); ground pin for the magnetic sensor (p11). Reference diagrams tie pins 9 and 11 to the same ground net (p10, p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "12"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "Not Connected",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "13"
+   ],
+   "name": "VDDIO",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Power supply for I2C and INT",
+   "power_domain": "VDDIO",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: P. Power supply for I2C and INT (p9); supply of the digital interface of the ASIC (p11). Operating range 2.8-3.6 V (p2). Single-supply diagrams tie VDDIO to the same 2.8-3.6 V rail as VDD; dual-supply diagrams feed it from a separate VIO 2.8-3.6 V supply (p10, p11). The I2C pull-ups and, for I2C, SPI_CS (pin 4) go to this rail (p10).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "14"
+   ],
+   "name": "NC",
+   "type": "not_connected",
+   "subtype": null,
+   "description": "Not Connected",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: NC. Not Connected (p9). All four reference connection diagrams leave this pin unwired (p10, p11); the datasheet gives no other instruction for NC pins.",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "15"
+   ],
+   "name": "INT",
+   "type": "output",
+   "subtype": "interrupt",
+   "description": "Interrupt Output",
+   "power_domain": "VDDIO",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: O. Interrupt output, active high; held as hi-Z until an interrupt function is enabled (p11). Powered from VDDIO (p9). The interrupt is enabled with INT_meas_done_en in Internal Control 0 (09H) and covers completed magnetic-field or temperature measurements; writing 1 to Meas_M_Done or Meas_T_Done in the Status register (08H) clears the corresponding interrupt (p13, p14, p15). The I2C example allows checking the INT pin instead of polling Meas_M_Done (p17). Left unwired in the reference diagrams (p10, p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "16"
+   ],
+   "name": "SDA/SPI_SDI",
+   "type": "bidirectional",
+   "subtype": "i2c/spi",
+   "description": "Serial Data Line for I2C/SPI bus",
+   "power_domain": "VDDIO",
+   "alt_functions": [
+    {
+     "name": "SDA",
+     "peripheral": "I2C",
+     "role": "SDA",
+     "af_code": null
+    },
+    {
+     "name": "SPI_SDI",
+     "peripheral": "SPI",
+     "role": "SDI",
+     "af_code": null
+    }
+   ],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Table I/O column: I/O. Shared I2C SDA / SPI SDI data line; operates in I2C FAST (400 KHz)/SPI mode (p11). The interface is selected on SPI_CS (pin 4): tie it to VDDIO for I2C (p9, p11). Reference diagrams show a 2.7K pull-up from this pin to the VIO/VDDIO rail (p10); Rp guide as printed: 2.7K ohm for an I2C bus less than 10 cm, 10K ohm for a bus less than 5 cm (p12). I2C 7-bit address is 0110000 (0x30 in hex; 8-bit write byte 01100000, read byte 01100001), set by ordering code 3 (p9, p17). Referenced to VDDIO, the digital-interface supply (p11).",
+   "evidence": {
+    "page": 9,
+    "section": "Pin Description: LGA Package",
+    "confidence": "high",
+    "method": "table"
+   }
+  }
+ ]
+}

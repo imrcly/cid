@@ -1,0 +1,782 @@
+{
+ "task_id": "pinout",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "A",
+ "model_id": "claude subagent (tier A)",
+ "data": [
+  {
+   "numbers": [
+    "1"
+   ],
+   "name": "TS",
+   "type": "input",
+   "subtype": "analog_ntc_sense",
+   "description": "External NTC Thermistor Input. Connect the TS input to the NTC thermistor in the battery pack. TS monitors a 10k\u03a9 NTC thermistor. For applications that do not use the TS function, connect a 10-k\u03a9 fixed resistor from TS to VSS to maintain a valid voltage level on TS.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "TS with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "PACKAGE/VARIANT CHOICE: this pinout is for BQ24075RGTR = RGT0016C VQFN-16 (Figure 7-3, p.8; Table 7-1 columns '75, '79). BQ24075 uses current-based TS (Device Comparison Table, p.6). Pin 15 is SYSOFF on this variant (TD on BQ24072/73, ITERM on BQ24074). The exposed thermal pad is the separate entry numbered 17. | TS BEHAVIOUR (9.3.6, p.29): 'During charging, INTC is sourced to TS and the voltage at TS is continuously monitored. If, at any time, the voltage at TS is outside of the operating range (VCOLD to VHOT), charging is suspended. The timers maintain their values but suspend counting. When the voltage measured at TS returns to within the operation window, charging is resumed and the timers continue counting. When charging is suspended due to a battery pack temperature fault, the CHG pin remains low and continues to indicate charging.' | TS THRESHOLDS (8.5 Battery-pack NTC monitor, p.13; min/typ/max): INTC 72/75/78 \u03bcA; VHOT 270/300/330 mV (VTS falling); VHYS(HOT) 30 mV; VCOLD 2000/2100/2200 mV (VTS rising); VHYS(COLD) 300 mV; tDGL(TS) 50 ms. Footnote to that table (printed on p.14): 'These numbers set trip points of 0\u00b0C and 50\u00b0C while charging, with 3\u00b0C hysteresis on the trip points, with a Vishay Type 2 curve NTC with an R25 of 10 k\u03a9.' | NTC (p.34-35): 'Use a 10-k\u03a9 NTC thermistor in the battery pack (103AT-2).' p.30: 'The allowed temperature range for 103AT-2 type thermistor is 0\u00b0C to 50\u00b0C.' The window can be extended with external Rs/Rp (Eq. 8-9, Table 9-3, Figure 9-9); 'The temperature window cannot be tightened more than using only the thermistor connected to TS, it can only be extended.' | NTC NOT USED OR MISSING: 'For applications that do not use the TS function, connect a 10-k\u03a9 fixed resistor from TS to VSS to maintain a valid voltage level on TS.' (Table 7-1, p.9). 'For applications that do not require the TS monitoring function, connect a 10-k\u03a9 resistor from TS to VSS to set the TS voltage at a valid level and maintain charging.' (p.29, repeated p.35). | TS LEFT OPEN / DISABLING TS ON BQ24075: NOT STATED in the datasheet. It gives no open-TS behaviour for BQ24075 and no TS-disable method other than the 10-k\u03a9 resistor to VSS above. The only printed open-TS / TS-disable statements are scoped to BQ24072/BQ24073 and need the TD pin, which BQ24075 does not have: VDIS(TS) 'TS function disable threshold (BQ24072, BQ24073)', TS unconnected, VIN - 200 mV typ (p.13); 'battery pack temperature sensing is disabled when termination is disabled (TD = High) and the voltage at TS is greater than VDIS(TS)' (p.29); 'Battery pack temperature sensing (TS pin functionality) is disabled if the TD pin is high and the TS pin is unconnected or pulled up to VIN.' (9.3.5.3, p.27). | Typical Application Circuit (p.1) and Figure 10-13 (p.38) show TS wired to the pack thermistor (TEMP), returned to PACK-.",
+   "evidence": {
+    "page": 9,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "2",
+    "3"
+   ],
+   "name": "BAT",
+   "type": "bidirectional",
+   "subtype": "power",
+   "description": "Charger Power Stage Output and Battery Voltage Sense Input. Connect BAT to the positive terminal of the battery. Bypass BAT to VSS with a 4.7-\u03bcF to 47-\u03bcF ceramic capacitor.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 5,
+     "unit": "V",
+     "condition": "BAT with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 5,
+     "unit": "A",
+     "condition": "BAT output current, discharge mode (continuous)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 1.5,
+     "unit": "A",
+     "condition": "BAT output current, charging mode (continuous)",
+     "notes": "Charging life reduced to 20,000 hours when charging at 1.5 A and 125\u00b0C (footnote 2).",
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pins 2 and 3 are both BAT (Table 7-1, p.8; Figure 7-3). | BAT charge voltage VBAT(REG) 4.16/4.20/4.23 V min/typ/max for BQ24072/73/74/75 (4.059/4.100/4.141 V is the BQ24079 value) (p.13). Fast-charge ICHG = KISET/RISET, 100 mA to 1500 mA (p.13). Recommended BAT current: 4.5 A max discharging, 1.5 A max charging (p.10). | Pre-charge to fast-charge threshold VLOWV 2.9/3/3.1 V; recharge threshold VRCH = VBAT(REG) - 140/100/60 mV; BAT short-circuit detection: source current 4/7.5/11 mA at VBAT = 1.5 V, VBAT(SC) 1.6/1.8/2 V rising (p.13). | Battery detection (9.3.5.4, p.27): 'The BQ2407x automatically detects if a battery is connected or removed.' IBAT(DET) 5/7.5/10 mA at VBAT = 2.5 V, tDET 250 ms (p.13). | Q2 connects BAT to OUT; 'If SYSOFF is high, Q2 is off' (9.3.1-9.3.2, p.19); SYSOFF high disconnects the battery from OUT (p.27). Sleep current into BAT IBAT(PDWN) 4.3 \u03bcA typ, 6.5 \u03bcA max (CE = LO or HI, input power not detected, no load on OUT, TJ = 85\u00b0C) (p.12). | Typical Application Circuit (p.1) and Figure 10-13 (p.38) use 4.7 \u03bcF from BAT to VSS.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "4"
+   ],
+   "name": "CE",
+   "type": "input",
+   "subtype": "logic_active_low",
+   "description": "Charge Enable Active-Low Input. Connect CE to a high logic level to disable battery charging. OUT is active and battery supplement mode is still available. Connect CE to a low logic level to enable the battery charger. CE is internally pulled down with approximately 285 k\u03a9. Do not leave CE unconnected to ensure proper operation.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "CE with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 0,
+     "typ": null,
+     "max": 0.4,
+     "unit": "V",
+     "condition": "VIL: logic LOW input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": 1.4,
+     "typ": null,
+     "max": 6,
+     "unit": "V",
+     "condition": "VIH: logic HIGH input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "CE is active-low: 'Connect CE to a high logic level to disable battery charging. OUT is active and battery supplement mode is still available. Connect CE to a low logic level to enable the battery charger.' (Table 7-1, p.8). Internal pulldown approximately 285 k\u03a9, but 'Do not leave CE unconnected to ensure proper operation.' | Logic levels for EN1, EN2, CE, SYSOFF, TD (p.14): VIL 0 to 0.4 V; VIH 1.4 to 6 V; IIL 1 \u03bcA max (VIL = 0 V); IIH 10 \u03bcA max (VIH = 1.4 V). | Sequence: CE, EN1 and EN2 are read once VIN > VBAT + VIN(DT) (p.19); 'During the power down mode the host commands at the control inputs (CE, EN1 and EN2) are ignored.' (p.19); charging begins when CE = Low (Figure 9-1, p.20); 'Set CE low to initiate battery charging.' (9.3.5, p.24). | Resets: 'Reset the timers by toggling the CE pin' (p.27); the timer-fault CHG flashing 'is cleared by toggling CE or the input power, entering/ exiting USB suspend mode, or an OVP event.' (p.28). | Typical Application Circuit (p.1) ties CE to ground; Figure 10-13 (p.38) drives CE from the HOST.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "5"
+   ],
+   "name": "EN2",
+   "type": "input",
+   "subtype": "logic",
+   "description": "Input Current Limit Configuration Inputs. Use EN1 and EN2 control the maximum input current and enable USB compliance. See Table 7-2 for the description of the operation states. EN1 and EN2 are internally pulled down with \u2249285 k\u03a9. Do not leave EN1 or EN2 unconnected to ensure proper operation.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "EN2 with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 0,
+     "typ": null,
+     "max": 0.4,
+     "unit": "V",
+     "condition": "VIL: logic LOW input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": 1.4,
+     "typ": null,
+     "max": 6,
+     "unit": "V",
+     "condition": "VIH: logic HIGH input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "EN2 is the EN2 column of Table 7-2 (EN1 is pin 6). TRUTH TABLE (Table 7-2, p.9), 'MAXIMUM INPUT CURRENT INTO IN PIN': EN2=0 EN1=0 -> '100 mA. USB100 mode'; EN2=0 EN1=1 -> '500 mA. USB500 mode'; EN2=1 EN1=0 -> 'Set by an external resistor from ILIM to VSS'; EN2=1 EN1=1 -> 'Standby (USB suspend mode)'. | Measured input current limit IINmax (p.12; min/typ/max): EN1=LO, EN2=LO 90/95/100 mA; EN1=HI, EN2=LO 450/475/500 mA; EN2=HI, EN1=LO KILIM/RILIM. | Tying: 'Do not leave EN1 or EN2 unconnected to ensure proper operation.' Both are internally pulled down (the datasheet prints the glyph '\u2249' before 285 k\u03a9 in this row; the CE and TD rows of the same table read 'approximately 285 k\u03a9'). Logic levels VIL 0 to 0.4 V, VIH 1.4 to 6 V (p.14). | Standby (EN1 = EN2 = HI): 'In standby mode, Q1 is OFF and Q2 is ON so OUT is connected to the battery input. (If SYSOFF is high, FET Q2 is off)' (9.3.2, p.19); standby current into IN 41.3 \u03bcA typ / 50 \u03bcA max at VIN = 6 V, TJ = 85\u00b0C (p.12). Start-up is gated by 'the EN1 and EN2 pins indicate that the USB suspend mode is not enabled [(EN1, EN2) \u2260 (HI, HI)]' (p.19; Figure 9-1, p.20). | VIN-DPM is active in USB100 and USB500 modes (EN2 = 0) (9.3.4.1.1, p.22), threshold 4.35/4.5/4.63 V for EN2 = LO (p.12). | Timers: 'Reset the timers by toggling the CE pin, or by toggling EN1, EN2 pin to put the device in and out of USB suspend mode (EN1 = HI, EN2 = HI).' (p.27). | Typical Application Circuit (p.1, BQ24075): EN1 to ground, EN2 to OUT (EN2=1, EN1=0 = ILIM-resistor mode); Figure 10-13 (p.38) drives EN1 and EN2 from the HOST.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "6"
+   ],
+   "name": "EN1",
+   "type": "input",
+   "subtype": "logic",
+   "description": "Input Current Limit Configuration Inputs. Use EN1 and EN2 control the maximum input current and enable USB compliance. See Table 7-2 for the description of the operation states. EN1 and EN2 are internally pulled down with \u2249285 k\u03a9. Do not leave EN1 or EN2 unconnected to ensure proper operation.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "EN1 with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 0,
+     "typ": null,
+     "max": 0.4,
+     "unit": "V",
+     "condition": "VIL: logic LOW input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": 1.4,
+     "typ": null,
+     "max": 6,
+     "unit": "V",
+     "condition": "VIH: logic HIGH input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "EN1 is the EN1 column of Table 7-2 (EN2 is pin 5). TRUTH TABLE (Table 7-2, p.9), 'MAXIMUM INPUT CURRENT INTO IN PIN': EN2=0 EN1=0 -> '100 mA. USB100 mode'; EN2=0 EN1=1 -> '500 mA. USB500 mode'; EN2=1 EN1=0 -> 'Set by an external resistor from ILIM to VSS'; EN2=1 EN1=1 -> 'Standby (USB suspend mode)'. | Measured input current limit IINmax (p.12; min/typ/max): EN1=LO, EN2=LO 90/95/100 mA; EN1=HI, EN2=LO 450/475/500 mA; EN2=HI, EN1=LO KILIM/RILIM. | Tying: 'Do not leave EN1 or EN2 unconnected to ensure proper operation.' Both are internally pulled down (the datasheet prints the glyph '\u2249' before 285 k\u03a9 in this row; the CE and TD rows of the same table read 'approximately 285 k\u03a9'). Logic levels VIL 0 to 0.4 V, VIH 1.4 to 6 V (p.14). | Standby (EN1 = EN2 = HI): 'In standby mode, Q1 is OFF and Q2 is ON so OUT is connected to the battery input. (If SYSOFF is high, FET Q2 is off)' (9.3.2, p.19); standby current into IN 41.3 \u03bcA typ / 50 \u03bcA max at VIN = 6 V, TJ = 85\u00b0C (p.12). Start-up is gated by 'the EN1 and EN2 pins indicate that the USB suspend mode is not enabled [(EN1, EN2) \u2260 (HI, HI)]' (p.19; Figure 9-1, p.20). | VIN-DPM is active in USB100 and USB500 modes (EN2 = 0) (9.3.4.1.1, p.22), threshold 4.35/4.5/4.63 V for EN2 = LO (p.12). | Timers: 'Reset the timers by toggling the CE pin, or by toggling EN1, EN2 pin to put the device in and out of USB suspend mode (EN1 = HI, EN2 = HI).' (p.27). | Typical Application Circuit (p.1, BQ24075): EN1 to ground, EN2 to OUT (EN2=1, EN1=0 = ILIM-resistor mode); Figure 10-13 (p.38) drives EN1 and EN2 from the HOST.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "7"
+   ],
+   "name": "PGOOD",
+   "type": "open_collector",
+   "subtype": "open_drain_active_low",
+   "description": "Open-drain Power Good Status Indication Output. PGOOD pulls to VSS when a valid input source is detected. PGOOD is high-impedance when the input power is not within specified limits. Connect PGOOD to the desired logic voltage rail using a 1-k\u03a9 to 100-k\u03a9 resistor, or use with an LED for visual indication.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "PGOOD with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.015,
+     "unit": "A",
+     "condition": "Output sink current, CHG and PGOOD",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Open-drain, active-low. 'PGOOD pulls to VSS when a valid input source is detected. PGOOD is high-impedance when the input power is not within specified limits. Connect PGOOD to the desired logic voltage rail using a 1-k\u03a9 to 100-k\u03a9 resistor, or use with an LED for visual indication.' (Table 7-1, p.8). | Table 9-1 (p.28): VIN < VUVLO: high-impedance; VUVLO < VIN < VBAT + VIN(DT): high-impedance; VBAT + VIN(DT) < VIN < VOVP: Low; VIN > VOVP: high-impedance. 'PGOOD is low when (VBAT + VIN(DT)) < VIN < VOVP. When the input voltage is outside of this range, PGOOD is high impedance.' In power-down (VIN below UVLO) 'the status outputs CHG and PGOOD are high impedance' (p.19); in OVP 'PGOOD is high impedance' (p.21). | Levels: VOL 0.4 V max at ISINK = 5 mA (p.14); output sink current 15 mA absolute max and 7 V absolute max to VSS (p.10). | Thresholds (p.12, min/typ/max): UVLO 3.2/3.3/3.4 V; VIN(DT) 55/80/130 mV; VOVP 6.4/6.6/6.8 V; tDGL(PGOOD) 1.2 ms typ. | Application (10.2.2.4, p.35): 'Connect a 1.5-k\u03a9 resistor in series with a LED between OUT and PGOOD to indicate when a valid input source is connected.' 'Processor Monitoring Status: Connect a pullup resistor (on the order of 100 k\u03a9) between the power rail of the processor and CHG and PGOOD.' Typical Application Circuit (p.1) uses LED plus 1 k\u03a9 from OUT.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "8"
+   ],
+   "name": "VSS",
+   "type": "power_in",
+   "subtype": "ground",
+   "description": "Ground. Connect to the thermal pad and to the ground rail of the circuit.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "'VSS pin must be connected to ground at all times.' (Table 7-1, Thermal Pad row, p.9). Internally connected to the exposed thermal pad (entry 17); the pad 'must be connected to the same potential as the VSS pin on the printed circuit board' (p.9). Layout (12.1, p.40): 'All low-current GND connections should be kept separate from the high-current charge or discharge paths from the battery. Use a single-point ground technique incorporating both the small signal ground path and the power ground path.' The ILIM, ISET and TMR resistors and the TS fixed resistor are specified 'to VSS' in Table 7-1.",
+   "evidence": {
+    "page": 9,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "9"
+   ],
+   "name": "CHG",
+   "type": "open_collector",
+   "subtype": "open_drain_active_low",
+   "description": "Open-Drain Charging Status Indication Output. CHG pulls to VSS when the battery is charging. CHG is high impedance when charging is complete and when charger is disabled. Connect CHG to the desired logic voltage rail using a 1k\u03a9-100k\u03a9 resistor, or use with an LED for visual indication.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "CHG with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.015,
+     "unit": "A",
+     "condition": "Output sink current, CHG and PGOOD",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Open-drain, active-low. 'CHG pulls to VSS when the battery is charging. CHG is high impedance when charging is complete and when charger is disabled. Connect CHG to the desired logic voltage rail using a 1k\u03a9-100k\u03a9 resistor, or use with an LED for visual indication.' (Table 7-1, p.8). | Table 9-2 (p.28): Charging: Low (for first charge cycle); Charging suspended by thermal loop: Low (for first charge cycle); Safety timers expired: Flashing at 2 Hz; Charging done / Recharging after termination / IC disabled or no valid input power / Battery absent: High-impedance. 'The charge cycle after power-up, CE going low, or exiting OVP is indicated with the CHG pin on (low - LED on), whereas all refresh (subsequent) charges will result in the CHG pin off (open - LED off). In addition, the CHG signals timer faults by flashing at approximately 2 Hz.' | 'When charging is suspended due to a battery pack temperature fault, the CHG pin remains low and continues to indicate charging.' (p.29). 'The /CHG output remains low when SYSOFF is high.' (p.27). | Levels: VOL 0.4 V max at ISINK = 5 mA (p.14); output sink current 15 mA absolute max and 7 V absolute max to VSS (p.10). | Application (10.2.2.4, p.35): 'Connect a 1.5-k\u03a9 resistor in series with a LED between OUT and CHG to indicate charging status.' 'Processor Monitoring Status: Connect a pullup resistor (on the order of 100 k\u03a9) between the power rail of the processor and CHG and PGOOD.' Typical Application Circuit (p.1) uses LED plus 1 k\u03a9 from OUT.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "10",
+    "11"
+   ],
+   "name": "OUT",
+   "type": "power_out",
+   "subtype": null,
+   "description": "System Supply Output. OUT provides a regulated output when the input is below the OVP threshold and above the regulation voltage. When the input is out of the operation range, OUT is connected to VBAT except when SYSOFF is high (BQ24075 and BQ24079 only). Connect OUT to the system load. Bypass OUT to VSS with a 4.7-\u03bcF to 47-\u03bcF ceramic capacitor.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "OUT with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 5,
+     "unit": "A",
+     "condition": "OUT output current (continuous)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Pins 10 and 11 are both OUT (Table 7-1, p.8). | BQ24075 OUT regulation: VO(REG) 5.4/5.5/5.6 V min/typ/max for VIN > VOUT + VDO(IN-OUT) (p.12); Device Comparison Table (p.6): VOUT(REG) = 5.5 V and VDPPM = 4.3 V for BQ24075 (BQ24072 instead tracks VBAT + 225 mV). | Dropout (p.12, typ/max): VDO(IN-OUT) 300/475 mV (VIN = 4.3 V, IIN = 1 A, VBAT = 4.2 V); VDO(BAT-OUT) 50/100 mV (IOUT = 1 A, VIN = 0 V, VBAT > 3 V). DPPM threshold VDPPM 4.2/4.3/4.4 V for '75/'79; battery supplement entered at VOUT <= VBAT - 40 mV and exited at VOUT >= VBAT - 20 mV (p.12). | Short-circuit detection (p.12): VO(SC1) 0.8/0.9/1 V (power-on); VO(SC2) 200/250/300 mV (supplement mode); tDGL(SC2) 250 \u03bcs; tREC(SC2) 60 ms. | Current: recommended IOUT 4.5 A max (p.10); absolute maximum 5 A continuous and 7 V to VSS (p.10). | Behaviour: with CE high 'OUT is active and battery supplement mode is still available' (p.8); 'When in OVP, the system output (OUT) is connected to the battery and PGOOD is high impedance.' (p.21); in standby (EN1 = EN2 = HI) Q1 is off and Q2 on so OUT is connected to the battery input, and with SYSOFF high Q2 is off (p.19). | Capacitor: 'Bypass OUT to VSS with a 4.7-\u03bcF to 47-\u03bcF ceramic capacitor.' Typical Application Circuit (p.1) and Figure 10-13 (p.38) use 4.7 \u03bcF.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "12"
+   ],
+   "name": "ILIM",
+   "type": "input",
+   "subtype": "resistor_program",
+   "description": "Adjustable Current Limit Programming Input. Connect a 1100-\u03a9 to 8-k\u03a9 resistor from ILIM to VSS to program the maximum input current (EN2=1, EN1=0). The input current includes the system load and the battery charge current. Leaving ILIM unconnected disables all charging.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "ILIM with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 1100,
+     "typ": null,
+     "max": 8000,
+     "unit": "\u03a9",
+     "condition": "RILIM: maximum input current programming resistor, ILIM to VSS (valid range 1.1 k\u03a9 to 8 k\u03a9, p.21)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "FORMULA (Eq. 1, 9.3.4.1, p.21): IIN-MAX = KILIM/RILIM. 'The input current limit is adjustable up to 1.5 A. The valid resistor range is 1.1 k\u03a9 to 8 k\u03a9.' Active only when EN2=1, EN1=0 (Table 7-2, p.9). | KILIM (p.12, min/typ/max): 1500/1610/1720 A\u03a9 for ILIM = 500 mA to 1.5 A; 1330/1525/1720 A\u03a9 for ILIM = 200 mA to 500 mA. Programmable input current limit range 200 mA to 1500 mA for RILIM = 8 k\u03a9 to 1.1 k\u03a9 (p.12). Recommended RILIM 1100 \u03a9 to 8000 \u03a9 and IIN 1.5 A max (p.10). | TYING: 'Leaving ILIM unconnected disables all charging.' (Table 7-1, p.8). ILIM and ISET are checked for shorts at start-up: current source ISC 1.3 mA typ, VSC 520 mV typ (p.12); 'the device then checks for short-circuits at the ISET and ILIM pins' (p.19); Figure 9-1 (p.20) holds start-up while 'ILIM or ISET short?'. | Design example (10.2.2.2, p.34): 1550 A\u03a9 / 1.3 A = 1.192 k\u03a9 -> 1.18 k\u03a9 (the example's KILIM = 1550 A\u03a9 is not a value printed in the 8.5 table, where typ is 1610 A\u03a9). Typical Application Circuit (p.1) and Figure 10-13 (p.38): 1.18 k\u03a9 from ILIM to VSS.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "13"
+   ],
+   "name": "IN",
+   "type": "power_in",
+   "subtype": null,
+   "description": "Input Power Connection. Connect IN to the external DC supply (AC adapter or USB port). The input operating range is 4.35 V to 6.6 V (BQ24072, BQ24073, BQ24075, and BQ24079) or 4.35 V to 10.5 V (bq24074). The input can accept voltages up to 26 V without damage but operation is suspended. Connect bypass capacitor 1 \u03bcF to 10 \u03bcF to VSS.",
+   "power_domain": "VIN",
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 28,
+     "unit": "V",
+     "condition": "IN with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": null,
+     "typ": null,
+     "max": 1.6,
+     "unit": "A",
+     "condition": "IN input current",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Voltage figures differ by section: pin table (p.8) 4.35 V to 6.6 V operating and 26 V without damage; Recommended Operating Conditions (p.10) IN voltage range 4.35 V to 26 V and IN operating voltage range 4.35 V to 6.4 V for '72/'73/'75/'79; absolute maximum 28 V (p.10); 9.3.3 (p.21): 'The BQ2407x accepts inputs up to 28 V without damage.' VOVP 6.4/6.6/6.8 V min/typ/max and UVLO 3.2/3.3/3.4 V (p.12). | Capacitor: 'Connect bypass capacitor 1 \u03bcF to 10 \u03bcF to VSS.' (p.8); 9.3.4.1 (p.21): input capacitance 'must be selected small enough to prevent a violation (<10 \u03bcF)' of the USB-IF inrush test. Typical Application Circuit (p.1) and Figure 10-13 (p.38) use 1 \u03bcF. | Input power is detected when VIN > VBAT + VIN(DT), VIN(DT) 55/80/130 mV (p.12). The input current limit is set by EN1/EN2 and the ILIM resistor (see those pins).",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "14"
+   ],
+   "name": "TMR",
+   "type": "input",
+   "subtype": "resistor_program",
+   "description": "Timer Programming Input. TMR controls the pre-charge and fast-charge safety timers. Connect TMR to VSS to disable all safety timers. Connect a 18-k\u03a9 to 72-k\u03a9 resistor between TMR and VSS to program the timers a desired length. Leave TMR unconnected to set the timers to the default values.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "TMR with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 18000,
+     "typ": null,
+     "max": 72000,
+     "unit": "\u03a9",
+     "condition": "RTMR: timer programming resistor, TMR to VSS",
+     "notes": "TMR tied directly to VSS disables all safety timers; TMR left unconnected selects the default timers.",
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "FORMULAS (Eq. 6-7, 9.3.5.6, p.27): tPRECHG = KTMR x RTMR; tMAXCHG = 10 x KTMR x RTMR; KTMR 36/48/60 s/k\u03a9 min/typ/max, valid for 18 k\u03a9 < RTMR < 72 k\u03a9 (p.13). Recommended RTMR 18 k\u03a9 to 72 k\u03a9 (p.10). | TYING: 'Leave TMR unconnected to select the internal default timers. Disable the timers by connecting TMR to VSS.' (p.27); Table 7-1 (p.9): 'Connect TMR to VSS to disable all safety timers.' Defaults with TMR floating (p.13, min/typ/max): tPRECHG 1440/1800/2160 s; tMAXCHG 14400/18000/21600 s. | 'Reset the timers by toggling the CE pin, or by toggling EN1, EN2 pin to put the device in and out of USB suspend mode (EN1 = HI, EN2 = HI).' (p.27). Timers are suspended in thermal shutdown and slowed proportionally in thermal regulation, DPPM and VIN-DPM (p.28). Pre-charge timer expiry before VLOWV, or fast-charge timer expiry before the battery current falls to ITERM, is a fault: CHG flashes at approximately 2 Hz (p.28). | Design example (10.2.2.2, p.34): RTMR = tMAXCHG / (10 x KTMR) = (6.25 hr x 3600 s/hr) / (10 x 48 s/k\u03a9) = 46.8 k\u03a9 -> 46.4 k\u03a9 (Figure 10-13, p.38). The Typical Application Circuit (p.1) ties TMR to ground.",
+   "evidence": {
+    "page": 9,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "15"
+   ],
+   "name": "SYSOFF",
+   "type": "input",
+   "subtype": "logic",
+   "description": "System Enable Input. Connect SYSOFF high to turn off the FET connecting the battery to the system output. When an adapter is connected, charging is also disabled. Connect SYSOFF low for normal operation. SYSOFF is internally pulled up to VBAT through a large resistor (approximately 5 M\u03a9). Do not leave SYSOFF unconnected to ensure proper operation.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "SYSOFF with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 0,
+     "typ": null,
+     "max": 0.4,
+     "unit": "V",
+     "condition": "VIL: logic LOW input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": 1.4,
+     "typ": null,
+     "max": 6,
+     "unit": "V",
+     "condition": "VIH: logic HIGH input voltage (EN1, EN2, CE, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 14,
+      "section": "8.5 Electrical Characteristics (logic levels on EN1, EN2, CE, SYSOFF, TD)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "BQ24075/BQ24079 only: pin 15 is TD on BQ24072/73 and ITERM on BQ24074 (Table 7-1, p.8-9; Device Comparison Table 'OPTIONAL FUNCTION' column, p.6: BQ24075 = SYSOFF). | 9.3.5.5 (p.27): 'The BQ24075 and BQ24079 feature a SYSOFF input that allows the user to turn the FET Q2 off and disconnect the battery from the OUT pin. This is useful for disconnecting the system load from the battery, factory programming where the battery is not installed or for host side impedance track fuel gauging, such as bq27500, where the battery open circuit voltage level must be detected before the battery charges or discharges. The /CHG output remains low when SYSOFF is high. Connect SYSOFF to VSS, to turn Q2 on for normal operation. SYSOFF is internally pulled to VBAT through ~5 M\u03a9 resistor.' | 10.2.2.1.2 (p.34): 'Connect SYSOFF high to disconnect the battery from the system load. Connect SYSOFF low for normal operation'. | TYING: 'Do not leave SYSOFF unconnected to ensure proper operation.' (p.8). Logic levels VIL 0 to 0.4 V, VIH 1.4 to 6 V (p.14). | With SYSOFF high Q2 is off in power-down, power-on and standby modes (9.3.1-9.3.2, p.19); 'When an adapter is connected, charging is also disabled.' and OUT is connected to VBAT 'except when SYSOFF is high' (Table 7-1, p.8). Figures 10-10 and 10-11 (p.37) show system ON/OFF with VIN = 6 V and VIN = 0 V for BQ24075/BQ24079. Typical Application Circuit (p.1) labels the pin 'System ON/OFF Control'; Figure 10-13 (p.38) drives it from the HOST.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "16"
+   ],
+   "name": "ISET",
+   "type": "bidirectional",
+   "subtype": "resistor_program_and_monitor",
+   "description": "Fast Charge Current Programming Input. Connect a 590-\u03a9 to 8.9-k\u03a9 resistor from ISET to VSS to program the fast charge current level. Charging is disabled if ISET is left unconnected. While charging, the voltage at ISET reflects the actual charging current and can be used to monitor charge current. See Section 9.3.5.1 for more details.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "ISET with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "recommended": [
+    {
+     "min": 590,
+     "typ": null,
+     "max": 8900,
+     "unit": "\u03a9",
+     "condition": "RISET: fast-charge current programming resistor, ISET to VSS (valid range 590 \u03a9 to 8.9 k\u03a9, p.25)",
+     "notes": "Footnote 1: 'Use a 1% tolerance resistor for RISET to avoid issues with the RISET short test when using the maximum charge current setting.'",
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "drive_strength": null,
+   "notes": "FORMULA (Eq. 2, 9.3.5, p.25): ICHG = KISET/RISET. 'The charge current limit is adjustable up to 1.5 A. The valid resistor range is 590 \u03a9 to 8.9 k\u03a9.' KISET 797/890/975 A\u03a9 min/typ/max; fast charge current range 100 mA to 1500 mA (p.13). Pre-charge IPRECHG = KPRECHG/RISET with KPRECHG 70/88/106 A\u03a9 (p.13). Internal termination threshold (BQ24075 has no ITERM pin): 0.1 x ICHG typ (0.09 to 0.11) for (EN1, EN2) not (LO, LO); 0.033 x ICHG typ (0.027 to 0.040) in USB100 mode (EN1 = EN2 = LO) (p.13). | TYING: 'Charging is disabled if ISET is left unconnected.' (Table 7-1, p.8). Footnote (p.10): 'Use a 1% tolerance resistor for RISET to avoid issues with the RISET short test when using the maximum charge current setting.' ILIM and ISET short test at start-up: ISC 1.3 mA typ, VSC 520 mV typ (p.12). | MONITOR (9.3.5.1, Eq. 3, p.25): 'The current out of ISET is 1/400 (+/-10%) of the charge current.' VISET = ICHARGE / 400 x RISET; 'While charging, the voltage at ISET reflects the actual charging current and can be used to monitor charge current.' (p.8). | 'If ICHG is programmed as greater than the input current limit, the battery will not charge at the rate of ICHG, but at the slower rate of IIN(MAX) (minus the load current on the OUT pin, if any). In this case, the charger timers will be proportionately slowed down.' (p.25). | Design example (10.2.2.2, p.34): RISET = 890 A\u03a9 / 0.8 A = 1.1125 k\u03a9 -> 1.13 k\u03a9. Typical Application Circuit (p.1) and Figure 10-13 (p.38): 1.13 k\u03a9 from ISET to VSS.",
+   "evidence": {
+    "page": 8,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  {
+   "numbers": [
+    "17"
+   ],
+   "name": "Thermal Pad",
+   "type": "passive",
+   "subtype": "thermal_pad",
+   "description": "There is an internal electrical connection between the exposed thermal pad and the VSS pin of the device. The thermal pad must be connected to the same potential as the VSS pin on the printed circuit board. Do not use the thermal pad as the primary ground input for the device. VSS pin must be connected to ground at all times.",
+   "power_domain": null,
+   "alt_functions": [],
+   "is_5v_tolerant": null,
+   "absolute_max": null,
+   "recommended": null,
+   "drive_strength": null,
+   "notes": "Numbered 17 here: the Table 7-1 pin-number columns show no number for the pad ('Thermal Pad' row, p.9); the package drawing set labels it 'EXPOSED PAD 17' (example stencil design, p.52). | CONNECTION as printed: 'must be connected to the same potential as the VSS pin on the printed circuit board' and 'Do not use the thermal pad as the primary ground input for the device. VSS pin must be connected to ground at all times.' (p.9). Layout (12.1, p.40): 'this thermal pad is also the main ground connection for the device. Connect the thermal pad to the PCB ground connection.' and IN/OUT decoupling capacitors go 'to GND (thermal pad)'; (12.3, p.42): 'The power pad should be directly connected to the VSS pin.' The p.9 wording (do not use the pad as the primary ground input) and the p.40 wording (the pad is also the main ground connection) differ between sections. | SOLDERING/LAND (p.50-52): 'The package thermal pad must be soldered to the printed circuit board for thermal and mechanical performance.' (p.50 note 3); exposed pad 1.68 +/- 0.07 mm square (p.50); land pattern example pad 1.68 mm square with 0.2 mm TYP vias drawn in it, 'Vias are optional depending on application' and 'It is recommended that vias under paste be filled, plugged or tented.' (p.51 notes 4-5; PCB attachment reference SLUA271); paste example: 1.55 mm square aperture, 'EXPOSED PAD 17: 85% PRINTED SOLDER COVERAGE BY AREA UNDER PACKAGE', 0.125 mm stencil (p.52). | THERMAL: RthetaJC(bot) 3.8 \u00b0C/W and RthetaJA 44.5 \u00b0C/W (p.11); p.42: die temperature is verified 'by plotting temperature on the bottom of the PCB under the IC (pad should have multiple vias)'.",
+   "evidence": {
+    "page": 9,
+    "section": "7 Pin Configuration and Functions (Table 7-1 Pin Functions)",
+    "confidence": "high",
+    "method": "table"
+   }
+  }
+ ]
+}

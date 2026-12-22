@@ -1,0 +1,66 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:07:41Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:19:13Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      }
+    ],
+    "started_at": "2026-09-30T19:19:13Z"
+  },
+  "mpn": "MMC5983MA",
+  "pdf_path": "..\\..\\reference\\MMC5983MA.pdf",
+  "pdf_sha256": "sha256:71fd8227e4c87e4fa778cf899bb50bbb92c58e9fb7d292472e6b07fb9d1b7db4",
+  "plan_version": "1.0",
+  "scout_ref": "MMC5983MA.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        19,
+        20
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "MMC5983MA.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        9,
+        10,
+        11,
+        12,
+        17,
+        20
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "MMC5983MA.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    }
+  ]
+}

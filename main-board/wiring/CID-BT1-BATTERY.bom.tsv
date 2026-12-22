@@ -1,0 +1,8 @@
+Id	Description	Qty	Unit	Designators	P/N	Manufacturer	MPN
+1	Cable, Battery pack's own lead, 2 wires	45	mm	Pack Lead			
+2	Cable, NTC's own leads, 2 wires	45	mm	NTC Leads			
+3	Connector, LiPo 1800 mAh with PCM, non-magnetic, 2 pins	1		Battery Pack		PowerStream	GM-NM103450-PCB
+4	Connector, NTC thermistor, 10 k, 2 pins	1		NTC Thermistor			
+5	Connector, SH receptacle housing, 4 pos, 1.0 mm, 4 pins	1		BT1 Main Board End	455-1394-ND	JST	SHR-04V-S
+6	Crimp contact, SH, 28-32 AWG	4		BT1 Main Board End	455-2963-1-ND	JST	SSH-003T-P0.2-H
+7	Label on cable, CID-BT1 BATTERY	1		Pack Lead			

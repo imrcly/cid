@@ -1,0 +1,399 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:22:29Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "Arm Cortex-M4 32-bit MCU with FPU, 2.4 GHz multiprotocol SoC (Bluetooth 5, IEEE 802.15.4-2006)",
+  "description": "nRF52840-QIAA: 64 MHz Arm Cortex-M4 with FPU, 1 MB flash, 256 kB RAM, Bluetooth 5 / IEEE 802.15.4 2.4 GHz transceiver, USB 2.0 full speed, aQFN73 7 x 7 mm.",
+  "package": {
+   "code": "aQFN73",
+   "pin_count": 73,
+   "pitch_mm": 0.5,
+   "body_mm": {
+    "length": 7.0,
+    "width": 7.0,
+    "height": 0.85
+   },
+   "thermal_pad": true,
+   "evidence": {
+    "page": 936,
+    "section": "7.2.1 aQFN73 7 x 7 mm package, Table 64 (D,E nom 7.00; A max 0.85; e nom 0.50); pin/ball count 73 and pitch 0.5 from Table 103 (p976); exposed die pad to VSS from Table 61 (p929)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "thermal": {
+   "theta_ja": [
+    {
+     "min": null,
+     "typ": 24.11,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "aQFN73, still air, JEDEC PCB (EIA/JESD51-2)",
+     "notes": "Variant-specific (symbol thetaJA,aQFN73). Value obtained by simulation, not measurement.",
+     "evidence": {
+      "page": 970,
+      "section": "7.4 Package thermal characteristics, Table 98",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "absolute_max": {
+   "VDD": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 3.9,
+     "unit": "V",
+     "condition": "VDD supply voltage",
+     "notes": null,
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Supply voltages)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDDH": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 5.8,
+     "unit": "V",
+     "condition": "VDDH supply voltage",
+     "notes": null,
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Supply voltages)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VBUS": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 5.8,
+     "unit": "V",
+     "condition": "VBUS USB supply voltage",
+     "notes": null,
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Supply voltages)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VSS": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0,
+     "unit": "V",
+     "condition": "VSS",
+     "notes": null,
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Supply voltages)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VIO": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": null,
+     "unit": "V",
+     "condition": "I/O pin voltage V(I/O), VDD <= 3.6 V",
+     "notes": "Datasheet max is VDD + 0.3 V (tracks VDD), so no single numeric max is stored here.",
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (I/O pin voltage)",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 3.9,
+     "unit": "V",
+     "condition": "I/O pin voltage V(I/O), VDD > 3.6 V",
+     "notes": null,
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (I/O pin voltage)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "INFC": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.08,
+     "unit": "A",
+     "condition": "NFC antenna pin current, INFC1/2",
+     "notes": "Datasheet value 80 mA.",
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (NFC antenna pin current)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "RF_input_level": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.01,
+     "unit": "W",
+     "condition": "RF input level (Radio)",
+     "notes": "Datasheet value is 10 dBm (= 10 mW), converted to W.",
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Radio)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Storage temperature, aQFN73 package",
+     "notes": "Variant-specific row (Environmental aQFN73 package) of Table 101.",
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Environmental aQFN73 package)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "VDD": [
+    {
+     "min": 1.7,
+     "typ": 3.0,
+     "max": 3.6,
+     "unit": "V",
+     "condition": "VDD supply voltage, independent of DCDC enable",
+     "notes": "Typ column is the datasheet Nom. value.",
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDD_POR": [
+    {
+     "min": 1.75,
+     "typ": null,
+     "max": null,
+     "unit": "V",
+     "condition": "VDD supply voltage needed during power-on reset",
+     "notes": null,
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VDDH": [
+    {
+     "min": 2.5,
+     "typ": 3.7,
+     "max": 5.5,
+     "unit": "V",
+     "condition": "VDDH supply voltage, independent of DCDC enable",
+     "notes": "Typ column is the datasheet Nom. value.",
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VBUS": [
+    {
+     "min": 4.35,
+     "typ": 5.0,
+     "max": 5.5,
+     "unit": "V",
+     "condition": "VBUS USB supply voltage",
+     "notes": "Typ column is the datasheet Nom. value.",
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "tR_VDD": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.06,
+     "unit": "s",
+     "condition": "Supply rise time (0 V to 1.7 V)",
+     "notes": "Datasheet value 60 ms. Note in datasheet: the on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.",
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "tR_VDDH": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.1,
+     "unit": "s",
+     "condition": "Supply rise time (0 V to 3.7 V)",
+     "notes": "Datasheet value 100 ms. Note in datasheet: the on-chip power-on reset circuitry may not function properly for rise times longer than the specified maximum.",
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TA": [
+    {
+     "min": -40,
+     "typ": 25,
+     "max": 85,
+     "unit": "\u00b0C",
+     "condition": "Operating temperature",
+     "notes": "Typ column is the datasheet Nom. value.",
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 90,
+     "unit": "\u00b0C",
+     "condition": "Junction temperature",
+     "notes": null,
+     "evidence": {
+      "page": 971,
+      "section": "8 Recommended operating conditions, Table 100",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VIH": [
+    {
+     "min": 2.1,
+     "typ": null,
+     "max": null,
+     "unit": "V",
+     "condition": "GPIO input high voltage",
+     "notes": "Datasheet: min 0.7 x VDD, max VDD. Numeric min resolved at nominal VDD = 3.0 V (Table 100 Nom.); scales with VDD.",
+     "evidence": {
+      "page": 370,
+      "section": "6.9.3.1 GPIO Electrical Specification",
+      "confidence": "medium",
+      "method": "calculated"
+     }
+    }
+   ],
+   "VIL": [
+    {
+     "min": 0,
+     "typ": null,
+     "max": 0.9,
+     "unit": "V",
+     "condition": "GPIO input low voltage",
+     "notes": "Datasheet: min VSS, max 0.3 x VDD. Numeric values resolved with VSS = 0 V and nominal VDD = 3.0 V (Table 100 Nom.); max scales with VDD.",
+     "evidence": {
+      "page": 370,
+      "section": "6.9.3.1 GPIO Electrical Specification",
+      "confidence": "medium",
+      "method": "calculated"
+     }
+    }
+   ]
+  },
+  "esd": {
+   "HBM": [
+    {
+     "min": null,
+     "typ": 2000,
+     "max": null,
+     "unit": "V",
+     "condition": "aQFN73 package, Human Body Model, HBM class 2",
+     "notes": "Datasheet prints 2 kV in the Max. column of Table 101; converted kV to V. Variant-specific (aQFN73 row).",
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Environmental aQFN73 package)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "CDM": [
+    {
+     "min": null,
+     "typ": 450,
+     "max": null,
+     "unit": "V",
+     "condition": "aQFN73 package, Charged Device Model",
+     "notes": "Datasheet prints 450 V in the Max. column of Table 101. Variant-specific (aQFN73 row).",
+     "evidence": {
+      "page": 972,
+      "section": "9 Absolute maximum ratings, Table 101 (Environmental aQFN73 package)",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": {
+   "msl": 2,
+   "peak_reflow_c": null,
+   "evidence": {
+    "page": 972,
+    "section": "9 Absolute maximum ratings, Table 101 (Environmental aQFN73 package, MSL)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

@@ -1,0 +1,15 @@
+connectors:
+  CID Wiring:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |
+      CID cave survey instrument: every harness
+      Optical Dynamics
+      Compiled 12/02/2026
+      Tim Miller
+connections:
+  -
+    - CID Wiring

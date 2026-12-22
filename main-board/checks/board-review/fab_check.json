@@ -1,0 +1,13 @@
+{
+ "stage": "fab_check",
+ "board": "main-board/main-board.kicad_pcb",
+ "inputs": {
+  "drill_min_mm": 0.2,
+  "aspect_max": 8.0,
+  "ring_min_mm": 0.1,
+  "web_min_mm": 0.19,
+  "pad_to_mask_clearance_mm": 0.0
+ },
+ "generated": "2026-12-15T12:58:30",
+ "findings": []
+}

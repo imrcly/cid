@@ -1,0 +1,805 @@
+{
+  "base": {
+    "absolute_max": {
+      "IDM_max": [
+        {
+          "condition": "10\u00b5s pulse, duty cycle=1%, TA=+25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": -15,
+          "min": null,
+          "notes": "IDM, pulsed drain current, printed negative (P-channel), magnitude 15 A. Note 6: repetitive rating, pulse width limited by junction temperature.",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "ID_max": [
+        {
+          "condition": "VGS=-4.5V, steady state, TA=+25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": -4.2,
+          "min": null,
+          "notes": "Continuous drain current, printed negative (P-channel), magnitude 4.2 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+          "typ": null,
+          "unit": "A"
+        },
+        {
+          "condition": "VGS=-4.5V, steady state, TA=+70\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": -3.3,
+          "min": null,
+          "notes": "Continuous drain current, printed negative (P-channel), magnitude 3.3 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+          "typ": null,
+          "unit": "A"
+        },
+        {
+          "condition": "VGS=-4.5V, t<10s, TA=+25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": -5.0,
+          "min": null,
+          "notes": "Continuous drain current, printed negative (P-channel), magnitude 5.0 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+          "typ": null,
+          "unit": "A"
+        },
+        {
+          "condition": "VGS=-4.5V, t<10s, TA=+70\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": -4.0,
+          "min": null,
+          "notes": "Continuous drain current, printed negative (P-channel), magnitude 4.0 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "PD_max": [
+        {
+          "condition": "Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": 1.4,
+          "min": null,
+          "notes": "PD. Listed in the Thermal Characteristics table, not in Maximum Ratings; ambient temperature not stated for this row. Datasheet prints one Value column (a rating); stored in max.",
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "TJ_max": [
+        {
+          "condition": "Operating and Storage Temperature Range (TJ, TSTG)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": 150,
+          "min": -55,
+          "notes": "Datasheet prints one combined range for TJ and TSTG.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Operating and Storage Temperature Range (TJ, TSTG)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": 150,
+          "min": -55,
+          "notes": "Datasheet prints one combined range for TJ and TSTG.",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VDS_max": [
+        {
+          "condition": "TA=+25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": -20,
+          "min": null,
+          "notes": "VDSS. P-channel: printed with a negative sign (magnitude 20 V). Datasheet prints one Value column (a rating); stored in max.",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "VGS_max": [
+        {
+          "condition": "TA=+25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Maximum Ratings"
+          },
+          "max": 8,
+          "min": -8,
+          "notes": "VGSS, printed as \u00b18 V.",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features; Note 1"
+        },
+        "mark": "RoHS",
+        "rating": "Directives 2002/95/EC (RoHS), 2011/65/EU (RoHS 2), 2015/863/EU (RoHS 3)"
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features; Note 1"
+        },
+        "mark": "Lead-free",
+        "rating": "No purposely added lead"
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Features; Note 3"
+        },
+        "mark": "Halogen- and Antimony-free (Green)",
+        "rating": "<900ppm Br, <900ppm Cl (<1500ppm total Br+Cl), <1000ppm Sb compounds"
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Mechanical Data"
+        },
+        "mark": "UL 94",
+        "rating": "V-0"
+      },
+      {
+        "evidence": {
+          "confidence": "medium",
+          "method": "prose",
+          "page": 1,
+          "section": "Mechanical Data"
+        },
+        "mark": "MIL-STD-202 Method 208",
+        "rating": "Solderable; matte tin annealed over copper leadframe; e3 symbol printed"
+      }
+    ],
+    "description": "P-channel enhancement mode MOSFET in SOT23: BVDSS -20 V, RDS(on) max 52 m\u03a9 at VGS=-4.5 V and 100 m\u03a9 at VGS=-2.5 V.",
+    "family": "P-channel enhancement mode MOSFET",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "medium",
+        "method": "prose",
+        "page": 1,
+        "section": "Mechanical Data"
+      },
+      "msl": 1,
+      "peak_reflow_c": null
+    },
+    "package": {
+      "body_mm": {
+        "height": 1.025,
+        "length": 2.9,
+        "width": 1.3
+      },
+      "code": "SOT23",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 5,
+        "section": "Package Outline Dimensions - SOT23 (Standard), dims D, E1, A, e (typ)"
+      },
+      "pin_count": 3,
+      "pitch_mm": 0.915,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Gate terminal. Bottom-left lead in the top-view package drawing.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Mechanical Data - Terminals Connections (Top View, Internal Schematic)"
+        },
+        "is_5v_tolerant": null,
+        "name": "G",
+        "notes": "Datasheet prints no pin numbers: the top-view drawing labels the leads only D (single lead at top), G (bottom-left) and S (bottom-right), so 'numbers' carries these printed labels. Single package outline (SOT23 Standard); ordering suffixes -7 and -13 differ only in tape-and-reel packaging.",
+        "numbers": [
+          "G"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "input"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Source terminal. Bottom-right lead in the top-view package drawing.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Mechanical Data - Terminals Connections (Top View, Internal Schematic)"
+        },
+        "is_5v_tolerant": null,
+        "name": "S",
+        "notes": "Internal schematic shows a body diode between source and drain.",
+        "numbers": [
+          "S"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Drain terminal. Single lead at the top in the top-view package drawing.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Mechanical Data - Terminals Connections (Top View, Internal Schematic)"
+        },
+        "is_5v_tolerant": null,
+        "name": "D",
+        "notes": "Internal schematic shows a body diode between source and drain.",
+        "numbers": [
+          "D"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": null,
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {},
+    "thermal": {
+      "theta_ja": [
+        {
+          "condition": "Steady state; Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "RthetaJA. Datasheet prints one unlabeled Value column; stored in typ.",
+          "typ": 90,
+          "unit": "\u00b0C/W"
+        },
+        {
+          "condition": "t<10s; Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "RthetaJA, short-duration row. Datasheet prints one unlabeled Value column; stored in typ.",
+          "typ": 64,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "theta_jc": [
+        {
+          "condition": "Junction to case; Note 7 as printed: short duration pulse test used to minimize self-heating effect",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "RthetaJC. Datasheet prints one unlabeled Value column; stored in typ.",
+          "typ": 33,
+          "unit": "\u00b0C/W"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "transistor"
+  ],
+  "extraction": {
+    "extracted_at": "2026-09-30T19:19:13Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "DMG2305UX.plan.json",
+    "quality_score": 82
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "transistor": "1.0"
+    }
+  },
+  "source": {
+    "datasheet_date": "July 2021",
+    "datasheet_revision": "DS36196 Rev. 8 - 2",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\DMG2305UX.pdf",
+    "manufacturer": "Diodes Incorporated",
+    "mpn": "DMG2305UX",
+    "page_count": 6,
+    "sha256": "sha256:7421a75157a2e700a217d1a20d075216abed29e81192bf7609d3df6dbb08eb2d",
+    "source_url": "www.diodes.com"
+  },
+  "transistor": {
+    "body_diode_vf": [
+      {
+        "condition": "TA=25\u00b0C, -IS=1A",
+        "evidence": {
+          "confidence": "low",
+          "method": "curve",
+          "page": 4,
+          "section": "Figure 8 Diode Forward Voltage vs. Current"
+        },
+        "max": null,
+        "min": null,
+        "notes": "No source-drain voltage row exists in the Electrical Characteristics table; value read from the typical curve in Figure 8 (axes -VSD and -IS, plotted as magnitudes), about \u00b10.02 V reading accuracy.",
+        "typ": 0.71,
+        "unit": "V"
+      },
+      {
+        "condition": "TA=25\u00b0C, -IS=5A",
+        "evidence": {
+          "confidence": "low",
+          "method": "curve",
+          "page": 4,
+          "section": "Figure 8 Diode Forward Voltage vs. Current"
+        },
+        "max": null,
+        "min": null,
+        "notes": "No source-drain voltage row exists in the Electrical Characteristics table; value read from the typical curve in Figure 8 (axes -VSD and -IS, plotted as magnitudes), about \u00b10.02 V reading accuracy.",
+        "typ": 0.9,
+        "unit": "V"
+      },
+      {
+        "condition": "TA=25\u00b0C, -IS=10A",
+        "evidence": {
+          "confidence": "low",
+          "method": "curve",
+          "page": 4,
+          "section": "Figure 8 Diode Forward Voltage vs. Current"
+        },
+        "max": null,
+        "min": null,
+        "notes": "No source-drain voltage row exists in the Electrical Characteristics table; value read from the typical curve in Figure 8 (axes -VSD and -IS, plotted as magnitudes), about \u00b10.02 V reading accuracy.",
+        "typ": 1.01,
+        "unit": "V"
+      }
+    ],
+    "ciss": [
+      {
+        "condition": "VDS=-15V, VGS=0V, f=1.0MHz",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - DYNAMIC CHARACTERISTICS"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Input capacitance, printed 808 pF. Note 8: guaranteed by design, not subject to product testing.",
+        "typ": 8.08e-10,
+        "unit": "F"
+      }
+    ],
+    "coss": [
+      {
+        "condition": "VDS=-15V, VGS=0V, f=1.0MHz",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - DYNAMIC CHARACTERISTICS"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Output capacitance, printed 85 pF. Note 8: guaranteed by design, not subject to product testing.",
+        "typ": 8.5e-11,
+        "unit": "F"
+      }
+    ],
+    "crss": [
+      {
+        "condition": "VDS=-15V, VGS=0V, f=1.0MHz",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - DYNAMIC CHARACTERISTICS"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Reverse transfer capacitance, printed 77 pF. Note 8: guaranteed by design, not subject to product testing.",
+        "typ": 7.7e-11,
+        "unit": "F"
+      }
+    ],
+    "ft": null,
+    "hfe": null,
+    "ic_max": null,
+    "id_max": [
+      {
+        "condition": "VGS=-4.5V, steady state, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        },
+        "max": -4.2,
+        "min": null,
+        "notes": "Continuous drain current, printed negative (P-channel), magnitude 4.2 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "VGS=-4.5V, steady state, TA=+70\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        },
+        "max": -3.3,
+        "min": null,
+        "notes": "Continuous drain current, printed negative (P-channel), magnitude 3.3 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "VGS=-4.5V, t<10s, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        },
+        "max": -5.0,
+        "min": null,
+        "notes": "Continuous drain current, printed negative (P-channel), magnitude 5.0 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate. The Product Summary (page 1) lists the same -5.0A ID Max at TA=+25\u00b0C next to RDS(on) at VGS=-4.5V.",
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "VGS=-4.5V, t<10s, TA=+70\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        },
+        "max": -4.0,
+        "min": null,
+        "notes": "Continuous drain current, printed negative (P-channel), magnitude 4.0 A. Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate.",
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "VGS=-2.5V, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Product Summary"
+        },
+        "max": -3.6,
+        "min": null,
+        "notes": "Product Summary ID Max on the RDS(on) @VGS=-2.5V row, printed negative (P-channel), magnitude 3.6 A. The datasheet does not say whether this is a steady-state or t<10s value.",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "package": {
+      "body_mm": {
+        "height": 1.025,
+        "length": 2.9,
+        "width": 1.3
+      },
+      "code": "SOT23",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 5,
+        "section": "Package Outline Dimensions - SOT23 (Standard), dims D, E1, A, e (typ)"
+      },
+      "pin_count": 3,
+      "pitch_mm": 0.915,
+      "thermal_pad": false
+    },
+    "pin_assignment": {
+      "base_pin": null,
+      "collector_pin": null,
+      "drain_pin": "D",
+      "emitter_pin": null,
+      "gate_pin": "G",
+      "source_pin": "S"
+    },
+    "power_dissipation": [
+      {
+        "condition": "Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics"
+        },
+        "max": 1.4,
+        "min": null,
+        "notes": "PD. Listed in the Thermal Characteristics table; ambient temperature not stated for this row. Datasheet prints one Value column (a rating); stored in max.",
+        "typ": null,
+        "unit": "W"
+      }
+    ],
+    "qg": [
+      {
+        "condition": "VGS=-4.5V, VDS=-4V, ID=-3.5A",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - SWITCHING CHARACTERISTICS"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Total gate charge, printed 10.2 nC. Note 8: guaranteed by design, not subject to product testing.",
+        "typ": 1.02e-08,
+        "unit": "C"
+      }
+    ],
+    "qgd": [
+      {
+        "condition": "VGS=-4.5V, VDS=-4V, ID=-3.5A",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - SWITCHING CHARACTERISTICS"
+        },
+        "max": null,
+        "min": null,
+        "notes": "Gate-drain charge, printed 2.2 nC. Note 8: guaranteed by design, not subject to product testing.",
+        "typ": 2.2e-09,
+        "unit": "C"
+      }
+    ],
+    "rds_on": [
+      {
+        "condition": "VGS=-4.5V, ID=-4.2A, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - ON CHARACTERISTICS"
+        },
+        "max": 0.052,
+        "min": null,
+        "notes": "Static drain-source on-resistance, printed 40 / 52 m\u03a9 (typ / max). Note 7: short duration pulse test.",
+        "typ": 0.04,
+        "unit": "\u03a9"
+      },
+      {
+        "condition": "VGS=-2.5V, ID=-3.4A, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - ON CHARACTERISTICS"
+        },
+        "max": 0.1,
+        "min": null,
+        "notes": "Static drain-source on-resistance, printed 52 / 100 m\u03a9 (typ / max). Note 7: short duration pulse test.",
+        "typ": 0.052,
+        "unit": "\u03a9"
+      },
+      {
+        "condition": "VGS=-1.8V, ID=-2A, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - ON CHARACTERISTICS"
+        },
+        "max": 0.2,
+        "min": null,
+        "notes": "Static drain-source on-resistance, printed 68 / 200 m\u03a9 (typ / max). Note 7: short duration pulse test.",
+        "typ": 0.068,
+        "unit": "\u03a9"
+      }
+    ],
+    "thermal_resistance": {
+      "rtheta_ja": [
+        {
+          "condition": "Steady state; Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "RthetaJA. Datasheet prints one unlabeled Value column; stored in typ.",
+          "typ": 90,
+          "unit": "\u00b0C/W"
+        },
+        {
+          "condition": "t<10s; Note 5: FR-4 PCB, 2oz copper, 1-inch square copper plate",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "RthetaJA, short-duration row. Datasheet prints one unlabeled Value column; stored in typ.",
+          "typ": 64,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "rtheta_jc": [
+        {
+          "condition": "Junction to case; Note 7 as printed: short duration pulse test used to minimize self-heating effect",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 2,
+            "section": "Thermal Characteristics"
+          },
+          "max": null,
+          "min": null,
+          "notes": "RthetaJC. Datasheet prints one unlabeled Value column; stored in typ.",
+          "typ": 33,
+          "unit": "\u00b0C/W"
+        }
+      ],
+      "rtheta_jl": null
+    },
+    "tj_max": [
+      {
+        "condition": "Operating and Storage Temperature Range (TJ, TSTG)",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Thermal Characteristics"
+        },
+        "max": 150,
+        "min": -55,
+        "notes": "Datasheet prints one combined range for TJ and TSTG.",
+        "typ": null,
+        "unit": "\u00b0C"
+      }
+    ],
+    "transistor_type": "mosfet_p",
+    "vbe_sat": null,
+    "vcbo_max": null,
+    "vce_sat": null,
+    "vceo_max": null,
+    "vds_max": [
+      {
+        "condition": "TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        },
+        "max": -20,
+        "min": null,
+        "notes": "VDSS. P-channel: printed with a negative sign (magnitude 20 V). Datasheet prints one Value column (a rating); stored in max.",
+        "typ": null,
+        "unit": "V"
+      },
+      {
+        "condition": "VGS=0V, ID=-250\u00b5A, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - OFF CHARACTERISTICS"
+        },
+        "max": null,
+        "min": -20,
+        "notes": "BVDSS, printed in the Min column with a negative sign (P-channel). Note 7: short duration pulse test.",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vebo_max": null,
+    "vgs_max": [
+      {
+        "condition": "TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Maximum Ratings"
+        },
+        "max": 8,
+        "min": -8,
+        "notes": "VGSS, printed as \u00b18 V.",
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vgs_th": [
+      {
+        "condition": "VDS=VGS, ID=-250\u00b5A, TA=+25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical Characteristics - ON CHARACTERISTICS"
+        },
+        "max": -0.9,
+        "min": -0.5,
+        "notes": "VGS(th), printed with negative signs (P-channel): Min -0.5 V, Max -0.9 V, i.e. magnitude 0.5 V to 0.9 V; typ not printed. Min and Max are stored exactly as printed. Note 7: short duration pulse test.",
+        "typ": null,
+        "unit": "V"
+      }
+    ]
+  }
+}

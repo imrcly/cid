@@ -1,0 +1,55 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:07:55Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:22:29Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      }
+    ],
+    "started_at": "2026-09-30T19:22:29Z"
+  },
+  "mpn": "CPT-9019A-SMT-TR",
+  "pdf_path": "..\\..\\reference\\CPT-9019A.pdf",
+  "pdf_sha256": "sha256:e95745f995562332af220881a66c74cf23cda6d79bfc24d3ce553016fec0450c",
+  "plan_version": "1.0",
+  "scout_ref": "CPT-9019A-SMT-TR.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "CPT-9019A-SMT-TR.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        2
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "CPT-9019A-SMT-TR.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    }
+  ]
+}

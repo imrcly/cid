@@ -1,0 +1,533 @@
+{
+ "task_id": "base",
+ "schema_version": "1.0",
+ "status": "complete",
+ "extracted_at": "2026-09-30T19:46:57Z",
+ "model_tier": "B",
+ "model_id": "claude subagent (tier B)",
+ "data": {
+  "family": "standalone 1-cell linear Li-ion battery charger with power path",
+  "description": "BQ24075: 1.5-A linear Li-ion charger with dynamic power-path management (DPPM); OUT regulated to 5.5 V, BAT charge voltage 4.2 V, input OVP 6.6 V, current-based TS, SYSOFF battery disconnect (family datasheet BQ24072/73/74/75/79)",
+  "package": {
+   "code": "VQFN-16 (RGT0016C)",
+   "pin_count": 16,
+   "pitch_mm": 0.5,
+   "body_mm": {
+    "length": 3.0,
+    "width": 3.0,
+    "height": 1.0
+   },
+   "thermal_pad": true,
+   "evidence": {
+    "page": 50,
+    "section": "Package Outline RGT0016C (body 3.00 x 3.00 mm NOM per Device Information p.1; height is the 1.0 mm max)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "thermal": {
+   "theta_ja": [
+    {
+     "min": null,
+     "typ": 44.5,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "RthetaJA junction-to-ambient thermal resistance, BQ2407x RGT package, 16 pins",
+     "notes": null,
+     "evidence": {
+      "page": 11,
+      "section": "8.4 Thermal Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "theta_jc_top": [
+    {
+     "min": null,
+     "typ": 54.2,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "RthetaJC(top) junction-to-case (top) thermal resistance, BQ2407x RGT package, 16 pins",
+     "notes": null,
+     "evidence": {
+      "page": 11,
+      "section": "8.4 Thermal Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "theta_jc_bot": [
+    {
+     "min": null,
+     "typ": 3.8,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "RthetaJC(bot) junction-to-case (bottom) thermal resistance, BQ2407x RGT package, 16 pins",
+     "notes": null,
+     "evidence": {
+      "page": 11,
+      "section": "8.4 Thermal Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "theta_jb": [
+    {
+     "min": null,
+     "typ": 17.2,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "RthetaJB junction-to-board thermal resistance, BQ2407x RGT package, 16 pins",
+     "notes": null,
+     "evidence": {
+      "page": 11,
+      "section": "8.4 Thermal Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "psi_jt": [
+    {
+     "min": null,
+     "typ": 1.0,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "PsiJT junction-to-top characterization parameter, BQ2407x RGT package, 16 pins",
+     "notes": null,
+     "evidence": {
+      "page": 11,
+      "section": "8.4 Thermal Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "psi_jb": [
+    {
+     "min": null,
+     "typ": 17.1,
+     "max": null,
+     "unit": "\u00b0C/W",
+     "condition": "PsiJB junction-to-board characterization parameter, BQ2407x RGT package, 16 pins",
+     "notes": null,
+     "evidence": {
+      "page": 11,
+      "section": "8.4 Thermal Information",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "absolute_max": {
+   "VIN_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 28,
+     "unit": "V",
+     "condition": "IN with respect to VSS",
+     "notes": "Section 9.3.3 (p.21) also says 'The BQ2407x accepts inputs up to 28 V without damage'; the pin table (p.8) says IN 'can accept voltages up to 26 V without damage but operation is suspended'.",
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VBAT_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 5,
+     "unit": "V",
+     "condition": "BAT with respect to VSS",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VOUT_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "OUT with respect to VSS (one shared table row: OUT, EN1, EN2, CE, TS, ISET, PGOOD, CHG, ILIM, TMR, ITERM, SYSOFF, TD)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "VSIGNAL_max": [
+    {
+     "min": -0.3,
+     "typ": null,
+     "max": 7,
+     "unit": "V",
+     "condition": "EN1, EN2, CE, TS, ISET, PGOOD, CHG, ILIM, TMR, SYSOFF with respect to VSS (same shared row as OUT)",
+     "notes": "The shared row also lists ITERM (exists only on BQ24074) and TD (exists only on BQ24072/BQ24073); neither pin exists on BQ24075.",
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IIN_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 1.6,
+     "unit": "A",
+     "condition": "IN input current",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IOUT_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 5,
+     "unit": "A",
+     "condition": "OUT output current (continuous)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IBAT_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 5,
+     "unit": "A",
+     "condition": "BAT output current, discharge mode (continuous)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "ICHG_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 1.5,
+     "unit": "A",
+     "condition": "BAT output current, charging mode (continuous)",
+     "notes": "Footnote 2: 'The IC operational charging life is reduced to 20,000 hours, when charging at 1.5A and 125\u00b0C. The thermal regulation feature reduces charge current if the IC's junction temperature reaches 125\u00b0C; thus without a good thermal design the maximum programmed charge current may not be reached.'",
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "ISINK_max": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 0.015,
+     "unit": "A",
+     "condition": "Output sink current, CHG and PGOOD",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ_max": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 150,
+     "unit": "\u00b0C",
+     "condition": "Junction temperature",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "Tstg": [
+    {
+     "min": -65,
+     "typ": null,
+     "max": 150,
+     "unit": "\u00b0C",
+     "condition": "Storage temperature",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.1 Absolute Maximum Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "recommended_operating": {
+   "VIN": [
+    {
+     "min": 4.35,
+     "typ": null,
+     "max": 6.4,
+     "unit": "V",
+     "condition": "IN operating voltage range, BQ24072/73/75/79 columns (applies to BQ24075)",
+     "notes": "Listed first because it is the effective operating range for BQ24075. The pin table (p.8) gives the operating range as 4.35 V to 6.6 V for BQ24072/73/75/79; VOVP is 6.4/6.6/6.8 V min/typ/max (p.12).",
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    },
+    {
+     "min": 4.35,
+     "typ": null,
+     "max": 26,
+     "unit": "V",
+     "condition": "IN voltage range (all family members)",
+     "notes": "Above VOVP operation is suspended: 'The input can accept voltages up to 26 V without damage but operation is suspended.' (p.8). Absolute maximum IN is 28 V (p.10).",
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IIN": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 1.5,
+     "unit": "A",
+     "condition": "Input current, IN pin",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IOUT": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 4.5,
+     "unit": "A",
+     "condition": "Current, OUT pin",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "IBAT": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 4.5,
+     "unit": "A",
+     "condition": "Current, BAT pin (Discharging)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "ICHG": [
+    {
+     "min": null,
+     "typ": null,
+     "max": 1.5,
+     "unit": "A",
+     "condition": "Current, BAT pin (Charging)",
+     "notes": "Footnote 2: 'The IC operational charging life is reduced to 20,000 hours, when charging at 1.5A and 125\u00b0C. The thermal regulation feature reduces charge current if the IC's junction temperature reaches 125\u00b0C; thus without a good thermal design the maximum programmed charge current may not be reached.'",
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "TJ": [
+    {
+     "min": -40,
+     "typ": null,
+     "max": 125,
+     "unit": "\u00b0C",
+     "condition": "Junction temperature",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "RILIM": [
+    {
+     "min": 1100,
+     "typ": null,
+     "max": 8000,
+     "unit": "\u03a9",
+     "condition": "Maximum input current programming resistor (ILIM to VSS)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "RISET": [
+    {
+     "min": 590,
+     "typ": null,
+     "max": 8900,
+     "unit": "\u03a9",
+     "condition": "Fast-charge current programming resistor (ISET to VSS)",
+     "notes": "Footnote 1: 'Use a 1% tolerance resistor for RISET to avoid issues with the RISET short test when using the maximum charge current setting.'",
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "RTMR": [
+    {
+     "min": 18000,
+     "typ": null,
+     "max": 72000,
+     "unit": "\u03a9",
+     "condition": "Timer programming resistor (TMR to VSS)",
+     "notes": null,
+     "evidence": {
+      "page": 10,
+      "section": "8.3 Recommended Operating Conditions",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "esd": {
+   "HBM": [
+    {
+     "min": null,
+     "typ": 2000,
+     "max": null,
+     "unit": "V",
+     "condition": "Human body model (HBM), per ANSI/ESDA/JEDEC JS-001; rating is +/-2000 V",
+     "notes": "Footnote 1: JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.",
+     "evidence": {
+      "page": 10,
+      "section": "8.2 ESD Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ],
+   "CDM": [
+    {
+     "min": null,
+     "typ": 500,
+     "max": null,
+     "unit": "V",
+     "condition": "Charged-device model (CDM), per JEDEC specification JESD22-C101; rating is +/-500 V",
+     "notes": "Footnote 2: JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.",
+     "evidence": {
+      "page": 10,
+      "section": "8.2 ESD Ratings",
+      "confidence": "high",
+      "method": "table"
+     }
+    }
+   ]
+  },
+  "moisture_sensitivity": {
+   "msl": 2,
+   "peak_reflow_c": 260,
+   "evidence": {
+    "page": 44,
+    "section": "Package Option Addendum: Packaging Information, BQ24075RGTR row (MSL rating/Peak reflow: Level-2-260C-1 YEAR)",
+    "confidence": "high",
+    "method": "table"
+   }
+  },
+  "compliance": [
+   {
+    "mark": "RoHS",
+    "rating": "Yes",
+    "evidence": {
+     "page": 44,
+     "section": "Package Option Addendum: Packaging Information, BQ24075RGTR row (RoHS column)",
+     "confidence": "high",
+     "method": "table"
+    }
+   },
+   {
+    "mark": "Halogen-free (Br, Sb)",
+    "rating": "package materials contain no halogens, including bromine (Br) or antimony (Sb), above 0.1% of total product weight",
+    "evidence": {
+     "page": 6,
+     "section": "6 Device Comparison Table, footnote 2",
+     "confidence": "medium",
+     "method": "prose"
+    }
+   }
+  ],
+  "pinout": [],
+  "pin_relationships": []
+ }
+}

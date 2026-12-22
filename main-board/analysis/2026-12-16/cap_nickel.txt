@@ -1,0 +1,14 @@
+U1: part, value, centre distance mm, nickel mg, share of nickel / distance^3, field left at 0.1 % and 1 % of saturation, uT
+  C12  22uF    3.50  1.770   81%   0.451    4.51
+  C21  22uF    7.50  1.770    8%   0.046    0.46
+  C24  0.1uF   3.46  0.064    3%   0.017    0.17
+  C13  0.1uF   3.92  0.064    2%   0.012    0.12
+  C25  1uF     4.38  0.080    2%   0.010    0.10
+  C29  22uF   15.91  1.770    1%   0.005    0.05
+U2: part, value, centre distance mm, nickel mg, share of nickel / distance^3, field left at 0.1 % and 1 % of saturation, uT
+  C15  22uF    3.67  1.770   88%   0.391    3.91
+  C32  0.1uF   3.54  0.064    4%   0.016    0.16
+  C14  0.1uF   3.72  0.064    3%   0.014    0.14
+  C33  1uF     4.44  0.080    2%   0.010    0.10
+  C7   4.7uF   9.45  0.378    1%   0.005    0.05
+  C9   4.7uF  10.04  0.378    1%   0.004    0.04

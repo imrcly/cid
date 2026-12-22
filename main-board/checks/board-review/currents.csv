@@ -1,0 +1,8 @@
+net,current_a,source,from
+VBUS,0.45,"main-board/analysis/ROUTING-2026-11-20.md Design currents: 0.36 A charge + 0.08 A system, continuous",J1.1
+/Power/+SYS,0.4,"main-board/analysis/ROUTING-2026-11-20.md Design currents",U10.10
++BATT,0.4,"main-board/analysis/ROUTING-2026-11-20.md Design currents",BT1.3
++3V3_LASER,0.3,"main-board/analysis/ROUTING-2026-11-20.md Design currents; M88X manual p.7 300 mA",U13.5
++3V3,0.2,"main-board/analysis/ROUTING-2026-11-20.md Design currents: ADP151 rated output",U11.5
+/MCU/+3V3_DISP,0.2,"upper bound: the whole ADP151 rated output",Q1.3
+Net-(U4-VBUS),0.05,"USB block supply only; upper bound",R8.2

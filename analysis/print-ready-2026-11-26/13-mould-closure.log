@@ -1,0 +1,8 @@
+OK  keypad: cavity x core        0.0000 mm^3 (halves close clean)
+OK  keypad: part x cavity        0.0000 mm^3 of mould material inside the keypad (part vol 9128.4)
+OK  keypad: part x core          0.0000 mm^3 of mould material inside the keypad (part vol 9128.4)
+OK  keypad: parting plane        cavity bottom Z1.00, part Z-3.00..5.50 (core rises to Z3.60: index pegs + plunger core above the plane)
+    closed block 129.6 cm^3: cavity 81.4 + core 34.9 + empty 13.29 cm^3 (keypad 9.13 + feed/vents/bores 4.16)
+OK  gasket: pocket vs base land  pocket 1757.8 mm^2, land 1757.8 mm^2: gasket off the land 0.00, land uncovered 0.00 mm^2; holes 11 vs 11
+OK  gasket: pocket depth         1.00 mm (gasket 1.0)
+RESULT: PASS

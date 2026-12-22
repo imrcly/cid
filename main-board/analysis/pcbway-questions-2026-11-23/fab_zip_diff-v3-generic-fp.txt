@@ -1,0 +1,41 @@
+PCBWay_bom.csv                   differs: 6 lines only in A, 6 only in B
+    -BZ1,1,Buzzer,CPT9019ASMTTR,,CPT-9019A-SMT-TR,,smt,"Buzzer, polarized",,2223-CPT-9019A-SMT-TR-ND,,CUI Devices,,,,,,
+    +BZ1,1,Buzzer,Buzzer_SMD_9x9mm_P8.7mm,,CPT-9019A-SMT-TR,,smt,"Buzzer, polarized",,2223-CPT-9019A-SMT-TR-ND,,CUI Devices,,,,,,
+    -"C11, C12, C15, C21, C29",5,10uF,C_0603_1608Metric,,CL10A106MP8NQWC,,smt,Unpolarized capacitor,,1276-CL10A106MP8NQWCCT-ND,Murata,Samsung Electro-Mech
+    +"C11, C12, C15, C21, C29",5,10uF,C_0603_1608Metric,,CL10A106MP8NQWC,,smt,Unpolarized capacitor,,1276-CL10A106MP8NQWCCT-ND,Samsung Electro-Mechanics,S
+    -Q1,1,DMP2045U-7,SOT96P240X115-3N,,DMP2045U-7,,smt,"MOSFET P-CH 20V 4.3A SOT23, 45 mOhm @ -4.5 V, ESD-protected gate",,DMP2045U-7DICT-ND,,Diodes Incor
+    +Q1,1,DMP2045U-7,SOT-23,,DMP2045U-7,,smt,"MOSFET P-CH 20V 4.3A SOT23, 45 mOhm @ -4.5 V, ESD-protected gate",,DMP2045U-7DICT-ND,,Diodes Incorporated,,,
+PCBWay_netlist.ipc               same
+PCBWay_positions.csv             differs: 6 lines only in A, 6 only in B
+    -126.0,-151.825,0.0,top,BZ1,CPT-9019A-SMT-TR,,CPT9019ASMTTR,Buzzer,smt
+    +126.0,-151.825,0.0,top,BZ1,CPT-9019A-SMT-TR,,Buzzer_SMD_9x9mm_P8.7mm,Buzzer,smt
+    -121.14,-118.62,90.0,top,Q1,DMP2045U-7,,SOT96P240X115-3N,DMP2045U-7,smt
+    +121.14,-118.62,90.0,top,Q1,DMP2045U-7,,SOT-23,DMP2045U-7,smt
+    -116.9325,-133.055,0.0,top,U1,MMC5983MA,,MMC5983MA,MMC5983MA,smt
+    -113.174781,-148.62,0.0,top,U10,BQ24075RGTR,,QFN50P300X300X100-17N-D_ThermalVias,BQ24075RGTR,smt
+main-board-B_Cu.gbr              differs: 2057 lines only in A, 2057 only in B
+    -%TO.N,/MCU/DISP_SCK*%
+    +%TO.N,/MCU/VBAT_SENSE*%
+    -X124947225Y-120007750D02*
+    +X119908995Y-124044003D02*
+    -X124950633Y-120015353D01*
+    -X124954378Y-120080611D01*
+main-board-B_Mask.gbr            same
+main-board-B_Paste.gbr           same
+main-board-B_SilkS.gbr           same
+main-board-Edge_Cuts.gbr         same
+main-board-F_Cu.gbr              differs: 14176 lines only in A, 14176 only in B
+    +%TO.N,+3V3*%
+    +G36*
+    +X119873588Y-105294033D02*
+    +G01*
+    +X119969176Y-105321631D01*
+    +X119970974Y-105322316D01*
+main-board-F_Mask.gbr            same
+main-board-F_Paste.gbr           same
+main-board-F_SilkS.gbr           same
+main-board-In1_Cu.gbr            same
+main-board-In2_Cu.gbr            same
+main-board-NPTH.drl              same
+main-board-PTH.drl               same
+main-board-User_Comments.gbr     same

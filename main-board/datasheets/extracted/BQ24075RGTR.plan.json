@@ -1,0 +1,103 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:11:52Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:46:58Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "regulator"
+      }
+    ],
+    "started_at": "2026-09-30T19:46:57Z"
+  },
+  "mpn": "BQ24075RGTR",
+  "pdf_path": "..\\..\\reference\\bq24075.pdf",
+  "pdf_sha256": "sha256:19bd875e3fada54e74efaca074335c13eb87d0537f895c3234bf77387cbf1dd8",
+  "plan_version": "1.0",
+  "scout_ref": "BQ24075RGTR.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        10,
+        11,
+        12,
+        13,
+        14,
+        44,
+        50
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "BQ24075RGTR.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        8,
+        9,
+        38
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "BQ24075RGTR.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        6,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        19,
+        21,
+        22,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        34,
+        35,
+        38
+      ],
+      "prompt_template": "skills/datasheets/prompts/regulator.md",
+      "result_ref": "BQ24075RGTR.regulator.result.json",
+      "schema": "skills/datasheets/schemas/regulator.schema.json",
+      "status": "complete",
+      "subagent_role": "regulator",
+      "task_id": "regulator",
+      "tier": "B"
+    }
+  ]
+}

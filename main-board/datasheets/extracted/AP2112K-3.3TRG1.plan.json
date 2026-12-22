@@ -1,0 +1,86 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:08:35Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:46:57Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "regulator"
+      }
+    ],
+    "started_at": "2026-09-30T19:46:57Z"
+  },
+  "mpn": "AP2112K-3.3TRG1",
+  "pdf_path": "..\\..\\reference\\AP2112.pdf",
+  "pdf_sha256": "sha256:ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f",
+  "plan_version": "1.0",
+  "scout_ref": "AP2112K-3.3TRG1.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        3,
+        8,
+        12,
+        14
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "AP2112K-3.3TRG1.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        12
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "AP2112K-3.3TRG1.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        2,
+        3,
+        8,
+        10,
+        11,
+        12
+      ],
+      "prompt_template": "skills/datasheets/prompts/regulator.md",
+      "result_ref": "AP2112K-3.3TRG1.regulator.result.json",
+      "schema": "skills/datasheets/schemas/regulator.schema.json",
+      "status": "complete",
+      "subagent_role": "regulator",
+      "task_id": "regulator",
+      "tier": "B"
+    }
+  ]
+}

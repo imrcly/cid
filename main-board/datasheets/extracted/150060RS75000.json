@@ -1,0 +1,511 @@
+{
+  "base": {
+    "absolute_max": {
+      "IF_max": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": 0.03,
+          "min": null,
+          "notes": "Continuous Forward Current IF (30 mA)",
+          "typ": null,
+          "unit": "A"
+        },
+        {
+          "condition": "TA=85\u00b0C (derated)",
+          "evidence": {
+            "confidence": "medium",
+            "method": "curve",
+            "page": 4,
+            "section": "Derating Curve"
+          },
+          "max": 0.0143,
+          "min": null,
+          "notes": "Derating Curve: 30 mA up to TA=50\u00b0C, then linear derating to about 14.3 mA at TA=85\u00b0C, 0 mA above 85\u00b0C. Approximate value read from the graph's vector coordinates.",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "IF_peak_max": [
+        {
+          "condition": "duty/ 10 @ 1 kHz, TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": 0.1,
+          "min": null,
+          "notes": "Peak Forward Current IF Peak (100 mA); test condition printed as 'duty/ 10 @ 1 kHz'",
+          "typ": null,
+          "unit": "A"
+        }
+      ],
+      "PDiss_max": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": 0.072,
+          "min": null,
+          "notes": "Power Dissipation PDiss (72 mW)",
+          "typ": null,
+          "unit": "W"
+        }
+      ],
+      "Storage_RH_max": [
+        {
+          "condition": "Storage Conditions (in original packaging), < 40 \u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "General Information"
+          },
+          "max": 90,
+          "min": null,
+          "notes": "printed '< 40 \u00b0C ; < 90 % RH'",
+          "typ": null,
+          "unit": "%"
+        }
+      ],
+      "TJ_max": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": 95,
+          "min": null,
+          "notes": "Junction Temperature TJ (95 \u00b0C)",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tpeak_reflow": [
+        {
+          "condition": "PB-Free assembly, package thickness < 1.6 mm (260 \u00b0C in all three volume classes); time within 5 \u00b0C of actual peak max. 10 s; applied cycles 2 max.",
+          "evidence": {
+            "confidence": "high",
+            "method": "derived",
+            "page": 6,
+            "section": "Package Classification Reflow Temperature"
+          },
+          "max": 260,
+          "min": null,
+          "notes": "Package Classification Reflow Temperature table row selected by the part's 0,7 mm thickness (page 1 Dimensions); refer to IPC/ JEDEC J-STD-020E as printed",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "Tstg": [
+        {
+          "condition": "Storage Conditions (for single parts)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "General Information"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": "printed '-40 up to +85 \u00b0C'",
+          "typ": null,
+          "unit": "\u00b0C"
+        },
+        {
+          "condition": "Storage Conditions (in original packaging)",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "General Information"
+          },
+          "max": 40,
+          "min": null,
+          "notes": "printed '< 40 \u00b0C ; < 90 % RH'",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ],
+      "VREV_max": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": 5,
+          "min": null,
+          "notes": "Reverse Voltage VREV (5 V)",
+          "typ": null,
+          "unit": "V"
+        }
+      ],
+      "Vesd_HBM": [
+        {
+          "condition": "TA=25\u00b0C",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": 2000,
+          "min": null,
+          "notes": "ESD Threshold/ Human Body Model VESD HBM (2000 V)",
+          "typ": null,
+          "unit": "V"
+        }
+      ]
+    },
+    "compliance": [
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Certification"
+        },
+        "mark": "RoHS",
+        "rating": "Compliant [ 2011/65/EU&2015/863 ]"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Certification"
+        },
+        "mark": "REACh",
+        "rating": "Conform or declared [ (EC)1907/2006 ]"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Certification"
+        },
+        "mark": "Halogen Free",
+        "rating": "Conform [ IEC 61249-2-21 ]"
+      },
+      {
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Certification"
+        },
+        "mark": "Halogen Free",
+        "rating": "Conform [ JEDEC JS709B ]"
+      }
+    ],
+    "description": "Red AlInGaP chip LED, waterclear lens, 0603; 250 mcd typ. at 20 mA",
+    "esd": {
+      "HBM": [
+        {
+          "condition": "ESD Threshold/ Human Body Model",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+          },
+          "max": null,
+          "min": null,
+          "notes": "Listed in the Absolute Maximum Ratings table as VESD HBM",
+          "typ": 2000,
+          "unit": "V"
+        }
+      ]
+    },
+    "family": "SMT mono-color chip LED, waterclear lens (WL-SMCW)",
+    "moisture_sensitivity": {
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 1,
+        "section": "General Information"
+      },
+      "msl": 3,
+      "peak_reflow_c": null
+    },
+    "package": {
+      "body_mm": {
+        "height": 0.7,
+        "length": 1.6,
+        "width": 0.8
+      },
+      "code": "0603",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 1,
+        "section": "Dimensions [mm] (1,6 / 0,8 / 0,7 \u00b10,1; two pads, 1 and 2); Size/Type 0603 in title block"
+      },
+      "pin_count": 2,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "pin_relationships": [],
+    "pinout": [
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Cathode, the '-' terminal. The datasheet Schematic labels pad 1 '-' with the diode-symbol bar on the pad-1 side; the Polarity Mark (small black triangle on the body) sits at the pad-1 end, and the triangle in the Dimensions top view points at pad 1.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Schematic; Dimensions [mm] (Polarity Mark)"
+        },
+        "is_5v_tolerant": null,
+        "name": "Cathode",
+        "notes": "Single-variant datasheet (150060RS75000), 0603 chip LED with two pads. Pad 2 is the anode. The Polarity Mark end is the cathode end.",
+        "numbers": [
+          "1"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "cathode",
+        "type": "passive"
+      },
+      {
+        "absolute_max": null,
+        "alt_functions": [],
+        "description": "Anode, the '+' terminal. The datasheet Schematic labels pad 2 '+', on the triangle-base side of the diode symbol, opposite the Polarity Mark end.",
+        "drive_strength": null,
+        "evidence": {
+          "confidence": "high",
+          "method": "curve",
+          "page": 1,
+          "section": "Schematic; Dimensions [mm] (Polarity Mark)"
+        },
+        "is_5v_tolerant": null,
+        "name": "Anode",
+        "notes": "Pad 1 is the cathode. Reverse voltage rating is 5 V (base.absolute_max.VREV_max).",
+        "numbers": [
+          "2"
+        ],
+        "power_domain": null,
+        "recommended": null,
+        "subtype": "anode",
+        "type": "passive"
+      }
+    ],
+    "recommended_operating": {
+      "TA": [
+        {
+          "condition": "Operating Temperature",
+          "evidence": {
+            "confidence": "high",
+            "method": "table",
+            "page": 1,
+            "section": "General Information"
+          },
+          "max": 85,
+          "min": -40,
+          "notes": "printed '-40 up to +85 \u00b0C'",
+          "typ": null,
+          "unit": "\u00b0C"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "diode"
+  ],
+  "diode": {
+    "breakdown_voltage": null,
+    "cd": null,
+    "diode_type": "signal",
+    "if_max": [
+      {
+        "condition": "Continuous forward current IF, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+        },
+        "max": 0.03,
+        "min": null,
+        "notes": null,
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "Peak forward current IF Peak, duty/ 10 @ 1 kHz, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+        },
+        "max": 0.1,
+        "min": null,
+        "notes": "test condition printed as 'duty/ 10 @ 1 kHz'",
+        "typ": null,
+        "unit": "A"
+      },
+      {
+        "condition": "Continuous forward current derated to TA=85\u00b0C",
+        "evidence": {
+          "confidence": "medium",
+          "method": "curve",
+          "page": 4,
+          "section": "Derating Curve"
+        },
+        "max": 0.0143,
+        "min": null,
+        "notes": "Derating Curve: 30 mA up to TA=50\u00b0C, then linear derating to about 14.3 mA at TA=85\u00b0C, 0 mA above 85\u00b0C. Approximate value read from the graph's vector coordinates.",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "ifsm": null,
+    "ir": [
+      {
+        "condition": "VR=5V",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical & Optical Properties"
+        },
+        "max": 1e-05,
+        "min": null,
+        "notes": "Reverse Current IREV, max. 10 \u00b5A",
+        "typ": null,
+        "unit": "A"
+      }
+    ],
+    "marking_code": null,
+    "package": {
+      "body_mm": {
+        "height": 0.7,
+        "length": 1.6,
+        "width": 0.8
+      },
+      "code": "0603",
+      "evidence": {
+        "confidence": "high",
+        "method": "table",
+        "page": 1,
+        "section": "Dimensions [mm] (1,6 / 0,8 / 0,7 \u00b10,1; two pads, 1 and 2); Size/Type 0603 in title block"
+      },
+      "pin_count": 2,
+      "pitch_mm": null,
+      "thermal_pad": false
+    },
+    "polarity_marking_convention": "Polarity Mark (small black triangle on the body) at the pad-1 end; the datasheet Schematic labels pad 1 '-' (cathode, symbol bar side) and pad 2 '+' (anode)",
+    "power_dissipation": [
+      {
+        "condition": "TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+        },
+        "max": 0.072,
+        "min": null,
+        "notes": "Power Dissipation PDiss (72 mW)",
+        "typ": null,
+        "unit": "W"
+      }
+    ],
+    "thermal_resistance": null,
+    "tj_max": [
+      {
+        "condition": "max: Junction Temperature TJ, TA=25\u00b0C; min: lower limit of the ambient Operating Temperature (-40 up to +85 \u00b0C)",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C); General Information"
+        },
+        "max": 95,
+        "min": -40,
+        "notes": "The datasheet gives no junction-temperature lower bound; min is the ambient operating lower limit.",
+        "typ": null,
+        "unit": "\u00b0C"
+      }
+    ],
+    "trr": null,
+    "vf": [
+      {
+        "condition": "IF=20mA",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 2,
+          "section": "Electrical & Optical Properties"
+        },
+        "max": 2.4,
+        "min": null,
+        "notes": "Forward Voltage VF, typ. 2 V / max. 2.4 V",
+        "typ": 2,
+        "unit": "V"
+      }
+    ],
+    "vr_max": [
+      {
+        "condition": "Reverse Voltage VREV, TA=25\u00b0C",
+        "evidence": {
+          "confidence": "high",
+          "method": "table",
+          "page": 1,
+          "section": "Absolute Maximum Ratings (Ambient Temperature 25\u00b0C)"
+        },
+        "max": 5,
+        "min": null,
+        "notes": null,
+        "typ": null,
+        "unit": "V"
+      }
+    ],
+    "vz": null
+  },
+  "extraction": {
+    "extracted_at": "2026-09-30T19:19:13Z",
+    "extractor_schema_version": "1.0",
+    "extractor_scout": null,
+    "plan_ref": "150060RS75000.plan.json",
+    "quality_score": 86
+  },
+  "schema_version": {
+    "base": "1.0",
+    "categories": {
+      "diode": "1.0"
+    }
+  },
+  "source": {
+    "datasheet_date": "2019-02-26",
+    "datasheet_revision": "002.009",
+    "family_ref": null,
+    "local_path": "..\\..\\reference\\150060RS75000.pdf",
+    "manufacturer": "W\u00fcrth Elektronik",
+    "mpn": "150060RS75000",
+    "page_count": 8,
+    "sha256": "sha256:53fc6e5139c3738e3b8880e67a004a68b9d66627272a534ae81cb7ff6ffbdbbb",
+    "source_url": "www.we-online.com"
+  }
+}

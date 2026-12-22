@@ -1,0 +1,19 @@
+main-board: PCBWay rule floor, mounting-hole clearance, label, fiducials, 3D models
+
+- Board rules raised to the carrier_r9 PCBWay floor (track 0.127, via 0.303,
+  hole clearance 0.1778, hole-to-hole 0.2794, through hole 0.2, copper to
+  edge 0.35); min_resolved_spokes stays 1. Default via 0.45/0.25 like every
+  placed via.
+- Zones refilled under the new rules: the GND pours had been 0.15 mm from
+  the four M2.5 mounting holes.
+- "CID MAIN v2 2026-11" on B.Silkscreen, between H4 and H3.
+- FID1-3 pads carry the global-fiducial property of KiCad's
+  Fiducial_1mm_Mask2mm (the only library difference).
+- U3 3D model: ASM330LHHXTR.step at -90 X (body 3.00 x 2.50 x 0.86 mm on
+  the pads, pin-1 dot over pad 1, checked in an exported board STEP).
+- CID.pretty upgraded to the KiCad 10 format (kicad-cli fp upgrade); the
+  U3 and BZ1 library footprints now carry the board's model settings.
+
+DRC (parity, refilled): 0 violations, 0 unconnected, 0 parity.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

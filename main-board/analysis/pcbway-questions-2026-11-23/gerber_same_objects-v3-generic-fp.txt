@@ -1,0 +1,4 @@
+main-board-F_Cu.gbr      1248 vs 1248 objects, same objects
+main-board-B_Cu.gbr      351 vs 351 objects, same objects
+main-board-In1_Cu.gbr    157 vs 157 objects, same objects
+main-board-In2_Cu.gbr    159 vs 159 objects, same objects

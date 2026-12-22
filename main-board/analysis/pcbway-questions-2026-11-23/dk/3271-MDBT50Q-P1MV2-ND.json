@@ -1,0 +1,229 @@
+{
+ "SearchLocaleUsed": {
+  "Site": "US",
+  "Language": "en",
+  "Currency": "USD"
+ },
+ "Product": {
+  "Description": {
+   "ProductDescription": "RF TXRX MOD 802.15.4 BT TH SMD",
+   "DetailedDescription": "802.15.4, Bluetooth Bluetooth v5.4, Zigbee\u00ae Transceiver Module 2.36GHz ~ 2.5GHz PCB Trace Surface Mount"
+  },
+  "Manufacturer": {
+   "Id": 3271,
+   "Name": "Raytac"
+  },
+  "ManufacturerProductNumber": "MDBT50Q-P1MV2",
+  "UnitPrice": 6.4,
+  "ProductUrl": "https://www.digikey.com/en/products/detail/raytac/MDBT50Q-P1MV2/13677599",
+  "DatasheetUrl": "https://www.raytac.com/download/index.php?index_id=43",
+  "PhotoUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/images/4189/MFG_MDBT50Q-P1MV2.jpg",
+  "ProductVariations": [
+   {
+    "DigiKeyProductNumber": "3271-MDBT50Q-P1MV2-ND",
+    "PackageType": {
+     "Id": 804,
+     "Name": "Retail Package"
+    },
+    "StandardPricing": [
+     {
+      "BreakQuantity": 1,
+      "UnitPrice": 6.4,
+      "TotalPrice": 6.4
+     }
+    ],
+    "MyPricing": [],
+    "MarketPlace": true,
+    "TariffActive": false,
+    "Supplier": {
+     "Id": 3271,
+     "Name": "Raytac"
+    },
+    "QuantityAvailableforPackageType": 37,
+    "MaxQuantityForDistribution": 999999999,
+    "MinimumOrderQuantity": 1,
+    "StandardPackage": 1,
+    "DigiReelFee": 0.0
+   }
+  ],
+  "QuantityAvailable": 37,
+  "ProductStatus": {
+   "Id": 0,
+   "Status": "Active"
+  },
+  "BackOrderNotAllowed": true,
+  "NormallyStocking": true,
+  "Discontinued": false,
+  "EndOfLife": false,
+  "Ncnr": true,
+  "PrimaryVideoUrl": "",
+  "Parameters": [
+   {
+    "ParameterId": 2697,
+    "ParameterText": "DigiKey Programmable",
+    "ParameterType": "String",
+    "ValueId": "750491",
+    "ValueText": "Not Verified"
+   },
+   {
+    "ParameterId": 1883,
+    "ParameterText": "RF Family/Standard",
+    "ParameterType": "String",
+    "ValueId": "286796",
+    "ValueText": "802.15.4, Bluetooth"
+   },
+   {
+    "ParameterId": 578,
+    "ParameterText": "Protocol",
+    "ParameterType": "String",
+    "ValueId": "815088",
+    "ValueText": "Bluetooth v5.4, Zigbee\u00ae"
+   },
+   {
+    "ParameterId": 1882,
+    "ParameterText": "Modulation",
+    "ParameterType": "String",
+    "ValueId": "1",
+    "ValueText": "-"
+   },
+   {
+    "ParameterId": 139,
+    "ParameterText": "Frequency",
+    "ParameterType": "String",
+    "ValueId": "128177",
+    "ValueText": "2.36GHz ~ 2.5GHz"
+   },
+   {
+    "ParameterId": 448,
+    "ParameterText": "Data Rate",
+    "ParameterType": "String",
+    "ValueId": "168308",
+    "ValueText": "2Mbps"
+   },
+   {
+    "ParameterId": 306,
+    "ParameterText": "Power - Output",
+    "ParameterType": "String",
+    "ValueId": "293972",
+    "ValueText": "8dBm"
+   },
+   {
+    "ParameterId": 54,
+    "ParameterText": "Sensitivity",
+    "ParameterType": "String",
+    "ValueId": "70611",
+    "ValueText": "-103dBm"
+   },
+   {
+    "ParameterId": 1884,
+    "ParameterText": "Serial Interfaces",
+    "ParameterType": "String",
+    "ValueId": "798145",
+    "ValueText": "ADC, GPIO, I2C, I2S, PDM, PWM, SPI, UART, USB"
+   },
+   {
+    "ParameterId": 965,
+    "ParameterText": "Antenna Type",
+    "ParameterType": "String",
+    "ValueId": "385060",
+    "ValueText": "PCB Trace"
+   },
+   {
+    "ParameterId": 984,
+    "ParameterText": "Utilized IC / Part",
+    "ParameterType": "String",
+    "ValueId": "380726",
+    "ValueText": "nRF52840"
+   },
+   {
+    "ParameterId": 142,
+    "ParameterText": "Memory Size",
+    "ParameterType": "String",
+    "ValueId": "120533",
+    "ValueText": "1MB Flash, 256kB RAM"
+   },
+   {
+    "ParameterId": 276,
+    "ParameterText": "Voltage - Supply",
+    "ParameterType": "String",
+    "ValueId": "59589",
+    "ValueText": "1.7V ~ 5.5V"
+   },
+   {
+    "ParameterId": 824,
+    "ParameterText": "Current - Receiving",
+    "ParameterType": "String",
+    "ValueId": "178320",
+    "ValueText": "3.7mA ~ 11.1mA"
+   },
+   {
+    "ParameterId": 826,
+    "ParameterText": "Current - Transmitting",
+    "ParameterType": "String",
+    "ValueId": "487896",
+    "ValueText": "2.7mA ~ 32.7mA"
+   },
+   {
+    "ParameterId": 69,
+    "ParameterText": "Mounting Type",
+    "ParameterType": "String",
+    "ValueId": "409393",
+    "ValueText": "Surface Mount"
+   },
+   {
+    "ParameterId": 252,
+    "ParameterText": "Operating Temperature",
+    "ParameterType": "String",
+    "ValueId": "212621",
+    "ValueText": "-40\u00b0C ~ 85\u00b0C (TA)"
+   },
+   {
+    "ParameterId": 16,
+    "ParameterText": "Package / Case",
+    "ParameterType": "String",
+    "ValueId": "258397",
+    "ValueText": "61-SMD Module"
+   }
+  ],
+  "BaseProductNumber": {},
+  "Category": {
+   "CategoryId": 37,
+   "ParentId": 0,
+   "Name": "RF and Wireless",
+   "ProductCount": 0,
+   "NewProductCount": 0,
+   "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/200/442/232/MFG_XR112_Front_tmb.jpg",
+   "SeoDescription": "Radio Frequency and Intermediate Frequency (RF/IF) products are used for wireless transmission of information by means of electromagnetic radiation. Radio Frequency Identification (RFID) is a specific subset of general RF applications, characterized by use of small, inexpensive devices known as \"tags\" capable of containing a limited amount of information, that can be wirelessly retrieved (and in some cases modified) through the use of a specialized device known as a \"reader\" and which are commonly used for object or material tracking, inventory, and similar purposes. Products found within this category may range from finished products for end use, to component-level products and materials from which such finished goods are assembled.",
+   "ChildCategories": [
+    {
+     "CategoryId": 872,
+     "ParentId": 37,
+     "Name": "RF Transceiver Modules and Modems",
+     "ProductCount": 0,
+     "NewProductCount": 0,
+     "ImageUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/derivates/3/200/503/978/MFG_ESP32-WROOM-32D_tmb.jpg",
+     "SeoDescription": "RF Transceiver Modules are used to send and/or take in a radio frequency signal. The RF family/Standard is Bluetooth, Cellular, General ISM, GPS, Navigation, SiBeam, WiFi, and 802.15.4 with frequency ranging from 70MHz to 65GHz. The data rates range from 600 bps to 12.3Gbps and a power output from -10dBm to 54dBm.",
+     "ChildCategories": []
+    }
+   ]
+  },
+  "ManufacturerLeadWeeks": "1",
+  "ManufacturerPublicQuantity": 0,
+  "Series": {
+   "Id": 818,
+   "Name": "-"
+  },
+  "Classifications": {
+   "ReachStatus": "REACH Unaffected",
+   "RohsStatus": "ROHS3 Compliant",
+   "MoistureSensitivityLevel": "2  (1 Year)",
+   "ExportControlClassNumber": "5A992C",
+   "HtsusCode": "8517.69.0000"
+  },
+  "OtherNames": [
+   "3271-MDBT50Q-P1MV2"
+  ]
+ },
+ "AccountIdUsed": 0,
+ "CustomerIdUsed": 0
+}

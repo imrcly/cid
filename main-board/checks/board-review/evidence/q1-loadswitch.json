@@ -1,0 +1,6 @@
+{"name": "CID +3V3_DISP: Q1 into the 2inch module", "ta": 40.0,
+ "source": "DMP2045U p.2 Qgd 1.6 nC, RDS(on) max 58 mOhm at -2.5 V, RthJA 154 C/W; R28 1 k gives about 2.4 mA gate current, so about 0.5 us rise; module C1 1 uF; +3V3 load with the display off about 40 mA",
+ "upstream": {"rail": "+3V3", "regulator": "ADP151", "capability": 0.2}, "groups": {},
+ "switches": [{"ref": "Q1", "part": "DMP2045U-7", "vin": 3.3, "out": "+3V3_DISP", "cout": [{"n": 1, "c": 1e-6, "tol": 0.1, "bias": 1.0}],
+  "t_rise": 5e-7, "t_rise_min": null, "rise_span": 1.0, "ilim": null, "t_flag_min": null, "group": null, "load_present": 0.04,
+  "load": 0.08, "rds_on_max": 0.058, "theta_ja": 154, "tj_limit": 150, "tj_limit_src": "DMP2045U p.2"}]}

@@ -1,0 +1,3 @@
+# Regenerable analyzer output: analyze_schematic.py main-board.kicad_sch --output checks/bring-up/schematic.json
+schematic.json
+capability_mode.json

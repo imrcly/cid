@@ -1,0 +1,43 @@
+# pcb-routing R11: no 90 degree track corners on any net; and SWDCLK (a clock) gets a GND via at its layer change
+# and In2 GND under its B.Cu run, like DISP_SCK. Applied with Nuke_You led_controller9
+# checks/routing-review/apply_plan.py --via 0.45/0.25.
+
+# DISP_SCK corner at (124.85, 110.01): 0.5 mm 45-degree chamfer
+deltrack 109.200,110.010 124.850,110.010
+deltrack 124.850,110.010 124.850,120.450
+track B.Cu 109.200,110.010 124.350,110.010 0.2 /MCU/DISP_SCK
+track B.Cu 124.350,110.010 124.850,110.510 0.2 /MCU/DISP_SCK
+track B.Cu 124.850,110.510 124.850,120.450 0.2 /MCU/DISP_SCK
+
+# Net-(D3-A) corner at (110.02, 108.1)
+deltrack 110.020,110.293 110.020,108.100
+deltrack 110.020,108.100 107.828,108.100
+track F.Cu 110.020,110.293 110.020,108.600 0.2 Net-(D3-A)
+track F.Cu 110.020,108.600 109.520,108.100 0.2 Net-(D3-A)
+track F.Cu 109.520,108.100 107.828,108.100 0.2 Net-(D3-A)
+
+# DISP_BLK corner at (110.925, 114.0): the diagonal runs straight into the horizontal
+deltrack 110.617,113.675 110.925,113.983
+deltrack 110.925,113.983 110.925,114.000
+deltrack 110.925,114.000 113.500,114.000
+track B.Cu 110.617,113.675 110.942,114.000 0.2 /MCU/DISP_BLK
+track B.Cu 110.942,114.000 113.500,114.000 0.2 /MCU/DISP_BLK
+
+# +3V3 into U2.13: a 0.005 mm jog made two 90 degree corners
+deltrack 118.300,105.725 118.825,105.725
+deltrack 118.825,105.725 118.825,105.720
+deltrack 118.825,105.720 118.890,105.720
+track F.Cu 118.300,105.720 118.890,105.720 0.2 +3V3
+
+# +3V3 at C8's via: duplicate and zero-length micro-segments replaced by 45-degree segments
+delbox F.Cu +3V3 117.600,114.740 117.950,115.310
+deltrack 117.205,115.710 117.616,115.298
+deltrack 118.326,115.146 117.786,115.146
+track F.Cu 117.205,115.710 117.769,115.146 0.2 +3V3
+track F.Cu 117.769,115.146 117.850,115.065 0.2 +3V3
+track F.Cu 117.850,115.065 117.850,114.745 0.2 +3V3
+track F.Cu 117.769,115.146 118.326,115.146 0.2 +3V3
+
+# SWDCLK: GND via beside its layer change above U4; In2 GND under its B.Cu run to J2.3
+via 105.450,110.950 GND
+zone In2.Cu GND 2 SWDCLK_return 104.75,109.7 108.0,109.7 108.0,112.1 107.98,112.1 107.98,122.288 105.3,124.968 105.3,126.9 104.1,126.9 104.1,124.472 106.8,121.772 106.8,112.1 104.75,112.1

@@ -1,0 +1,109 @@
+# CID-CHARGER CLIP: the charging clip's four Mill-Max spring pins to its Adafruit 4090 USB-C breakout.
+# Pin end: four Mill-Max 0868-0-15-20-82-14-11-0 spring pins on the rear contacts' 2x2 square
+#   (case/parametric/cid_params.py CHG_PTS); the wire is soldered into each pin's cup before the pin goes in.
+#   Seen from the clip's end face, cord groove at the lower left: VBUS top left, D- top right, D+ bottom left,
+#   GND bottom right (case/BUILD.md, Charging clip).
+# Breakout end: Adafruit 4090 USB-C breakout. Its 8-pad row, read off the silk in Adafruit's product photo
+#   (adafruit.com/product/4090, resources/4090-pads.png): 1 CC2, 2 SBU1, 3 D+, 4 D-, 5 CC1, 6 SBU2, 7 VBUS, 8 GND.
+#   Its 5.1 k CC pull-downs are on the breakout, so CC is not wired.
+# Length: pin cup to pad in the clip model, straight line (case/checks/pad-charger/clip_wires.py): VBUS 12.0,
+#   D- 8.0, D+ 4.6, GND 6.7 mm. Cut 20 mm for strip and solder; the clip is potted, so the wires need no slack.
+# Wire: 28 AWG PTFE stranded.
+connectors:
+  VBUS Pin:
+    style: simple
+    type: Spring pin, solder cup
+    manufacturer: Mill-Max
+    mpn: 0868-0-15-20-82-14-11-0
+    pn: ED10461-ND
+    notes: 'VBUS: top left from the end face'
+  D- Pin:
+    style: simple
+    type: Spring pin, solder cup
+    manufacturer: Mill-Max
+    mpn: 0868-0-15-20-82-14-11-0
+    pn: ED10461-ND
+    notes: 'D-: top right'
+  D+ Pin:
+    style: simple
+    type: Spring pin, solder cup
+    manufacturer: Mill-Max
+    mpn: 0868-0-15-20-82-14-11-0
+    pn: ED10461-ND
+    notes: 'D+: bottom left, by the cord groove'
+  GND Pin:
+    style: simple
+    type: Spring pin, solder cup
+    manufacturer: Mill-Max
+    mpn: 0868-0-15-20-82-14-11-0
+    pn: ED10461-ND
+    notes: 'GND: bottom right'
+
+  USB-C Breakout:
+    pincount: 8
+    type: USB-C receptacle breakout
+    pinlabels: [CC2, SBU1, D+, D-, CC1, SBU2, VBUS, GND]
+    hide_disconnected_pins: true
+    manufacturer: Adafruit
+    mpn: '4090'
+    pn: 1528-2873-ND
+    image:
+      src: resources/4090-pads.png
+      height: 110
+      caption: Pad row, silk CC2 end = 1
+    notes: |-
+      CC pull-downs on board, CC not wired
+
+  Clip Assembly:
+    pincount: 1
+    style: simple
+    show_pincount: false
+    hide_disconnected_pins: true
+    ignore_in_bom: true
+    notes: |-
+      CID-CHARGER CLIP
+      Solder each wire into its pin's cup before
+      the pin goes into its bore; pot after (BUILD).
+
+cables:
+  Clip Power Pair:
+    category: bundle
+    wirecount: 2
+    type: 28 AWG PTFE hook-up wire
+    gauge: 28 AWG
+    length: 20 mm
+    colors: [RD, BK]
+    manufacturer: [Generic, Generic]
+    mpn: [28 AWG PTFE stranded, 28 AWG PTFE stranded]
+    pn: [Amazon B072BCYZQF, Amazon B072BCYZQF]
+    notes: |-
+      CAD pin to pad 12 mm max + strip
+      up to 1.075 A while charging
+    additional_components:
+      -
+        type: Label on cable
+        subtype: CID-CHARGER CLIP
+        qty: 1
+  Clip Data Pair:
+    category: bundle
+    wirecount: 2
+    type: 28 AWG PTFE hook-up wire
+    gauge: 28 AWG
+    length: 20 mm
+    colors: [GN, WH]
+    manufacturer: [Generic, Generic]
+    mpn: [28 AWG PTFE stranded, 28 AWG PTFE stranded]
+    pn: [Amazon B072BCYZQF, Amazon B072BCYZQF]
+    notes: USB 2.0 D+ / D-
+
+connections:
+  -
+    - [VBUS Pin, GND Pin]
+    - Clip Power Pair: [1, 2]
+    - USB-C Breakout: [VBUS, GND]
+  -
+    - [D+ Pin, D- Pin]
+    - Clip Data Pair: [1, 2]
+    - USB-C Breakout: [D+, D-]
+  -
+    - Clip Assembly  # WireViz 0.4 draws only what a connection set names

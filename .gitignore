@@ -24,6 +24,25 @@ fp-info-cache
 *.dsn
 *.ses
 
-# Exported BOM files
-*.xml
-*.csv
+# VSCode Local History
+.history/
+
+# KiCad lock files
+*.lck
+
+# Old PCBWay export folder; the board's production set is main-board/main-board.kicad_pcb.zip, committed
+pcbway_production/
+case/*.FCBak
+
+__pycache__/
+*.pyc
+# .claude: commit shared session config (settings.json = hooks, no secrets);
+# keep worktrees + any future settings.local.json machine-local
+.claude/*
+!.claude/settings.json
+!.claude/launch.json
+!.claude/skills/
+
+# STL is not used in this project (2026-07-25): no generator emits it and print-prep is 3MF.
+# Ignored so a stray manual export never lands back in the tree.
+*.stl

@@ -1,0 +1,36 @@
+{
+ "mpn": "MMC5983MA",
+ "metadata": {
+  "manufacturer": "MEMSIC",
+  "datasheet_revision": "Rev A",
+  "datasheet_date": "2019-04-03",
+  "page_count": 20,
+  "source_url": "www.memsic.com",
+  "is_family_pdf": false,
+  "family_member_mpns": []
+ },
+ "categories": [],
+ "extraction_pages": {
+  "base": [
+   1,
+   2,
+   3,
+   4,
+   9,
+   19,
+   20
+  ],
+  "pinout": [
+   9,
+   10,
+   11,
+   12,
+   17,
+   20
+  ]
+ },
+ "quality_verdict": {
+  "verdict": "extractable",
+  "reason": "Native-text 20-page PDF; diagonal MEMSIC watermark does not affect the text layer. 'MMC5893VA' on page 18 is a typo for this part, not a family member."
+ }
+}

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "CID")(type "KiCad")(uri "${KIPRJMOD}/CID.kicad_sym")(options "")(descr "CID project-local symbols: MMC5983MA, LDO_5pin (+ ADXL355 once imported)"))
+)

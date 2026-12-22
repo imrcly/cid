@@ -1,0 +1,2 @@
+key,check,category,severity,confidence,refs,nets,layer,x_mm,y_mm,measured,limit,unit,evidence,message,status
+preflight.rules-not-evidenced||,preflight.rules-not-evidenced,process,info,likely,,,,,,2,2,rules silent / total,main-board\main-board.kicad_dru,2 custom rules load and parse; 2 never appear in a DRC item: via_not_in_pad; smd_pads_and_thermal_vias_solid_to_zones. A clean DRC cannot tell 'rule met' from 'rule not applied': put a positive-control rule that must fire in a test copy.,open

@@ -1,0 +1,113 @@
+{
+  "cache_dir": "extracted",
+  "created_at": "2026-09-30T19:09:46Z",
+  "execution": {
+    "completed_at": "2026-09-30T19:46:58Z",
+    "outcomes": [
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "base"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "pinout"
+      },
+      {
+        "attempts": 1,
+        "final_status": "complete",
+        "last_error": null,
+        "task_id": "mcu"
+      }
+    ],
+    "started_at": "2026-09-30T19:46:58Z"
+  },
+  "mpn": "MDBT50Q-P1MV2",
+  "pdf_path": "..\\..\\reference\\MDBT50Q-P1MV2.pdf",
+  "pdf_sha256": "sha256:61fec8c0c9f8c33175be2237a8ebba73c6cfc0a3572fe3835fd341079c103d03",
+  "plan_version": "1.0",
+  "scout_ref": "MDBT50Q-P1MV2.scout.json",
+  "tasks": [
+    {
+      "depends_on": [],
+      "pages": [
+        1,
+        8,
+        10,
+        19,
+        23,
+        47,
+        62,
+        63
+      ],
+      "prompt_template": "skills/datasheets/prompts/base.md",
+      "result_ref": "MDBT50Q-P1MV2.base.result.json",
+      "schema": "skills/datasheets/schemas/base.schema.json",
+      "status": "complete",
+      "subagent_role": "base",
+      "task_id": "base",
+      "tier": "B"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        8,
+        14,
+        15,
+        16,
+        17,
+        35,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46
+      ],
+      "prompt_template": "skills/datasheets/prompts/pinout.md",
+      "result_ref": "MDBT50Q-P1MV2.pinout.result.json",
+      "schema": "skills/datasheets/schemas/pinout.schema.json",
+      "status": "complete",
+      "subagent_role": "pinout",
+      "task_id": "pinout",
+      "tier": "A"
+    },
+    {
+      "depends_on": [],
+      "pages": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        14,
+        15,
+        16,
+        17,
+        23,
+        29,
+        30,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        44,
+        46
+      ],
+      "prompt_template": "skills/datasheets/prompts/mcu.md",
+      "result_ref": "MDBT50Q-P1MV2.mcu.result.json",
+      "schema": "skills/datasheets/schemas/mcu.schema.json",
+      "status": "complete",
+      "subagent_role": "mcu",
+      "task_id": "mcu",
+      "tier": "B"
+    }
+  ]
+}
